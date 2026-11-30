@@ -155,7 +155,11 @@
           "paragraphs": [
             {
               "lead": "Ce qui est vendu.",
-              "text": "Le jeu propose des contenus facultatifs à l'achat. Chaque offre dit ce qu'elle ouvre. Le jeu gratuit reste complet, et aucun achat ne change les tirages ni les résultats de la simulation."
+              "text": "Le jeu propose des contenus facultatifs à l'achat. Chaque offre dit ce qu'elle ouvre. Le jeu gratuit reste complet. Aucun achat ne change les tirages de la simulation : un achat ouvre des choix ou des contenus, jamais un meilleur tirage."
+            },
+            {
+              "lead": "Les mineurs.",
+              "text": "Si vous êtes mineure ou mineur, ne faites un achat qu'avec l'accord de la personne qui exerce l'autorité parentale. Les magasins proposent pour cela des contrôles parentaux : « Demander l'autorisation » sur l'App Store, Family Link sur Google Play."
             },
             {
               "lead": "Le vendeur et le prix.",

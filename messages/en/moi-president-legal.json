@@ -155,7 +155,11 @@
           "paragraphs": [
             {
               "lead": "What is sold.",
-              "text": "The game offers optional content for sale. Each offer says what it opens. The free game remains complete, and no purchase changes the draws or the results of the simulation."
+              "text": "The game offers optional content for sale. Each offer says what it opens. The free game remains complete. No purchase changes the draws of the simulation: a purchase opens choices or content, never a better draw."
+            },
+            {
+              "lead": "Minors.",
+              "text": "If you are a minor, only make a purchase with the agreement of the person who holds parental authority. The stores offer parental controls for this: “Ask to Buy” on the App Store, Family Link on Google Play."
             },
             {
               "lead": "The seller and the price.",
