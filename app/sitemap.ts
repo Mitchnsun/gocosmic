@@ -15,6 +15,7 @@ export const UNLISTED_ROUTES: readonly RouteKey[] = [
   '/apps/moi-president/privacy',
   '/apps/moi-president/legal-notice',
   '/apps/moi-president/terms',
+  '/apps/moi-president/terms/v1',
   '/apps/moi-president/about',
   '/apps/moi-president/kit-licences',
 ];

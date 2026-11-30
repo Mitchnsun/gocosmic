@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.9.0] - 2026-12-04
+
+### Added
+
+- Version 1 of Moi Président's terms of use stays readable on a page of its own, in French and English, under a notice that points to the version in force
+
+### Changed
+
+- Moi Président's terms of use move to version 2, in force from 4 December 2026, with a new article on the optional in-app purchases, and link each previous version from their list of versions
+- Moi Président's privacy policy and legal notice now say what the App Store or Google Play handles when you make a purchase, and are dated 4 December 2026
+
 ## [2.8.3] - 2026-12-04
 
 ### Changed

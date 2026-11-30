@@ -4,6 +4,8 @@ import type { LegalParagraph } from '@/components/LegalDocument';
 import {
   ABOUT_SECTIONS,
   buildAboutSections,
+  buildArchivedTermsDates,
+  buildArchivedTermsSections,
   buildLegalNoticeSections,
   buildLegalPointer,
   buildPrivacySections,
@@ -11,6 +13,7 @@ import {
   buildTermsSections,
   buildTermsVersions,
   formatDocumentDate,
+  isArchivedTermsVersion,
   LEGAL_NOTICE_SECTIONS,
   PRIVACY_SECTIONS,
   TERMS_SECTIONS,
@@ -88,14 +91,15 @@ describe('legal notice sections', () => {
 });
 
 describe('terms sections', () => {
-  it('numbers the thirteen articles after the preamble, which states the version in force', () => {
-    const sections = buildTermsSections(legal('fr'), { version: 1, date: '25 novembre 2026' });
+  it('numbers the fourteen articles after the preamble, which states the version in force', () => {
+    const sections = buildTermsSections(legal('fr'), { version: 2, date: '30 novembre 2026' });
 
     expect(sections.map(({ id }) => id)).toEqual([...TERMS_SECTIONS]);
     expect(sections[0]?.title).toBe('Préambule');
     expect(sections[1]?.title).toBe('1. Objet et nature du jeu');
-    expect(sections.at(-1)?.title).toBe('13. Contrat de licence des magasins');
-    expect(textOf(sections[0]?.body[0])).toMatch(/version 1, en vigueur depuis le 25 novembre 2026\.$/);
+    expect(sections[5]?.title).toBe('5. Achats intégrés');
+    expect(sections.at(-1)?.title).toBe('14. Contrat de licence des magasins');
+    expect(textOf(sections[0]?.body[0])).toMatch(/version 2, en vigueur depuis le 30 novembre 2026\.$/);
     expect(sections.at(-1)?.links?.map(({ href }) => href)).toEqual([
       'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
     ]);
@@ -131,17 +135,45 @@ describe('legal pointer and dates', () => {
     });
   });
 
-  it('lists every version of the terms, the one in force first and said so', () => {
-    const { current, section } = buildTermsVersions(legal('en'), 'en', [
-      { version: 2, effective: '2027-03-01' },
+  it('lists every version of the terms, the one in force first and said so, and links the frozen ones', () => {
+    const { current, section, archived } = buildTermsVersions(legal('en'), 'en', [
+      { version: 3, effective: '2027-03-01' },
+      { version: 2, effective: '2026-11-30' },
       { version: 1, effective: '2026-11-25' },
     ]);
 
-    expect(current).toEqual({ version: 2, date: '1 March 2027' });
+    expect(current).toEqual({ version: 3, date: '1 March 2027' });
     expect(section.body).toEqual([
-      'Version 2, in force since 1 March 2027 (version in force)',
+      'Version 3, in force since 1 March 2027 (version in force)',
+      'Version 2, in force since 30 November 2026',
       'Version 1, in force since 25 November 2026',
     ]);
+    // Version 2 has no frozen page in this list: only version 1 is linked
+    expect(archived).toEqual([{ label: 'Read version 1', href: '/apps/moi-president/terms/v1' }]);
+  });
+
+  it('frames a frozen version between the day it applied and the day the next one replaced it', () => {
+    expect(buildArchivedTermsDates(1, 'fr')).toEqual({
+      version: 1,
+      date: '25 novembre 2026',
+      replacedOn: '30 novembre 2026',
+      replacedBy: 2,
+    });
+    expect(() => buildArchivedTermsDates(1, 'fr', [{ version: 1, effective: '2026-11-25' }])).toThrow();
+    expect(isArchivedTermsVersion(1)).toBe(true);
+    expect(isArchivedTermsVersion(2)).toBe(false);
+  });
+
+  it('keeps the text of version 1 word for word, its thirteen articles numbered as they were', () => {
+    const sections = buildArchivedTermsSections(legal('fr'), 1, { version: 1, date: '25 novembre 2026' });
+
+    expect(sections).toHaveLength(14);
+    expect(sections.at(-1)?.title).toBe('13. Contrat de licence des magasins');
+    expect(sections.map(({ id }) => id)).not.toContain('purchases');
+    expect(textOf(sections.find(({ id }) => id === 'access')?.body[0])).toBe(
+      "Le jeu est gratuit et s'utilise sans compte."
+    );
+    expect(textOf(sections[0]?.body[0])).toMatch(/version 1, en vigueur depuis le 25 novembre 2026\.$/);
   });
 
   it('dates a document as the app does', () => {
