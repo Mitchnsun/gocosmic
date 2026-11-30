@@ -163,7 +163,7 @@
             },
             {
               "lead": "The seller and the price.",
-              "text": "A purchase goes through the in-app purchase system of the App Store or Google Play. The store sells the content, takes the payment and sends you its confirmation, under its own terms. The price, all taxes included, is the one the store shows before you confirm the purchase."
+              "text": "A purchase goes through the in-app purchase system of the App Store or Google Play. The store sells the content, takes the payment and sends you its confirmation, under its own terms. The publisher grants you the licence and remains responsible for the content and its guarantees. The price, all taxes included, is the one the store shows before you confirm the purchase."
             },
             {
               "lead": "What you get.",
@@ -175,7 +175,7 @@
             },
             {
               "lead": "Withdrawal and refunds.",
-              "text": "The content is supplied as soon as the store confirms the purchase. By confirming the purchase, you ask for this immediate supply and acknowledge that you lose your right of withdrawal, to the extent the law of your country allows. A refund is asked of the store, under its terms."
+              "text": "The content is supplied as soon as the store confirms the purchase. The right of withdrawal, the cancellation of a purchase and refunds are exercised with the store that sold it to you, under its own terms."
             }
           ]
         },
@@ -590,7 +590,7 @@
           "title": "In-app purchases",
           "paragraphs": [
             {
-              "text": "A purchase is made through the in-app purchase system of the App Store (Apple) or Google Play (Google). The store processes the payment and the data of your account under its own privacy policy. The publisher only receives the store’s sales reports, without your name, your email address or your means of payment."
+              "text": "A purchase is made through the in-app purchase system of the App Store (Apple) or Google Play (Google). The store processes the payment and the data of your account under its own privacy policy. The publisher only receives the store’s sales reports (the country, the amount, an order number), never your means of payment."
             },
             {
               "text": "The game exchanges with the store, through your device’s system, only when you ask: when you open an offer, to read its price, when you buy, and when you restore your purchases. At launch, it only receives what the store sends of its own accord, such as a purchase confirmed later; on Android, it also confirms to Google Play a purchase left pending, which Google would otherwise refund."

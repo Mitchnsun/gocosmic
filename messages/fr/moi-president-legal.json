@@ -163,7 +163,7 @@
             },
             {
               "lead": "Le vendeur et le prix.",
-              "text": "L'achat passe par le système d'achat intégré de l'App Store ou de Google Play. Le magasin vend le contenu, encaisse le paiement et vous en envoie la confirmation, selon ses propres conditions. Le prix, toutes taxes comprises, est celui que le magasin affiche avant que vous confirmiez l'achat."
+              "text": "L'achat passe par le système d'achat intégré de l'App Store ou de Google Play. Le magasin vend le contenu, encaisse le paiement et vous en envoie la confirmation, selon ses propres conditions. L'éditeur vous en concède la licence et reste responsable du contenu et de ses garanties. Le prix, toutes taxes comprises, est celui que le magasin affiche avant que vous confirmiez l'achat."
             },
             {
               "lead": "Ce que vous obtenez.",
@@ -175,7 +175,7 @@
             },
             {
               "lead": "La rétractation et les remboursements.",
-              "text": "Le contenu est fourni dès que le magasin confirme l'achat. En confirmant l'achat, vous demandez cette fourniture immédiate et reconnaissez perdre votre droit de rétractation, dans la mesure où la loi de votre pays le permet. Une demande de remboursement se fait auprès du magasin, selon ses conditions."
+              "text": "Le contenu est fourni dès que le magasin confirme l'achat. Le droit de rétractation, l'annulation d'un achat et les remboursements s'exercent auprès du magasin qui vous l'a vendu, selon ses propres conditions."
             }
           ]
         },
@@ -590,7 +590,7 @@
           "title": "Les achats intégrés",
           "paragraphs": [
             {
-              "text": "Un achat se fait par le système d'achat intégré de l'App Store (Apple) ou de Google Play (Google). Le magasin traite le paiement et les données de votre compte selon sa propre politique de confidentialité. L'éditeur n'en reçoit que les relevés de ventes du magasin, sans votre nom, votre adresse e-mail ni votre moyen de paiement."
+              "text": "Un achat se fait par le système d'achat intégré de l'App Store (Apple) ou de Google Play (Google). Le magasin traite le paiement et les données de votre compte selon sa propre politique de confidentialité. L'éditeur n'en reçoit que les relevés de ventes du magasin (le pays, le montant, un numéro de commande), jamais votre moyen de paiement."
             },
             {
               "text": "Le jeu échange avec le magasin, par le système de votre appareil, seulement à votre demande : quand vous ouvrez une offre, pour en lire le prix, quand vous achetez, et quand vous restaurez vos achats. Au lancement, il reçoit seulement ce que le magasin lui transmet de lui-même, comme un achat confirmé plus tard ; sur Android, il confirme aussi à Google Play un achat resté en attente, que Google rembourserait sinon."
