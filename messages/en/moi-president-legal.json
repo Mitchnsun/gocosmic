@@ -60,7 +60,7 @@
           "paragraphs": [
             {
               "lead": "The right of reply.",
-              "text": "Anyone named or referred to in the game has a right of reply. They exercise it within three months of the content being made available to the public, by writing to support@gocosmic.dev. The reply is inserted within three days of its receipt."
+              "text": "Anyone named or referred to in the game has a right of reply. They exercise it within three months of the content being made available to the public, by writing to support@gocosmic.dev. Replies are inserted within three days of their receipt."
             },
             {
               "lead": "Reports.",
@@ -414,7 +414,7 @@
           "paragraphs": [
             {
               "lead": "A satirical simulation game.",
-              "text": "Moi Président is a humorous and parodic work of fiction, loosely inspired by political news. The opponents, the parties, the events, the dialogues and the slogans are the publisher’s creations; the names of the opponents and the parties are deliberately twisted. The game reports no real fact, statement or position of any existing person, and expresses no opinion of the publisher on a person, a party or a vote."
+              "text": "Moi Président is a humorous and parodic work of fiction, loosely inspired by political news. The opponents, the parties, the events, the dialogues and the slogans are the publisher’s creations; the names of the opponents and the parties are deliberately twisted. The game attributes no real fact, statement or position to any of its characters. Only the “Measures” pages (word-for-word quotes from published programmes) and the “Briefings” (public statistics, past election results, opinion surveys and legal texts) name real people or parties, each time with their source. The game expresses no opinion of the publisher on a person, a party or a vote."
             },
             {
               "text": "The game gives no voting instruction. It is not affiliated with any governmental organisation, political party or activist association. It has no link with any candidate, movement, media outlet or polling institute, and is neither endorsed nor funded by any of them."
@@ -425,7 +425,7 @@
             },
             {
               "lead": "Sometimes sensitive subjects.",
-              "text": "The game’s press review sometimes covers tragedies: disasters, riots, violence, attacks. They are rare and all fictional, inspired by real debates without their names or places: no victim is named or described, and nothing rewards taking advantage of them. The game shows no image of a real tragedy: the illustrations of the campaign kit depict fictional events and avoid violent or offensive images."
+              "text": "The game’s press review sometimes covers tragedies: disasters, riots, violence, attacks. They are rare and all fictional, inspired by real debates without their names or places: no victim is named or described, and nothing rewards taking advantage of them. The game shows no image of a real tragedy: the AI-generated illustrations of the campaign kit depict fictional events and avoid violent or offensive images."
             }
           ]
         },
@@ -453,13 +453,13 @@
               "text": "In the campaign’s game space, the app provides fictional data: any figure that cites no source is a game figure, and it is fictional."
             },
             {
-              "text": "Simulation made and commissioned by Matthieu Compérat (Cosmic Studio), from 5 polls of first-round voting intentions for the 2027 presidential election, carried out by OpinionWay, Elabe, Ifop-Fiducial and YouGov, whose fieldwork ended between 10 and 22 November 2026. The page “The polls of the simulation” lists them, with their sponsors, dates and samples. The game transforms them in every game, and its figures are fictional."
+              "text": "Simulation made by Matthieu Compérat (Cosmic Studio) on their own account, from 8 polls of first-round voting intentions for the 2027 presidential election, carried out by OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive and Cluster17, whose fieldwork ended between 10 and 30 November 2026. The page “The polls of the simulation” lists them, with their sponsors, dates and samples. The game transforms them in every game, and its figures are fictional."
             },
             {
               "text": "Every poll has margins of error. The margins shown in the game are a game rule."
             },
             {
-              "text": "Anyone can consult the notice of this simulation at the Commission des sondages. Data frozen in version 0.2.5 of the game."
+              "text": "Anyone can consult the notice of this simulation at the Commission des sondages. Data frozen in version 0.3.0 of the game."
             }
           ],
           "filed_link": "The notice of this simulation",
@@ -491,7 +491,7 @@
           "paragraphs": [
             {
               "lead": "Fonts:",
-              "text": "Anton (© 2020 The Anton Project Authors), Bodoni Moda (© 2020 The Bodoni Moda Project Authors) and Instrument Sans (© 2022 The Instrument Sans Project Authors), under the SIL Open Font License 1.1."
+              "text": "Bodoni Moda (© 2020 The Bodoni Moda Project Authors) and Instrument Sans (© 2022 The Instrument Sans Project Authors), under the SIL Open Font License 1.1."
             },
             {
               "lead": "Icons:",

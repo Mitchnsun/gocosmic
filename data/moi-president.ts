@@ -94,7 +94,7 @@ export const MOI_PRESIDENT_TERMS_VERSIONS: readonly [TermsVersion, ...TermsVersi
  * `LEGAL_NOTICE_UPDATED` and `PRIVACY_UPDATED`; « À propos du jeu », the app's sections copied on that day.
  */
 export const MOI_PRESIDENT_LEGAL_DATES = {
-  legalNotice: '2026-11-25',
+  legalNotice: '2026-12-02',
   privacy: '2026-11-26',
-  about: '2026-11-25',
+  about: '2026-12-02',
 } as const;

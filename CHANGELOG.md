@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.8.2] - 2026-12-02
+
+### Changed
+
+- Moi Président's "About the game" page now says that only the game's Measures and Briefings pages name real people or parties, with their source, and gives the figures of version 0.3.0 of the game: its eight starting polls, its fonts and its AI-generated illustrations; it is dated 2 December 2026
+- Moi Président's legal notice gives the wording of the right of reply used in the game, and is dated 2 December 2026
+
 ## [2.8.1] - 2026-11-26
 
 ### Changed
