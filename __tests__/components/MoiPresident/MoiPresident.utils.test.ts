@@ -62,7 +62,7 @@ describe('about sections', () => {
     const notice = buildAboutSections(legal('fr'), []).find(({ id }) => id === 'notice');
 
     expect(notice?.body).toHaveLength(4);
-    expect(textOf(notice?.body[1])).toMatch(/à partir de 5 sondages d'intentions de vote/);
+    expect(textOf(notice?.body[1])).toMatch(/à partir de 8 sondages d'intentions de vote/);
     expect(textOf(notice?.body[3])).toMatch(/^Toute personne peut consulter la notice de cette simulation/);
     expect(notice?.links).toEqual([
       { label: 'commission-des-sondages.fr', href: 'https://www.commission-des-sondages.fr' },

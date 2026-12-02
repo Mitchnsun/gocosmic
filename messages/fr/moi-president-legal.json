@@ -60,7 +60,7 @@
           "paragraphs": [
             {
               "lead": "Le droit de réponse.",
-              "text": "Toute personne nommée ou désignée dans le jeu dispose d'un droit de réponse. Elle l'exerce dans les trois mois qui suivent la mise à disposition du public du contenu, en écrivant à support@gocosmic.dev. La réponse est insérée dans les trois jours de sa réception."
+              "text": "Toute personne nommée ou désignée dans le jeu dispose d'un droit de réponse. Elle l'exerce dans les trois mois qui suivent la mise à disposition du public du contenu, en écrivant à support@gocosmic.dev. Les réponses sont insérées dans les trois jours de leur réception."
             },
             {
               "lead": "Le signalement.",
@@ -414,7 +414,7 @@
           "paragraphs": [
             {
               "lead": "Jeu de simulation satirique.",
-              "text": "Moi Président est une œuvre de fiction humoristique et parodique, librement inspirée de l'actualité politique. Les adversaires, les partis, les événements, les dialogues et les slogans ont été créés par l'éditeur, et les noms des adversaires et des partis sont volontairement détournés. Le jeu ne rapporte aucun fait, aucun propos ni aucune position réels d'une personne existante. Il n'exprime pas l'opinion de l'éditeur sur une personne, un parti ou un vote."
+              "text": "Moi Président est une œuvre de fiction humoristique et parodique, librement inspirée de l'actualité politique. Les adversaires, les partis, les événements, les dialogues et les slogans ont été créés par l'éditeur, et les noms des adversaires et des partis sont volontairement détournés. Le jeu n'attribue aucun fait, aucun propos ni aucune position réels à un personnage du jeu. Seules les pages « Mesures » (citations mot pour mot de programmes publiés) et « Dossiers » (statistiques publiques, résultats d'élections passées, enquêtes d'opinion et textes de loi) nomment des personnes ou des partis réels, chaque fois avec leur source. Le jeu n'exprime pas l'opinion de l'éditeur sur une personne, un parti ou un vote."
             },
             {
               "text": "Le jeu ne donne aucune consigne de vote. Il n'est affilié à aucune organisation gouvernementale, à aucun parti politique ni à aucune association militante. Il n'a de lien avec aucune candidate, aucun candidat, mouvement, média ou institut de sondage, et n'est ni approuvé ni financé par l'un d'eux."
@@ -425,7 +425,7 @@
             },
             {
               "lead": "Des sujets parfois sensibles.",
-              "text": "La revue de presse du jeu aborde parfois des drames (catastrophes, émeutes, violences, attentats). Ils sont rares, tous fictifs, et s'inspirent de débats réels sans en reprendre les noms ni les lieux. Aucune victime n'est nommée ni décrite, et rien dans le jeu ne récompense le fait d'en tirer parti. Le jeu ne montre aucune image d'un drame réel : les illustrations du kit de campagne représentent des événements fictifs et évitent les images violentes ou offensantes."
+              "text": "La revue de presse du jeu aborde parfois des drames (catastrophes, émeutes, violences, attentats). Ils sont rares, tous fictifs, et s'inspirent de débats réels sans en reprendre les noms ni les lieux. Aucune victime n'est nommée ni décrite, et rien dans le jeu ne récompense le fait d'en tirer parti. Le jeu ne montre aucune image d'un drame réel : les illustrations du kit de campagne, générées par IA, représentent des événements fictifs et évitent les images violentes ou offensantes."
             }
           ]
         },
@@ -453,13 +453,13 @@
               "text": "Dans l'espace de jeu de la campagne, l'application fournit des données fictives. Toute donnée qui ne cite pas sa source vient du jeu et est fictive."
             },
             {
-              "text": "Simulation réalisée par Matthieu Compérat (Cosmic Studio), pour son propre compte, à partir de 5 sondages d'intentions de vote au premier tour de l'élection présidentielle de 2027, réalisés par OpinionWay, Elabe, Ifop-Fiducial et YouGov, dont le terrain s'est achevé entre le 10 et le 22 novembre 2026. La page « Les sondages de la simulation » les liste, avec leurs commanditaires, leurs dates et leurs échantillons. Le jeu les transforme à chaque partie, et ses chiffres sont fictifs."
+              "text": "Simulation réalisée par Matthieu Compérat (Cosmic Studio), pour son propre compte, à partir de 8 sondages d'intentions de vote au premier tour de l'élection présidentielle de 2027, réalisés par OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive et Cluster17, dont le terrain s'est achevé entre le 10 et le 30 novembre 2026. La page « Les sondages de la simulation » les liste, avec leurs commanditaires, leurs dates et leurs échantillons. Le jeu les transforme à chaque partie, et ses chiffres sont fictifs."
             },
             {
               "text": "Tout sondage est affecté de marges d'erreur. Les marges affichées dans le jeu sont une règle du jeu."
             },
             {
-              "text": "Toute personne peut consulter la notice de cette simulation auprès de la Commission des sondages. Les données sont figées dans la version 0.2.5 du jeu."
+              "text": "Toute personne peut consulter la notice de cette simulation auprès de la Commission des sondages. Les données sont figées dans la version 0.3.0 du jeu."
             }
           ],
           "filed_link": "La notice de cette simulation",
@@ -491,7 +491,7 @@
           "paragraphs": [
             {
               "lead": "Polices :",
-              "text": "Anton (© 2020 The Anton Project Authors), Bodoni Moda (© 2020 The Bodoni Moda Project Authors) et Instrument Sans (© 2022 The Instrument Sans Project Authors), sous licence SIL Open Font License 1.1."
+              "text": "Bodoni Moda (© 2020 The Bodoni Moda Project Authors) et Instrument Sans (© 2022 The Instrument Sans Project Authors), sous licence SIL Open Font License 1.1."
             },
             {
               "lead": "Icônes :",
