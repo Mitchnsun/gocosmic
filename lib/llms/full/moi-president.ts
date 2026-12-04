@@ -1,5 +1,5 @@
 import { formatReleaseDate } from '@/components/CaseStudy/CaseStudy.utils';
-import { type AppRelease, MOI_PRESIDENT_LINKS, MOI_PRESIDENT_RELEASES } from '@/data/moi-president';
+import { type AppRelease, getAppStoreUrl, MOI_PRESIDENT_LINKS, MOI_PRESIDENT_RELEASES } from '@/data/moi-president';
 
 import { EN } from '../llms.messages';
 import { item, link, pageUrl, section } from '../llms.utils';
@@ -42,7 +42,7 @@ export function buildMoiPresidentSection(releases: readonly AppRelease[] = MOI_P
 
   return section(link(t('title'), pageUrl('/apps/moi-president')), [
     `${t('eyebrow')}. ${t('lead')}`,
-    `${(t.raw('categories') as string[]).join(' · ')}. ${t('stores_soon')}.`,
+    `${(t.raw('categories') as string[]).join(' · ')}. ${link(t('app_store'), getAppStoreUrl('en'))}. ${t('play_soon')}.`,
     `${t('support.lead')} ${link(t('support.email'), MOI_PRESIDENT_LINKS.email)}`,
     ...releases.map(releaseSection),
   ]);

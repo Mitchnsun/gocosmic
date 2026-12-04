@@ -1,9 +1,10 @@
+import { ArrowTopRightOnSquareIcon } from '@heroicons/react/24/outline';
 import Image from 'next/image';
 
 import { SectionHeading } from '@/components/SectionHeading';
 import { Chip } from '@/design-system/chip';
 import { cn } from '@/design-system/lib/utils';
-import { CONTAINER, PAGE_TOP, SECTION_Y } from '@/design-system/pill';
+import { CONTAINER, PAGE_TOP, primaryPill, SECTION_Y } from '@/design-system/pill';
 import { SignalDot } from '@/design-system/signal-dot';
 
 interface MoiPresidentHeroProps {
@@ -12,13 +13,23 @@ interface MoiPresidentHeroProps {
   lead: string;
   /** The game's genres, as the App Store files it. */
   categories: string[];
-  /** Where the game will be, until its store pages exist. */
-  storesSoon: string;
+  /** The game's page on the App Store, in the storefront of the page's locale; `newTab` is read by screen readers. */
+  appStore: { label: string; href: string; newTab: string };
+  /** The store the game is not in yet. */
+  playSoon: string;
   icon: { src: string; alt: string };
 }
 
 /** Intro of the game's page: its icon, what it is, its genres and its stores. */
-export function MoiPresidentHero({ eyebrow, title, lead, categories, storesSoon, icon }: MoiPresidentHeroProps) {
+export function MoiPresidentHero({
+  eyebrow,
+  title,
+  lead,
+  categories,
+  appStore,
+  playSoon,
+  icon,
+}: MoiPresidentHeroProps) {
   return (
     <section aria-labelledby="moi-president-title" className={cn('bg-bg', SECTION_Y, PAGE_TOP)}>
       <div className={cn(CONTAINER, 'flex flex-col gap-10')}>
@@ -40,10 +51,17 @@ export function MoiPresidentHero({ eyebrow, title, lead, categories, storesSoon,
                 </li>
               ))}
             </ul>
-            <p className="text-fg-3 text-2xs flex items-center gap-2.5 font-mono tracking-[0.16em] uppercase">
-              <SignalDot active={false} />
-              {storesSoon}
-            </p>
+            <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8">
+              <a href={appStore.href} target="_blank" rel="noopener noreferrer" className={primaryPill('w-fit gap-2')}>
+                {appStore.label}
+                <span className="sr-only">{` (${appStore.newTab})`}</span>
+                <ArrowTopRightOnSquareIcon className="size-4" aria-hidden="true" />
+              </a>
+              <p className="text-fg-3 text-2xs flex items-center gap-2.5 font-mono tracking-[0.16em] uppercase">
+                <SignalDot active={false} />
+                {playSoon}
+              </p>
+            </div>
           </div>
         </div>
       </div>

@@ -4,6 +4,8 @@
  * so the notice of its simulation keeps one entry per version published in the stores, the latest first.
  */
 
+import { getLanguage, isSwissLocale, type Language } from '@/i18n/locales';
+
 /**
  * A poll the simulation starts from, with its mentions, each one copied from the poll's own notice at the Commission
  * des sondages, never guessed. The Commission found on 4/12/2026 that the game falls outside law no. 77-808
@@ -52,6 +54,22 @@ export const MOI_PRESIDENT_LINKS = {
 } as const;
 
 export type MoiPresidentLinkId = keyof typeof MOI_PRESIDENT_LINKS;
+
+/** The game's page on the App Store, without its storefront. */
+const APP_STORE_PATH = 'app/moi-pr%C3%A9sident/id6834089674';
+
+/** The App Store storefront of each language of the site: the country whose store opens. */
+const APP_STORE_STOREFRONTS: Record<Language, string> = { en: 'us', fr: 'fr', es: 'es', de: 'de', it: 'it' };
+
+/**
+ * The game's page on the App Store for a locale of the site: the storefront of its language (`/fr`, `/it`…), or the
+ * Swiss one for a Swiss locale, in the page's language where the Swiss store offers it (`?l=fr`; German otherwise).
+ */
+export function getAppStoreUrl(locale: string): string {
+  const language = getLanguage(locale);
+  if (isSwissLocale(locale)) return `https://apps.apple.com/ch/${APP_STORE_PATH}?l=${language}`;
+  return `https://apps.apple.com/${APP_STORE_STOREFRONTS[language]}/${APP_STORE_PATH}`;
+}
 
 /** A version of the game's terms of use and the day it applies from. */
 export interface TermsVersion {

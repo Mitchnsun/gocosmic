@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.10.0] - 2026-12-04
+
+### Added
+
+- Moi Président is now on the App Store: its page has a download button that opens the store of the visitor's country, the Swiss store on the Swiss version of the site, and says the game is coming soon to Google Play; the support button steps back so the download stays the main action
+
 ## [2.9.0] - 2026-12-04
 
 ### Added
