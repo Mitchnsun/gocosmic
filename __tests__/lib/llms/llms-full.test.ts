@@ -4,7 +4,7 @@ import { AGENT_USAGE } from '@/lib/llms/llms.shared';
 import { buildLlmsFull } from '@/lib/llms/llms-full';
 
 import legal from '../../../messages/en/legal.json';
-import { CORRECTION, RELEASES } from '../../moi-president-fixtures';
+import { RELEASES } from '../../moi-president-fixtures';
 
 const BOOKING_URL = 'https://calendar.google.com/calendar/appointments/schedules/abc?gv=true';
 
@@ -288,14 +288,12 @@ describe('buildLlmsFull', () => {
     expect(game).not.toContain('### ');
   });
 
-  it('gives each published version of the game the mentions of the polls it starts from, and a correction first', () => {
-    const game = buildMoiPresidentSection(RELEASES, CORRECTION);
+  it('gives each published version of the game the mentions of the polls it starts from', () => {
+    const game = buildMoiPresidentSection(RELEASES);
 
-    expect(game).toMatch(
-      /^## \[Moi Président\]\(.+\)\n\n### Correction\n\nPublished on 12 April 2027\n\nText of the correction\./
-    );
+    expect(game).not.toContain('### Correction');
     expect(game).toContain(
-      '### Version 1.1.0, published on 2 March 2027\n\nData frozen in version 1.1.0 of the game.\n\n[The notice of this simulation](https://www.commission-des-sondages.fr/notices/example-1.1.0.pdf)\n\n#### Source polls\n\n- **Institut A, Journal B, Radio C**: Fieldwork: from 12 January 2027 to 14 January 2027.'
+      '### Version 1.1.0, published on 2 March 2027\n\nData frozen in version 1.1.0 of the game.\n\n#### Source polls\n\n- **Institut A, Journal B, Radio C**: Fieldwork: from 12 January 2027 to 14 January 2027.'
     );
     expect(game).toContain(
       "Margins of error: Entre 1,4 et 3,1 points [The poll's notice](https://www.commission-des-sondages.fr/notices/example-poll.pdf)"

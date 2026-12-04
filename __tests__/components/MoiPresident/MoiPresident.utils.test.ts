@@ -4,7 +4,6 @@ import type { LegalParagraph } from '@/components/LegalDocument';
 import {
   ABOUT_SECTIONS,
   buildAboutSections,
-  buildCorrection,
   buildLegalNoticeSections,
   buildLegalPointer,
   buildPrivacySections,
@@ -18,11 +17,9 @@ import {
 } from '@/components/MoiPresident';
 import type { Translator } from '@/components/MoiPresident/MoiPresident.utils';
 
-import enPage from '../../../messages/en/moi-president.json';
 import enLegal from '../../../messages/en/moi-president-legal.json';
-import frPage from '../../../messages/fr/moi-president.json';
 import frLegal from '../../../messages/fr/moi-president-legal.json';
-import { CORRECTION, RELEASES } from '../../moi-president-fixtures';
+import { RELEASES } from '../../moi-president-fixtures';
 
 // Untyped, as the pages get them from the server: the keys are built at runtime.
 const legal = (locale: 'fr' | 'en') =>
@@ -31,18 +28,12 @@ const legal = (locale: 'fr' | 'en') =>
     messages: locale === 'fr' ? frLegal : enLegal,
     namespace: 'moiPresidentLegal',
   }) as unknown as Translator;
-const page = (locale: string) =>
-  createTranslator({
-    locale,
-    messages: locale.startsWith('fr') ? frPage : enPage,
-    namespace: 'moiPresident',
-  }) as unknown as Translator;
 const textOf = (paragraph: LegalParagraph | undefined) =>
   typeof paragraph === 'string' ? paragraph : paragraph && 'text' in paragraph ? paragraph.text : '';
 
 describe('about sections', () => {
   it("follows the app's « À propos du jeu », without its costings", () => {
-    const sections = buildAboutSections(legal('fr'), []);
+    const sections = buildAboutSections(legal('fr'));
 
     expect(sections.map(({ id }) => id)).toEqual([...ABOUT_SECTIONS]);
     expect(sections.map(({ title }) => title)).toEqual([
@@ -59,28 +50,19 @@ describe('about sections', () => {
   });
 
   it("copies the app's notice of the simulation, with the figures the app shows", () => {
-    const notice = buildAboutSections(legal('fr'), []).find(({ id }) => id === 'notice');
+    const notice = buildAboutSections(legal('fr')).find(({ id }) => id === 'notice');
 
-    expect(notice?.body).toHaveLength(4);
+    expect(notice?.body).toHaveLength(5);
     expect(textOf(notice?.body[1])).toMatch(/à partir de 8 sondages d'intentions de vote/);
-    expect(textOf(notice?.body[3])).toMatch(/^Toute personne peut consulter la notice de cette simulation/);
+    expect(textOf(notice?.body[2])).toMatch(/n'entre pas dans le champ de cette loi/);
+    expect(textOf(notice?.body[4])).toBe('Les données sont figées dans la version 0.3.0 du jeu.');
     expect(notice?.links).toEqual([
       { label: 'commission-des-sondages.fr', href: 'https://www.commission-des-sondages.fr' },
     ]);
   });
 
-  it('links the filed notice of the latest version, once it is filed', () => {
-    const notice = buildAboutSections(legal('en'), RELEASES).find(({ id }) => id === 'notice');
-
-    expect(notice?.body).toHaveLength(4);
-    expect(notice?.links?.map(({ href }) => href)).toEqual([
-      RELEASES[0]?.noticeUrl,
-      'https://www.commission-des-sondages.fr',
-    ]);
-  });
-
   it("points to the app's own page for the full list of licences", () => {
-    const credits = buildAboutSections(legal('fr'), []).find(({ id }) => id === 'credits');
+    const credits = buildAboutSections(legal('fr')).find(({ id }) => id === 'credits');
 
     expect(textOf(credits?.body.at(-1))).toMatch(/La liste complète est dans «\u00a0Licences\u00a0»/);
   });
@@ -176,7 +158,6 @@ describe('release notices', () => {
       heading: 'Version 1.1.0, publiée le 2 mars 2027',
       frozen: 'Données figées dans la version 1.1.0 du jeu.',
       pollsLabel: "Sondages d'origine",
-      noticeLink: { label: 'La notice de cette simulation', href: RELEASES[0]?.noticeUrl },
     });
     expect(latest?.polls[0]?.rows).toEqual([
       { label: 'Institut', value: 'Institut A' },
@@ -187,33 +168,9 @@ describe('release notices', () => {
       { label: "Marges d'erreur", value: 'Entre 1,4 et 3,1 points', lang: 'fr' },
     ]);
     expect(first).toMatchObject({ heading: 'Version 1.0.0, publiée le 10 février 2027', polls: [] });
-    expect(first?.noticeLink).toBeUndefined();
   });
 
   it('shows nothing before the first store release', () => {
     expect(buildReleaseNotices(legal('en'), 'en')).toEqual([]);
-  });
-});
-
-describe('correction', () => {
-  it('shows nothing until the Commission orders one', () => {
-    expect(buildCorrection(page('fr'), 'fr', null)).toBeUndefined();
-  });
-
-  it('shows its French or English text, and the English one in the other languages', () => {
-    expect(buildCorrection(page('fr-CH'), 'fr-CH', CORRECTION)).toEqual({
-      title: 'Mise au point',
-      date: 'Publiée le 12 avril 2027',
-      text: 'Texte de la mise au point.',
-      lang: undefined,
-    });
-    expect(buildCorrection(page('en'), 'en', CORRECTION)).toMatchObject({
-      text: 'Text of the correction.',
-      lang: undefined,
-    });
-    expect(buildCorrection(page('en'), 'de', CORRECTION)).toMatchObject({
-      text: 'Text of the correction.',
-      lang: 'en',
-    });
   });
 });

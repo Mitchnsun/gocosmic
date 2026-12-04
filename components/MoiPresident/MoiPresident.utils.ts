@@ -1,11 +1,5 @@
 import type { LegalSection } from '@/components/LegalDocument';
-import {
-  type AppRelease,
-  getFiledNoticeUrl,
-  MOI_PRESIDENT_LINKS,
-  MOI_PRESIDENT_RELEASES,
-  type MoiPresidentLinkId,
-} from '@/data/moi-president';
+import { MOI_PRESIDENT_LINKS, type MoiPresidentLinkId } from '@/data/moi-president';
 
 import type { MoiPresidentLegalPage, MoiPresidentLegalRoute } from './MoiPresident.types';
 
@@ -110,26 +104,9 @@ function buildSections(
   });
 }
 
-/**
- * « À propos du jeu », the app's sections word for word (the app prevails, PO, 25/11/2026). Once the notice of the
- * latest version is filed with the Commission des sondages, the notice section also links to it.
- */
-export function buildAboutSections(
-  t: Translator,
-  releases: readonly AppRelease[] = MOI_PRESIDENT_RELEASES
-): LegalSection[] {
-  const filedNoticeUrl = getFiledNoticeUrl(releases);
-  const sections = buildSections(t, 'about', ABOUT_SECTIONS);
-  if (!filedNoticeUrl) return sections;
-
-  return sections.map((section) =>
-    section.id === 'notice'
-      ? {
-          ...section,
-          links: [{ label: t('about.sections.notice.filed_link'), href: filedNoticeUrl }, ...(section.links ?? [])],
-        }
-      : section
-  );
+/** « À propos du jeu », the app's sections word for word (the app prevails, PO, 25/11/2026). */
+export function buildAboutSections(t: Translator): LegalSection[] {
+  return buildSections(t, 'about', ABOUT_SECTIONS);
 }
 
 /** The legal notice's sections. */

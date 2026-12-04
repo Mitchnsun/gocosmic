@@ -27,8 +27,7 @@ const renderDocument = () =>
       title="Legal notice"
       updated="Last updated: 11 November 2026"
       intro="Who publishes the game."
-      sections={SECTIONS}
-      banner={<p>Correction banner</p>}>
+      sections={SECTIONS}>
       <p>Closing note</p>
     </LegalDocument>
   );
@@ -64,12 +63,11 @@ describe('LegalDocument', () => {
     expect(getByRole('link', { name: 'cnil.fr' })).toHaveAttribute('target', '_blank');
   });
 
-  it('puts the banner before the sections and the closing note after them', () => {
+  it('puts the closing note after the sections', () => {
     const { getByText } = renderDocument();
     const order = (a: string, b: string) =>
       getByText(a).compareDocumentPosition(getByText(b)) & Node.DOCUMENT_POSITION_FOLLOWING;
 
-    expect(order('Correction banner', 'Publisher')).toBeTruthy();
     expect(order('Further content', 'Closing note')).toBeTruthy();
   });
 

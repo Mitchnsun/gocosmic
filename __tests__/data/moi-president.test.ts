@@ -1,10 +1,4 @@
-import {
-  type AppRelease,
-  getFiledNoticeUrl,
-  MOI_PRESIDENT_CORRECTION,
-  MOI_PRESIDENT_LINKS,
-  MOI_PRESIDENT_RELEASES,
-} from '@/data/moi-president';
+import { type AppRelease, MOI_PRESIDENT_LINKS, MOI_PRESIDENT_RELEASES } from '@/data/moi-president';
 import { ROUTE_FALLBACK_LANGUAGES } from '@/i18n/routing';
 
 import { RELEASES } from '../moi-president-fixtures';
@@ -18,12 +12,11 @@ function expectValidReleases(releases: readonly AppRelease[]) {
   expect(dates).toEqual([...dates].sort().reverse());
   expect(new Set(releases.map(({ version }) => version)).size).toBe(releases.length);
 
-  for (const { version, publishedOn, polls, noticeUrl } of releases) {
+  for (const { version, publishedOn, polls } of releases) {
     expect(version).toMatch(/^\d+\.\d+\.\d+$/);
     expect(publishedOn).toMatch(ISO_DATE);
-    if (noticeUrl) expect(noticeUrl).toMatch(/^https:\/\/www\.commission-des-sondages\.fr\//);
     for (const poll of polls) {
-      // Every mention art. 2 of the law asks for, copied from the poll's own notice at the Commission.
+      // Every mention of the poll, copied from its own notice at the Commission.
       for (const value of [poll.institute, poll.sample, poll.question, poll.marginOfError])
         expect(value.trim()).not.toBe('');
       expect(poll.sponsors.length).toBeGreaterThan(0);
@@ -35,20 +28,13 @@ function expectValidReleases(releases: readonly AppRelease[]) {
 }
 
 describe("Moi Président's data", () => {
-  it('lists no version before the first store release, so the pages say nothing about a filed notice', () => {
+  it('lists no version before the first store release', () => {
     expect(MOI_PRESIDENT_RELEASES).toEqual([]);
-    expect(getFiledNoticeUrl()).toBeUndefined();
-    expect(MOI_PRESIDENT_CORRECTION).toBeNull();
   });
 
   it('keeps every published version complete, the latest first', () => {
     expectValidReleases(MOI_PRESIDENT_RELEASES);
     expectValidReleases(RELEASES);
-  });
-
-  it('takes the filed notice of the latest version only', () => {
-    expect(getFiledNoticeUrl(RELEASES)).toBe(RELEASES[0]?.noticeUrl);
-    expect(getFiledNoticeUrl(RELEASES.slice(1))).toBeUndefined();
   });
 
   it('links secure sites and the support address only', () => {

@@ -1,5 +1,3 @@
-export { CorrectionNotice } from './CorrectionNotice';
-export { buildCorrection } from './CorrectionNotice.utils';
 export { buildLegalPointer, buildTermsVersions, formatDocumentDate } from './LegalPage.utils';
 export { LegalPagePointer } from './LegalPagePointer';
 export {

@@ -434,7 +434,7 @@
           "paragraphs": [
             {
               "lead": "Fictional figures, from a simulation.",
-              "text": "The scores, rankings, “polls”, trends and results shown in the game come from a simulation. It starts from real polls (see “Notice of the simulation”) and transforms them in every game: its figures measure nobody’s opinion and predict neither the voting intentions nor the result of the real election. French law no. 77-808 of 19 July 1977 treats a vote simulation made from polls as a poll: its notice can be consulted at the Commission des sondages."
+              "text": "The scores, rankings, “polls”, trends and results shown in the game come from a simulation. It starts from real polls (see “Notice of the simulation”) and transforms them in every game: its figures measure nobody’s opinion and predict neither the voting intentions nor the result of the real election. They are not polls within the meaning of French law no. 77-808 of 19 July 1977: read them with caution."
             },
             {
               "lead": "The die, the mark of the game’s figures.",
@@ -456,13 +456,17 @@
               "text": "Simulation made by Matthieu Compérat (Cosmic Studio) on their own account, from 8 polls of first-round voting intentions for the 2027 presidential election, carried out by OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive and Cluster17, whose fieldwork ended between 10 and 30 November 2026. The page “The polls of the simulation” lists them, with their sponsors, dates and samples. The game transforms them in every game, and its figures are fictional."
             },
             {
-              "text": "Every poll has margins of error. The margins shown in the game are a game rule."
+              "lead": "Not polls.",
+              "text": "The game’s “polls” are not polls within the meaning of French law no. 77-808 of 19 July 1977: nobody is asked anything. Consulted, the Commission des sondages found on 4 December 2026 that the game falls outside the scope of this law. It therefore does not review the game’s figures, and no notice of the simulation is filed with it."
             },
             {
-              "text": "Anyone can consult the notice of this simulation at the Commission des sondages. Data frozen in version 0.3.0 of the game."
+              "lead": "To be read with caution.",
+              "text": "The game’s figures depend on your choices and on the chance of each game. They predict neither the voting intentions nor the result of the real election. The margins of error shown are a game rule, not those of a poll. Never present a figure of the game as a poll."
+            },
+            {
+              "text": "Data frozen in version 0.3.0 of the game."
             }
           ],
-          "filed_link": "The notice of this simulation",
           "frozen": "Data frozen in version {version} of the game.",
           "release": "Version {version}, published on {date}",
           "polls": "Source polls",

@@ -7,7 +7,7 @@
     "eyebrow": "Mobile game · iOS and Android",
     "title": "Moi Président",
     "icon_alt": "Moi Président icon",
-    "lead": "A satirical simulation game. The characters and the parties are fictional and parodic; the scores come from a simulation: they are fictional figures. The game is not affiliated with any governmental organisation, party or activist association, and has no link with any candidate or polling institute. No voting instruction.",
+    "lead": "A satirical simulation game. The characters and the parties are fictional and parodic; the scores come from a simulation: they are fictional figures. The game’s “polls” are not polls within the meaning of the French law of 19 July 1977: read them with caution. The game is not affiliated with any governmental organisation, party or activist association, and has no link with any candidate or polling institute. No voting instruction.",
     "categories": [
       "Games",
       "Role-playing",
@@ -23,10 +23,6 @@
       "legal_notice": "Legal notice",
       "terms": "Terms of use",
       "about": "About the game"
-    },
-    "correction": {
-      "title": "Correction",
-      "date": "Published on {date}"
     }
   }
 }

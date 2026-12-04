@@ -13,15 +13,14 @@ import MoiPresidentPrivacyPage, {
   generateMetadata as privacyMetadata,
 } from '@/app/[locale]/apps/moi-president/privacy/page';
 import MoiPresidentTermsPage, { generateMetadata as termsMetadata } from '@/app/[locale]/apps/moi-president/terms/page';
-import type { AppRelease, Correction } from '@/data/moi-president';
+import type { AppRelease } from '@/data/moi-president';
 import { redirect } from '@/i18n/navigation';
 
-import { CORRECTION, RELEASES } from '../moi-president-fixtures';
+import { RELEASES } from '../moi-president-fixtures';
 import { render, within } from '../test-utils';
 
 const state = vi.hoisted(() => ({
   locale: 'en',
-  correction: null as Correction | null,
   releases: [] as AppRelease[],
 }));
 
@@ -37,12 +36,9 @@ vi.mock('next-intl/server', () => ({
   },
 }));
 
-// No version is published and no correction ordered yet: the tests stand in their own.
+// No version is published yet: the tests stand in their own.
 vi.mock('@/data/moi-president', async (importOriginal) => ({
   ...(await importOriginal<typeof import('@/data/moi-president')>()),
-  get MOI_PRESIDENT_CORRECTION() {
-    return state.correction;
-  },
   get MOI_PRESIDENT_RELEASES() {
     return state.releases;
   },
@@ -51,7 +47,6 @@ vi.mock('@/data/moi-president', async (importOriginal) => ({
 const params = (locale: string) => ({ params: Promise.resolve({ locale }) });
 
 afterEach(() => {
-  state.correction = null;
   state.releases = [];
   vi.mocked(redirect).mockReset();
 });
@@ -91,15 +86,6 @@ describe('Moi Président presentation page', () => {
     expect(getByRole('heading', { level: 1, name: 'Moi Président' })).toBeInTheDocument();
     expect(getByRole('link', { name: 'Note legali (in inglese)' })).toHaveAttribute('hreflang', 'en-CH');
     expect(getByRole('link', { name: 'Informativa sulla privacy (in inglese)' })).toHaveAttribute('locale', 'en-CH');
-  });
-
-  it('opens on a correction, in English in the other languages', async () => {
-    state.correction = CORRECTION;
-    const { getByRole } = render(await MoiPresidentPage(params('de')));
-    const correction = getByRole('region', { name: 'Richtigstellung' });
-
-    expect(within(correction).getByText('Veröffentlicht am 12. April 2027')).toBeInTheDocument();
-    expect(within(correction).getByText('Text of the correction.')).toHaveAttribute('lang', 'en');
   });
 
   it('is indexed, with its own canonical URL in every language', async () => {
@@ -200,22 +186,17 @@ describe('Moi Président, about the game', () => {
     expect(getByRole('link', { name: 'Mentions légales' })).toHaveAttribute('href', '/apps/moi-president/legal-notice');
   });
 
-  it('adds a section per published version to the notice of the simulation, and a correction on top', async () => {
+  it('adds a section per published version to the notice of the simulation', async () => {
     state.releases = RELEASES;
-    state.correction = CORRECTION;
-    const { getByRole, container } = render(await MoiPresidentAboutPage(params('en')));
+    const { container } = render(await MoiPresidentAboutPage(params('en')));
     const notice = container.querySelector<HTMLElement>('section#notice')!;
 
-    expect(getByRole('region', { name: 'Correction' })).toHaveTextContent('Text of the correction.');
     expect(
       within(notice)
         .getAllByRole('heading', { level: 3 })
         .map((heading) => heading.textContent)
     ).toEqual(['Version 1.1.0, published on 2 March 2027', 'Version 1.0.0, published on 10 February 2027']);
-    expect(within(notice).getAllByRole('link', { name: 'The notice of this simulation' })[0]).toHaveAttribute(
-      'href',
-      RELEASES[0]?.noticeUrl
-    );
+    expect(within(notice).queryByRole('link', { name: 'The notice of this simulation' })).not.toBeInTheDocument();
   });
 
   it('stays out of search results, with its own French slug', async () => {

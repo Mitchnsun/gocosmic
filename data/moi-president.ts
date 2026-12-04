@@ -5,8 +5,9 @@
  */
 
 /**
- * A poll the simulation starts from, with the mentions art. 2 of law no. 77-808 asks of a vote simulation made
- * from polls: each one copied from the poll's own notice at the Commission des sondages, never guessed.
+ * A poll the simulation starts from, with its mentions, each one copied from the poll's own notice at the Commission
+ * des sondages, never guessed. The Commission found on 4/12/2026 that the game falls outside law no. 77-808
+ * (Mitchnsun/moi-president#178): the list says where the figures come from, no filing rests on it.
  */
 export interface SourcePoll {
   institute: string;
@@ -32,11 +33,6 @@ export interface AppRelease {
   publishedOn: string;
   /** The polls its data starts from. */
   polls: readonly SourcePoll[];
-  /**
-   * The notice of the simulation filed with the Commission des sondages for this version (art. 3), once filed:
-   * until then the pages say nothing about consulting it.
-   */
-  noticeUrl?: string;
 }
 
 /**
@@ -44,17 +40,6 @@ export interface AppRelease {
  * of a version are listed with it, once their list has been checked against the engine's data.
  */
 export const MOI_PRESIDENT_RELEASES: readonly AppRelease[] = [];
-
-/** A correction (« mise au point ») ordered by the Commission des sondages (art. 9), published the same day. */
-export interface Correction {
-  /** Day of publication, ISO. */
-  date: string;
-  /** Its text in French and English; the pages in the other languages show the English one. */
-  text: { fr: string; en: string };
-}
-
-/** The correction on show at the top of the presentation page and of the legal notice, if the Commission orders one. */
-export const MOI_PRESIDENT_CORRECTION: Correction | null = null;
 
 /** The sites the legal pages link to, as the app's legal notice does (`LEGAL_LINKS` in the app's `utils/legal.ts`). */
 export const MOI_PRESIDENT_LINKS = {
@@ -67,11 +52,6 @@ export const MOI_PRESIDENT_LINKS = {
 } as const;
 
 export type MoiPresidentLinkId = keyof typeof MOI_PRESIDENT_LINKS;
-
-/** The notice of the latest published version, once filed with the Commission des sondages. */
-export function getFiledNoticeUrl(releases: readonly AppRelease[] = MOI_PRESIDENT_RELEASES): string | undefined {
-  return releases[0]?.noticeUrl;
-}
 
 /** A version of the game's terms of use and the day it applies from. */
 export interface TermsVersion {
@@ -96,5 +76,5 @@ export const MOI_PRESIDENT_TERMS_VERSIONS: readonly [TermsVersion, ...TermsVersi
 export const MOI_PRESIDENT_LEGAL_DATES = {
   legalNotice: '2026-12-02',
   privacy: '2026-11-26',
-  about: '2026-12-02',
+  about: '2026-12-04',
 } as const;

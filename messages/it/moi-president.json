@@ -7,7 +7,7 @@
     "eyebrow": "Gioco per smartphone · iOS e Android",
     "title": "Moi Président",
     "icon_alt": "Icona di Moi Président",
-    "lead": "Gioco di simulazione satirico. I personaggi e i partiti sono fittizi e parodistici; i punteggi provengono da una simulazione: sono cifre fittizie. Il gioco non è affiliato ad alcuna organizzazione governativa, ad alcun partito né ad alcuna associazione militante, e non ha alcun legame con alcuna candidatura né con alcun istituto di sondaggi. Nessuna indicazione di voto.",
+    "lead": "Gioco di simulazione satirico. I personaggi e i partiti sono fittizi e parodistici; i punteggi provengono da una simulazione: sono cifre fittizie. I «sondaggi» del gioco non sono sondaggi ai sensi della legge francese del 19 luglio 1977: vanno interpretati con prudenza. Il gioco non è affiliato ad alcuna organizzazione governativa, ad alcun partito né ad alcuna associazione militante, e non ha alcun legame con alcuna candidatura né con alcun istituto di sondaggi. Nessuna indicazione di voto.",
     "categories": [
       "Giochi",
       "Giochi di ruolo",
@@ -23,10 +23,6 @@
       "legal_notice": "Note legali (in inglese)",
       "terms": "Condizioni d'uso (in inglese)",
       "about": "Informazioni sul gioco (in inglese)"
-    },
-    "correction": {
-      "title": "Rettifica",
-      "date": "Pubblicata il {date}"
     }
   }
 }

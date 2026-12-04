@@ -1,4 +1,4 @@
-import type { AppRelease, Correction } from '@/data/moi-president';
+import type { AppRelease } from '@/data/moi-president';
 
 /**
  * Made-up versions of Moi Président for the tests of its notice: no version is published yet, and these polls
@@ -8,7 +8,6 @@ export const RELEASES: AppRelease[] = [
   {
     version: '1.1.0',
     publishedOn: '2027-03-02',
-    noticeUrl: 'https://www.commission-des-sondages.fr/notices/example-1.1.0.pdf',
     polls: [
       {
         institute: 'Institut A',
@@ -23,8 +22,3 @@ export const RELEASES: AppRelease[] = [
   },
   { version: '1.0.0', publishedOn: '2027-02-10', polls: [] },
 ];
-
-export const CORRECTION: Correction = {
-  date: '2027-04-12',
-  text: { fr: 'Texte de la mise au point.', en: 'Text of the correction.' },
-};
