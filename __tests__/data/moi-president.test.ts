@@ -1,4 +1,4 @@
-import { type AppRelease, MOI_PRESIDENT_LINKS, MOI_PRESIDENT_RELEASES } from '@/data/moi-president';
+import { type AppRelease, getAppStoreUrl, MOI_PRESIDENT_LINKS, MOI_PRESIDENT_RELEASES } from '@/data/moi-president';
 import { ROUTE_FALLBACK_LANGUAGES } from '@/i18n/routing';
 
 import { RELEASES } from '../moi-president-fixtures';
@@ -43,5 +43,23 @@ describe("Moi Président's data", () => {
 
   it('publishes in English every page whose other languages fall back to it', () => {
     for (const languages of Object.values(ROUTE_FALLBACK_LANGUAGES)) expect(languages).toContain('en');
+  });
+});
+
+describe("Moi Président's App Store page", () => {
+  const page = 'app/moi-pr%C3%A9sident/id6834089674';
+
+  it("opens the storefront of the page's language", () => {
+    expect(getAppStoreUrl('fr')).toBe(`https://apps.apple.com/fr/${page}`);
+    expect(getAppStoreUrl('it')).toBe(`https://apps.apple.com/it/${page}`);
+    expect(getAppStoreUrl('de')).toBe(`https://apps.apple.com/de/${page}`);
+    expect(getAppStoreUrl('es')).toBe(`https://apps.apple.com/es/${page}`);
+    expect(getAppStoreUrl('en')).toBe(`https://apps.apple.com/us/${page}`);
+  });
+
+  it("opens the Swiss storefront for a Swiss locale, in the page's language", () => {
+    expect(getAppStoreUrl('fr-CH')).toBe(`https://apps.apple.com/ch/${page}?l=fr`);
+    expect(getAppStoreUrl('de-CH')).toBe(`https://apps.apple.com/ch/${page}?l=de`);
+    expect(getAppStoreUrl('en-CH')).toBe(`https://apps.apple.com/ch/${page}?l=en`);
   });
 });

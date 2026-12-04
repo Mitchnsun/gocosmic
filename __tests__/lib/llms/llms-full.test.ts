@@ -281,7 +281,9 @@ describe('buildLlmsFull', () => {
     expect(game).toContain(
       'Mobile game · iOS and Android. A satirical simulation game. The characters and the parties are fictional and parodic;'
     );
-    expect(game).toContain('Games · Role-playing · Strategy. Coming soon to the App Store and Google Play.');
+    expect(game).toContain(
+      'Games · Role-playing · Strategy. [Download on the App Store](https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674). Coming soon to Google Play.'
+    );
     expect(game).toContain(
       'For a question, a problem or a remark about the game, write to us. [Write to support@gocosmic.dev](mailto:support@gocosmic.dev)'
     );

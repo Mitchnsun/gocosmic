@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { LEGAL_PAGES, MoiPresidentHero, MoiPresidentSupport } from '@/components/MoiPresident';
 import type { MoiPresidentLegalPage } from '@/components/MoiPresident/MoiPresident.types';
-import { MOI_PRESIDENT_LINKS } from '@/data/moi-president';
+import { getAppStoreUrl, MOI_PRESIDENT_LINKS } from '@/data/moi-president';
 import { DEFAULT_LANGUAGE, type Locale, localeWithLanguage } from '@/i18n/locales';
 import { hasRoute } from '@/i18n/route-locales';
 import { buildPageMetadata } from '@/lib/seo';
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildPageMetadata({ locale, routeKey: ROUTE, title: t('meta.title'), description: t('meta.description') });
 }
 
-/** Moi Président, the studio's mobile game: what it is, and its support, the App Store's support URL (#176). */
+/** Moi Président, the studio's mobile game: what it is, its App Store page, and its support, the App Store's support URL (#176). */
 export default async function MoiPresidentPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -41,7 +41,8 @@ export default async function MoiPresidentPage({ params }: { params: Promise<{ l
         title={t('title')}
         lead={t('lead')}
         categories={t.raw('categories') as string[]}
-        storesSoon={t('stores_soon')}
+        appStore={{ label: t('app_store'), href: getAppStoreUrl(locale), newTab: t('app_store_new_tab') }}
+        playSoon={t('play_soon')}
         icon={{ src: '/apps/moi-president/app-icon.png', alt: t('icon_alt') }}
       />
       <MoiPresidentSupport

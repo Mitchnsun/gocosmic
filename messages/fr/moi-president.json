@@ -13,7 +13,9 @@
       "Jeu de rôle",
       "Stratégie"
     ],
-    "stores_soon": "Bientôt sur l'App Store et Google Play",
+    "app_store": "Télécharger dans l'App Store",
+    "app_store_new_tab": "ouvre l'App Store dans un nouvel onglet",
+    "play_soon": "Bientôt sur Google Play",
     "support": {
       "eyebrow": "Support",
       "title": "Une question sur le jeu ?",
