@@ -15,6 +15,8 @@ interface LegalDocumentProps {
   /** Lead under the date line; a document of the game's has none, as in the app. */
   intro?: string;
   sections: readonly LegalSection[];
+  /** Block between the intro and the sections, e.g. the notice of terms no longer in force. */
+  banner?: ReactNode;
   /** Closing note after the sections, e.g. a pointer to another legal page. */
   children?: ReactNode;
 }
@@ -23,7 +25,7 @@ interface LegalDocumentProps {
  * Layout shared by the legal notices, privacy policies and terms of sale of the site and of the studio's apps:
  * readable column, one card per section.
  */
-export function LegalDocument({ eyebrow, title, updated, intro, sections, children }: LegalDocumentProps) {
+export function LegalDocument({ eyebrow, title, updated, intro, sections, banner, children }: LegalDocumentProps) {
   return (
     <div className={cn('bg-bg text-fg', SECTION_Y, PAGE_TOP)}>
       <div className={cn(CONTAINER, 'flex max-w-4xl flex-col gap-10')}>
@@ -41,6 +43,8 @@ export function LegalDocument({ eyebrow, title, updated, intro, sections, childr
             <p className="text-fg-2 max-w-[64ch] text-lg leading-relaxed text-pretty whitespace-pre-line">{intro}</p>
           )}
         </div>
+
+        {banner}
 
         <div className="flex flex-col gap-4">
           {sections.map((section) => (

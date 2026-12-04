@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
-- Moi Président's terms of use move to version 2, in force from 4 December 2026, with a new article on the optional in-app purchases, and link each previous version from their list of versions
+- Moi Président's terms of use move to version 2, in force from 4 December 2026, with a new article on the optional in-app purchases, which also says that a minor buys only with a parent's agreement and that cancellations and refunds go through the store, and link each previous version from their list of versions
 - Moi Président's privacy policy and legal notice now say what the App Store or Google Play handles when you make a purchase, and are dated 4 December 2026
 
 ## [2.8.3] - 2026-12-04

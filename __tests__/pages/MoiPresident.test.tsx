@@ -106,7 +106,7 @@ describe('Moi Président privacy policy', () => {
     const { getByRole, getAllByRole, getByText } = render(await MoiPresidentPrivacyPage(params('en')));
 
     expect(getByRole('heading', { level: 1, name: 'Privacy policy' })).toBeInTheDocument();
-    expect(getByText('Updated on 30 November 2026')).toBeInTheDocument();
+    expect(getByText('Updated on 4 December 2026')).toBeInTheDocument();
     const headings = getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent);
     expect(headings).toHaveLength(15);
     expect(headings).toContain('In-app purchases');
@@ -153,13 +153,13 @@ describe('Moi Président terms of use', () => {
     const { getByRole, getAllByRole, getByText } = render(await MoiPresidentTermsPage(params('fr')));
 
     expect(getByRole('heading', { level: 1, name: "Conditions générales d'utilisation" })).toBeInTheDocument();
-    expect(getByText('Version 2, en vigueur depuis le 30 novembre 2026')).toBeInTheDocument();
+    expect(getByText('Version 2, en vigueur depuis le 4 décembre 2026')).toBeInTheDocument();
     const headings = getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent);
     expect(headings).toHaveLength(16);
     expect(headings.slice(0, 2)).toEqual(['Préambule', '1. Objet et nature du jeu']);
     expect(headings).toContain('5. Achats intégrés');
     expect(headings.at(-1)).toBe('Versions de ces conditions');
-    expect(getByText('Version 2, en vigueur depuis le 30 novembre 2026 (version en vigueur)')).toBeInTheDocument();
+    expect(getByText('Version 2, en vigueur depuis le 4 décembre 2026 (version en vigueur)')).toBeInTheDocument();
     expect(getByText('Version 1, en vigueur depuis le 25 novembre 2026')).toBeInTheDocument();
     expect(getByRole('link', { name: 'Lire la version 1' })).toHaveAttribute('href', '/apps/moi-president/terms/v1');
     expect(getByRole('link', { name: "Le contrat de licence standard d'Apple" })).toHaveAttribute(
@@ -183,8 +183,8 @@ describe('Moi Président terms of use, version 1', () => {
     const { getByRole, getAllByRole, getByText } = render(await MoiPresidentTermsV1Page(params('fr')));
 
     expect(getByRole('heading', { level: 1, name: "Conditions générales d'utilisation" })).toBeInTheDocument();
-    expect(getByText('Version 1, en vigueur du 25 novembre 2026 au 30 novembre 2026')).toBeInTheDocument();
-    expect(getByText(/la version 2 l'a remplacée le 30 novembre 2026/)).toBeInTheDocument();
+    expect(getByText('Version 1, en vigueur du 25 novembre 2026 au 4 décembre 2026')).toBeInTheDocument();
+    expect(getByText(/la version 2 l'a remplacée le 4 décembre 2026/)).toBeInTheDocument();
     expect(getByRole('link', { name: 'Lire la version en vigueur' })).toHaveAttribute(
       'href',
       '/apps/moi-president/terms'
@@ -203,7 +203,7 @@ describe('Moi Président terms of use, version 1', () => {
       'https://www.gocosmic.dev/fr/applications/moi-president/conditions-utilisation/v1'
     );
     const { getByText } = render(await MoiPresidentTermsV1Page(params('en')));
-    expect(getByText('Version 1, in force from 25 November 2026 to 30 November 2026')).toBeInTheDocument();
+    expect(getByText('Version 1, in force from 25 November 2026 to 4 December 2026')).toBeInTheDocument();
   });
 });
 
