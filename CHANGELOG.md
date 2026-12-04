@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.8.3] - 2026-12-04
+
+### Changed
+
+- Moi Président's "About the game" page now says that the game's "polls" are not polls within the meaning of the French law of 19 July 1977, as the Commission des sondages found, and asks readers to interpret them with caution; it is dated 4 December 2026
+- The presentation page of Moi Président says the same in every language
+
 ## [2.8.2] - 2026-12-02
 
 ### Changed

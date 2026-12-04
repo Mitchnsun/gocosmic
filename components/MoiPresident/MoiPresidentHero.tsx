@@ -1,5 +1,4 @@
 import Image from 'next/image';
-import type { ReactNode } from 'react';
 
 import { SectionHeading } from '@/components/SectionHeading';
 import { Chip } from '@/design-system/chip';
@@ -16,24 +15,13 @@ interface MoiPresidentHeroProps {
   /** Where the game will be, until its store pages exist. */
   storesSoon: string;
   icon: { src: string; alt: string };
-  /** A correction ordered by the Commission des sondages, above everything else. */
-  banner?: ReactNode;
 }
 
 /** Intro of the game's page: its icon, what it is, its genres and its stores. */
-export function MoiPresidentHero({
-  eyebrow,
-  title,
-  lead,
-  categories,
-  storesSoon,
-  icon,
-  banner,
-}: MoiPresidentHeroProps) {
+export function MoiPresidentHero({ eyebrow, title, lead, categories, storesSoon, icon }: MoiPresidentHeroProps) {
   return (
     <section aria-labelledby="moi-president-title" className={cn('bg-bg', SECTION_Y, PAGE_TOP)}>
       <div className={cn(CONTAINER, 'flex flex-col gap-10')}>
-        {banner}
         <div className="grid items-start gap-8 md:grid-cols-[auto_1fr] md:gap-12">
           <Image
             src={icon.src}

@@ -1,18 +1,6 @@
-import { CorrectionNotice, MoiPresidentHero, MoiPresidentSupport, ReleaseNotice } from '@/components/MoiPresident';
+import { MoiPresidentHero, MoiPresidentSupport, ReleaseNotice } from '@/components/MoiPresident';
 
 import { render, within } from '../../test-utils';
-
-describe('CorrectionNotice', () => {
-  it('titles the correction, dates it and marks a text in another language', () => {
-    const { getByRole, getByText } = render(
-      <CorrectionNotice title="Richtigstellung" date="Veröffentlicht am 12. April 2027" text="Text." lang="en" />
-    );
-
-    expect(getByRole('region', { name: 'Richtigstellung' })).toBeInTheDocument();
-    expect(getByText('Veröffentlicht am 12. April 2027')).toBeInTheDocument();
-    expect(getByText('Text.')).toHaveAttribute('lang', 'en');
-  });
-});
 
 describe('ReleaseNotice', () => {
   const props = {
@@ -26,7 +14,6 @@ describe('ReleaseNotice', () => {
     const { getByRole } = render(
       <ReleaseNotice
         {...props}
-        noticeLink={{ label: 'The notice of this simulation', href: 'https://example.org/notice.pdf' }}
         polls={[
           {
             rows: [
@@ -48,10 +35,6 @@ describe('ReleaseNotice', () => {
     ).toEqual(['Institute', 'Question asked']);
     expect(within(poll).getByText('Pour qui voteriez-vous ?')).toHaveAttribute('lang', 'fr');
     expect(within(poll).getByRole('link', { name: "The poll's notice" })).toHaveAttribute('target', '_blank');
-    expect(within(version).getByRole('link', { name: 'The notice of this simulation' })).toHaveAttribute(
-      'href',
-      'https://example.org/notice.pdf'
-    );
   });
 
   it('shows no list for a version without polls', () => {
@@ -63,7 +46,7 @@ describe('ReleaseNotice', () => {
 });
 
 describe('MoiPresidentHero', () => {
-  it('shows the icon, the game, its genres, its stores and a correction above it all', () => {
+  it('shows the icon, the game, its genres and its stores', () => {
     const { getByRole, getByText } = render(
       <MoiPresidentHero
         eyebrow="Mobile game · iOS and Android"
@@ -72,7 +55,6 @@ describe('MoiPresidentHero', () => {
         categories={['Games', 'Role-playing', 'Strategy']}
         storesSoon="Coming soon to the App Store and Google Play"
         icon={{ src: '/apps/moi-president/app-icon.png', alt: 'Moi Président icon' }}
-        banner={<p>Correction</p>}
       />
     );
 
@@ -84,10 +66,6 @@ describe('MoiPresidentHero', () => {
         .map((item) => item.textContent)
     ).toEqual(['Games', 'Role-playing', 'Strategy']);
     expect(getByText('Coming soon to the App Store and Google Play')).toBeInTheDocument();
-    expect(
-      getByText('Correction').compareDocumentPosition(getByRole('heading', { level: 1 })) &
-        Node.DOCUMENT_POSITION_FOLLOWING
-    ).toBeTruthy();
   });
 });
 

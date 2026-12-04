@@ -1,15 +1,9 @@
 import type { Metadata } from 'next';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
-import {
-  buildCorrection,
-  CorrectionNotice,
-  LEGAL_PAGES,
-  MoiPresidentHero,
-  MoiPresidentSupport,
-} from '@/components/MoiPresident';
+import { LEGAL_PAGES, MoiPresidentHero, MoiPresidentSupport } from '@/components/MoiPresident';
 import type { MoiPresidentLegalPage } from '@/components/MoiPresident/MoiPresident.types';
-import { MOI_PRESIDENT_CORRECTION, MOI_PRESIDENT_LINKS } from '@/data/moi-president';
+import { MOI_PRESIDENT_LINKS } from '@/data/moi-president';
 import { DEFAULT_LANGUAGE, type Locale, localeWithLanguage } from '@/i18n/locales';
 import { hasRoute } from '@/i18n/route-locales';
 import { buildPageMetadata } from '@/lib/seo';
@@ -36,7 +30,6 @@ export default async function MoiPresidentPage({ params }: { params: Promise<{ l
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('moiPresident');
-  const correction = buildCorrection(t, locale, MOI_PRESIDENT_CORRECTION);
   // The legal pages exist in French and English only: the other languages link to the English version.
   const legalLocale = (route: string): Locale =>
     hasRoute(locale, route) ? (locale as Locale) : localeWithLanguage(locale, DEFAULT_LANGUAGE);
@@ -50,7 +43,6 @@ export default async function MoiPresidentPage({ params }: { params: Promise<{ l
         categories={t.raw('categories') as string[]}
         storesSoon={t('stores_soon')}
         icon={{ src: '/apps/moi-president/app-icon.png', alt: t('icon_alt') }}
-        banner={correction && <CorrectionNotice {...correction} />}
       />
       <MoiPresidentSupport
         eyebrow={t('support.eyebrow')}

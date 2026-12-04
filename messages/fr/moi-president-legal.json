@@ -434,7 +434,7 @@
           "paragraphs": [
             {
               "lead": "Des chiffres fictifs, issus d'une simulation.",
-              "text": "Les scores, classements, « sondages », tendances et résultats affichés dans le jeu sont produits par une simulation. Elle part de sondages réels (voir « Notice de la simulation ») et les transforme à chaque partie. Ses chiffres ne mesurent l'opinion de personne et ne prédisent ni les intentions de vote ni le résultat de l'élection réelle. La loi n° 77-808 du 19 juillet 1977 assimile à un sondage une simulation de vote réalisée à partir de sondages. La notice de la simulation du jeu est consultable auprès de la Commission des sondages."
+              "text": "Les scores, classements, « sondages », tendances et résultats affichés dans le jeu sont produits par une simulation. Elle part de sondages réels (voir « Notice de la simulation ») et les transforme à chaque partie. Ses chiffres ne mesurent l'opinion de personne et ne prédisent ni les intentions de vote ni le résultat de l'élection réelle. Ce ne sont pas des sondages au sens de la loi n° 77-808 du 19 juillet 1977 : interprétez-les avec prudence."
             },
             {
               "lead": "Le dé, marque des chiffres du jeu.",
@@ -456,13 +456,17 @@
               "text": "Simulation réalisée par Matthieu Compérat (Cosmic Studio), pour son propre compte, à partir de 8 sondages d'intentions de vote au premier tour de l'élection présidentielle de 2027, réalisés par OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive et Cluster17, dont le terrain s'est achevé entre le 10 et le 30 novembre 2026. La page « Les sondages de la simulation » les liste, avec leurs commanditaires, leurs dates et leurs échantillons. Le jeu les transforme à chaque partie, et ses chiffres sont fictifs."
             },
             {
-              "text": "Tout sondage est affecté de marges d'erreur. Les marges affichées dans le jeu sont une règle du jeu."
+              "lead": "Pas des sondages.",
+              "text": "Les « sondages » du jeu ne sont pas des sondages au sens de la loi n° 77-808 du 19 juillet 1977 : personne n'y est interrogé. Consultée, la Commission des sondages a estimé le 4 décembre 2026 que le jeu n'entre pas dans le champ de cette loi. Elle ne contrôle donc pas ses chiffres, et aucune notice de la simulation n'est déposée auprès d'elle."
             },
             {
-              "text": "Toute personne peut consulter la notice de cette simulation auprès de la Commission des sondages. Les données sont figées dans la version 0.3.0 du jeu."
+              "lead": "À interpréter avec prudence.",
+              "text": "Les chiffres du jeu dépendent de vos choix et du hasard de chaque partie. Ils ne prévoient ni les intentions de vote ni le résultat de l'élection réelle. Les marges d'erreur affichées sont une règle du jeu, et non celles d'un sondage. Ne présentez jamais un chiffre du jeu comme un sondage."
+            },
+            {
+              "text": "Les données sont figées dans la version 0.3.0 du jeu."
             }
           ],
-          "filed_link": "La notice de cette simulation",
           "frozen": "Données figées dans la version {version} du jeu.",
           "release": "Version {version}, publiée le {date}",
           "polls": "Sondages d'origine",

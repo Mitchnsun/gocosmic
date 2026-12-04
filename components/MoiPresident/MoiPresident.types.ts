@@ -1,13 +1,3 @@
-/** A correction ordered by the Commission des sondages, localized (`buildCorrection`). */
-export interface CorrectionProps {
-  title: string;
-  /** "Publiée le 12 avril 2027". */
-  date: string;
-  text: string;
-  /** Language of the text when it differs from the page's: the English one on the Spanish, German and Italian pages. */
-  lang?: string;
-}
-
 /** A link opening a site in a new tab. */
 export interface ExternalLink {
   label: string;
@@ -30,8 +20,6 @@ export interface ReleaseNoticeProps {
   frozen: string;
   pollsLabel: string;
   polls: SourcePollProps[];
-  /** The notice of this version filed with the Commission des sondages, once filed. */
-  noticeLink?: ExternalLink;
 }
 
 /**

@@ -12,12 +12,11 @@ export function buildReleaseNotices(
 ): ReleaseNoticeProps[] {
   const key = 'about.sections.notice';
 
-  return releases.map(({ version, publishedOn, polls, noticeUrl }) => ({
+  return releases.map(({ version, publishedOn, polls }) => ({
     id: `version-${version}`,
     heading: t(`${key}.release`, { version, date: formatReleaseDate(publishedOn, locale) }),
     frozen: t(`${key}.frozen`, { version }),
     pollsLabel: t(`${key}.polls`),
-    noticeLink: noticeUrl ? { label: t(`${key}.filed_link`), href: noticeUrl } : undefined,
     polls: polls.map((poll) => ({
       rows: [
         { label: t(`${key}.poll.institute`), value: poll.institute },

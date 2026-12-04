@@ -7,7 +7,7 @@
     "eyebrow": "Jeu mobile · iOS et Android",
     "title": "Moi Président",
     "icon_alt": "Icône de Moi Président",
-    "lead": "Jeu de simulation satirique. Les personnages et les partis sont fictifs et parodiques ; les scores viennent d'une simulation : ce sont des chiffres fictifs. Le jeu n'est affilié à aucune organisation gouvernementale, à aucun parti ni à aucune association militante, et n'a de lien avec aucun candidat ni institut de sondage. Aucune consigne de vote.",
+    "lead": "Jeu de simulation satirique. Les personnages et les partis sont fictifs et parodiques ; les scores viennent d'une simulation : ce sont des chiffres fictifs. Les « sondages » du jeu ne sont pas des sondages au sens de la loi du 19 juillet 1977 : à interpréter avec prudence. Le jeu n'est affilié à aucune organisation gouvernementale, à aucun parti ni à aucune association militante, et n'a de lien avec aucun candidat ni institut de sondage. Aucune consigne de vote.",
     "categories": [
       "Jeux",
       "Jeu de rôle",
@@ -23,10 +23,6 @@
       "legal_notice": "Mentions légales",
       "terms": "Conditions générales d'utilisation",
       "about": "À propos du jeu"
-    },
-    "correction": {
-      "title": "Mise au point",
-      "date": "Publiée le {date}"
     }
   }
 }

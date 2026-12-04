@@ -1,9 +1,8 @@
-import { ExternalTextLink } from './ExternalTextLink';
 import type { ReleaseNoticeProps } from './MoiPresident.types';
 import { SourcePoll } from './SourcePoll';
 
 /** A published version of the app in the notice of the simulation: its date, its frozen data and its polls. */
-export function ReleaseNotice({ id, heading, frozen, pollsLabel, polls, noticeLink }: ReleaseNoticeProps) {
+export function ReleaseNotice({ id, heading, frozen, pollsLabel, polls }: ReleaseNoticeProps) {
   const headingId = `${id}-heading`;
 
   return (
@@ -15,7 +14,6 @@ export function ReleaseNotice({ id, heading, frozen, pollsLabel, polls, noticeLi
         {heading}
       </h3>
       <p className="text-fg-2 leading-relaxed">{frozen}</p>
-      {noticeLink && <ExternalTextLink {...noticeLink} />}
       {polls.length > 0 && (
         <>
           <p id={`${id}-polls`} className="text-fg-3 text-2xs mt-2 font-mono tracking-[0.16em] uppercase">
