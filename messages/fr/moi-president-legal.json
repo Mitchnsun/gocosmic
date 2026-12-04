@@ -52,6 +52,10 @@
           "paragraphs": [
             {
               "text": "App Store (Apple) et Google Play (Google)."
+            },
+            {
+              "lead": "Les achats intégrés.",
+              "text": "Ils sont vendus et encaissés par le magasin d'où vous avez installé le jeu. Il reçoit ce qu'il faut pour le paiement (votre compte du magasin, le contenu acheté, son prix) et le traite selon sa propre politique de confidentialité. L'éditeur n'en reçoit que les relevés de ventes."
             }
           ]
         },
@@ -120,7 +124,7 @@
           "title": "Accès et âge",
           "paragraphs": [
             {
-              "text": "Le jeu est gratuit et s'utilise sans compte."
+              "text": "Le jeu se télécharge et se joue gratuitement, en entier, et s'utilise sans compte. Des contenus facultatifs peuvent s'y acheter (article 5)."
             },
             {
               "text": "Son âge minimal est celui des classifications des magasins d'applications : PEGI 7 sur Google Play et 13+ sur l'App Store. Ces classifications peuvent varier selon les pays."
@@ -143,6 +147,35 @@
             },
             {
               "text": "Un usage contraire à ces règles vous fait perdre le droit d'utiliser le jeu. Il n'entraîne aucune somme forfaitaire à payer. L'éditeur conserve les recours que la loi lui ouvre en cas de préjudice."
+            }
+          ]
+        },
+        "purchases": {
+          "title": "Achats intégrés",
+          "paragraphs": [
+            {
+              "lead": "Ce qui est vendu.",
+              "text": "Le jeu propose des contenus facultatifs à l'achat. Chaque offre dit ce qu'elle ouvre. Le jeu gratuit reste complet. Aucun achat ne change les tirages de la simulation : un achat ouvre des choix ou des contenus, jamais un meilleur tirage."
+            },
+            {
+              "lead": "Les mineurs.",
+              "text": "Si vous êtes mineure ou mineur, ne faites un achat qu'avec l'accord de la personne qui exerce l'autorité parentale. Les magasins proposent pour cela des contrôles parentaux : « Demander l'autorisation » sur l'App Store, Family Link sur Google Play."
+            },
+            {
+              "lead": "Le vendeur et le prix.",
+              "text": "L'achat passe par le système d'achat intégré de l'App Store ou de Google Play. Le magasin vend le contenu, encaisse le paiement et vous en envoie la confirmation, selon ses propres conditions. L'éditeur vous en concède la licence et reste responsable du contenu et de ses garanties. Le prix, toutes taxes comprises, est celui que le magasin affiche avant que vous confirmiez l'achat."
+            },
+            {
+              "lead": "Ce que vous obtenez.",
+              "text": "Un achat est unique : ni abonnement, ni renouvellement. Il étend au contenu acheté la licence de l'article 3, sur les appareils liés au même compte du magasin. Il n'a pas de valeur monétaire et ne peut être ni échangé, ni cédé."
+            },
+            {
+              "lead": "La restauration.",
+              "text": "Le jeu n'a pas de compte : votre achat est lié à votre compte de l'App Store ou de Google Play. Après une réinstallation, ou sur un autre appareil lié au même compte, « Restaurer mes achats » le rouvre. Un achat fait sur l'App Store ne se retrouve pas sur Google Play, ni l'inverse."
+            },
+            {
+              "lead": "La rétractation et les remboursements.",
+              "text": "Le contenu est fourni dès que le magasin confirme l'achat. Le droit de rétractation, l'annulation d'un achat et les remboursements s'exercent auprès du magasin qui vous l'a vendu, selon ses propres conditions."
             }
           ]
         },
@@ -175,7 +208,7 @@
           "title": "Données personnelles",
           "paragraphs": [
             {
-              "text": "La politique de confidentialité décrit ce que le jeu fait de vos données : elles restent sur votre appareil. Votre acceptation de ces conditions n'est mémorisée que sur votre appareil."
+              "text": "La politique de confidentialité décrit ce que le jeu fait de vos données : elles restent sur votre appareil. Votre acceptation de ces conditions n'est mémorisée que sur votre appareil. Un achat passe par le magasin, qui traite le paiement selon sa propre politique de confidentialité."
             }
           ]
         },
@@ -183,10 +216,13 @@
           "title": "Disponibilité et responsabilité",
           "paragraphs": [
             {
-              "text": "Le jeu est fourni gratuitement, à titre de divertissement. L'éditeur s'efforce de le corriger, sans pouvoir garantir qu'il soit exempt d'erreurs, qu'il fonctionne sans interruption ni qu'il reste disponible dans les magasins d'applications."
+              "text": "Le jeu est fourni à titre de divertissement. L'éditeur s'efforce de le corriger, sans pouvoir garantir qu'il soit exempt d'erreurs, qu'il fonctionne sans interruption ni qu'il reste disponible dans les magasins d'applications."
             },
             {
               "text": "L'éditeur ne répond pas des conséquences d'un usage du jeu contraire à l'article 4, ni du contenu des sites de tiers vers lesquels le jeu renvoie."
+            },
+            {
+              "text": "Un contenu acheté bénéficie des garanties légales de conformité que la loi de votre pays vous reconnaît."
             },
             {
               "text": "Rien dans ces conditions n'exclut ni ne limite la responsabilité de l'éditeur en cas de dommage corporel, de faute lourde ou de dol, ou de manquement à une obligation essentielle, ni aucun droit que la loi reconnaît aux consommatrices et aux consommateurs et qu'un contrat ne peut écarter."
@@ -218,7 +254,7 @@
           "title": "Durée et fin",
           "paragraphs": [
             {
-              "text": "Ces conditions s'appliquent tant que le jeu est installé sur votre appareil. Vous pouvez y mettre fin à tout moment en désinstallant le jeu, ce qui efface toutes ses données de votre appareil."
+              "text": "Ces conditions s'appliquent tant que le jeu est installé sur votre appareil. Vous pouvez y mettre fin à tout moment en désinstallant le jeu, ce qui efface toutes ses données de votre appareil. Vos achats restent liés à votre compte du magasin, qui les restaure si vous réinstallez le jeu."
             }
           ]
         },
@@ -257,6 +293,10 @@
             {
               "lead": "Google Play.",
               "text": "Si vous avez obtenu le jeu sur Google Play, ces conditions s'appliquent seules."
+            },
+            {
+              "lead": "Les paiements.",
+              "text": "Le paiement d'un achat intégré est régi par les conditions du magasin : celles des services multimédias d'Apple, ou celles de Google Play."
             }
           ]
         }
@@ -264,7 +304,203 @@
       "versions": {
         "title": "Versions de ces conditions",
         "item": "Version {version}, en vigueur depuis le {date}",
-        "current": "version en vigueur"
+        "current": "version en vigueur",
+        "read": "Lire la version {version}"
+      }
+    },
+    "termsArchive": {
+      "meta": {
+        "title": "Conditions générales d'utilisation de Moi Président, version {version} | Cosmic Studio",
+        "description": "La version {version} des conditions d'utilisation du jeu Moi Président, qui n'est plus en vigueur, conservée telle qu'elle a été publiée."
+      },
+      "version": "Version {version}, en vigueur du {from} au {to}",
+      "notice": "Cette version n'est plus en vigueur : la version {current} l'a remplacée le {date}. Elle reste publiée telle quelle, pour que vous puissiez relire les conditions que vous avez acceptées.",
+      "current": "Lire la version en vigueur",
+      "v1": {
+        "sections": {
+          "preamble": {
+            "title": "Préambule",
+            "paragraphs": [
+              {
+                "text": "Les présentes conditions générales d'utilisation (« les conditions ») régissent l'utilisation du jeu Moi Président (« le jeu »). Elles sont publiées en version {version}, en vigueur depuis le {date}."
+              },
+              {
+                "lead": "L'éditeur.",
+                "text": "Le jeu est édité par Matthieu Compérat, entrepreneur individuel (entreprise individuelle) exerçant sous le nom commercial Cosmic Studio, à Chêne-Bougeries (Suisse) (« l'éditeur ») ; e-mail : support@gocosmic.dev."
+              },
+              {
+                "lead": "Les parties.",
+                "text": "Ces conditions forment un contrat entre l'éditeur et vous, la personne qui utilise le jeu. Apple et Google, qui distribuent le jeu dans leurs magasins d'applications, n'y sont pas parties."
+              },
+              {
+                "lead": "L'acceptation.",
+                "text": "Pour utiliser le jeu, vous acceptez ces conditions au premier lancement, en cochant la case prévue à cet effet. Tant que vous ne les avez pas acceptées, le jeu reste inutilisable."
+              },
+              {
+                "lead": "La langue.",
+                "text": "Ces conditions sont rédigées en français et traduites en anglais. En cas de différence entre les deux versions, la version française fait foi."
+              }
+            ]
+          },
+          "object": {
+            "title": "Objet et nature du jeu",
+            "paragraphs": [
+              {
+                "text": "Moi Président est un jeu de simulation satirique : une œuvre de fiction humoristique et parodique, librement inspirée de l'actualité politique. Les adversaires, les partis, les événements et les dialogues sont fictifs, et les noms des adversaires et des partis sont volontairement détournés."
+              },
+              {
+                "text": "Les sondages, scores et résultats du jeu sont produits par une simulation. Ils n'ont aucune valeur de prévision et ne mesurent l'opinion de personne. Le jeu ne donne aucune consigne de vote."
+              },
+              {
+                "text": "Le jeu n'est affilié à aucune organisation gouvernementale, à aucun parti politique ni à aucune association militante, et n'est ni approuvé ni financé par l'un d'eux."
+              }
+            ]
+          },
+          "access": {
+            "title": "Accès et âge",
+            "paragraphs": [
+              {
+                "text": "Le jeu est gratuit et s'utilise sans compte."
+              },
+              {
+                "text": "Son âge minimal est celui des classifications des magasins d'applications : PEGI 7 sur Google Play et 13+ sur l'App Store. Ces classifications peuvent varier selon les pays."
+              }
+            ]
+          },
+          "licence": {
+            "title": "Licence d'utilisation",
+            "paragraphs": [
+              {
+                "text": "L'éditeur vous concède une licence personnelle, non exclusive et non transférable d'utilisation du jeu, sur vos appareils, pour un usage non commercial. Cette licence ne vous permet pas de copier, de décompiler ni de redistribuer le jeu, sous réserve des droits que la loi vous reconnaît et des licences des composants de tiers et du kit de campagne."
+              }
+            ]
+          },
+          "usage": {
+            "title": "Règles d'usage",
+            "paragraphs": [
+              {
+                "text": "N'utilisez pas le jeu ni ses captures d'écran pour tromper sur la réalité : ne les présentez pas comme un vrai sondage, un vrai résultat ou une vraie déclaration d'une candidate ou d'un candidat. Ne présentez pas le jeu comme un service officiel ni comme de la propagande électorale."
+              },
+              {
+                "text": "Un usage contraire à ces règles vous fait perdre le droit d'utiliser le jeu. Il n'entraîne aucune somme forfaitaire à payer. L'éditeur conserve les recours que la loi lui ouvre en cas de préjudice."
+              }
+            ]
+          },
+          "property": {
+            "title": "Propriété intellectuelle et éléments de tiers",
+            "paragraphs": [
+              {
+                "text": "Le jeu, ses textes, ses illustrations et son logo sont protégés. Les polices, les icônes et les bibliothèques de tiers sont utilisées selon leurs licences, listées dans « Crédits et licences »."
+              },
+              {
+                "lead": "Les personnes parodiées.",
+                "text": "Toute personne nommée, désignée ou parodiée dans le jeu peut demander la rectification ou le retrait d'un contenu en écrivant à support@gocosmic.dev. L'éditeur examine chaque demande et, s'il y fait droit, publie la correction dans une mise à jour du jeu."
+              }
+            ]
+          },
+          "thirdParties": {
+            "title": "Services et liens de tiers",
+            "paragraphs": [
+              {
+                "lead": "Le kit de campagne.",
+                "text": "Le kit de campagne est facultatif. Il se télécharge seulement à votre demande, depuis GitHub, un service de GitHub, Inc."
+              },
+              {
+                "lead": "Les liens de sources.",
+                "text": "Les liens de sources du jeu ouvrent des sites de tiers dans votre navigateur. Ces sites ont leurs propres conditions et leur propre politique de confidentialité."
+              }
+            ]
+          },
+          "data": {
+            "title": "Données personnelles",
+            "paragraphs": [
+              {
+                "text": "La politique de confidentialité décrit ce que le jeu fait de vos données : elles restent sur votre appareil. Votre acceptation de ces conditions n'est mémorisée que sur votre appareil."
+              }
+            ]
+          },
+          "liability": {
+            "title": "Disponibilité et responsabilité",
+            "paragraphs": [
+              {
+                "text": "Le jeu est fourni gratuitement, à titre de divertissement. L'éditeur s'efforce de le corriger, sans pouvoir garantir qu'il soit exempt d'erreurs, qu'il fonctionne sans interruption ni qu'il reste disponible dans les magasins d'applications."
+              },
+              {
+                "text": "L'éditeur ne répond pas des conséquences d'un usage du jeu contraire à l'article 4, ni du contenu des sites de tiers vers lesquels le jeu renvoie."
+              },
+              {
+                "text": "Rien dans ces conditions n'exclut ni ne limite la responsabilité de l'éditeur en cas de dommage corporel, de faute lourde ou de dol, ou de manquement à une obligation essentielle, ni aucun droit que la loi reconnaît aux consommatrices et aux consommateurs et qu'un contrat ne peut écarter."
+              }
+            ]
+          },
+          "changes": {
+            "title": "Modification des conditions",
+            "paragraphs": [
+              {
+                "lead": "Les motifs.",
+                "text": "L'éditeur ne peut modifier ces conditions que pour l'un de ces motifs : une évolution de la loi ou de la jurisprudence, la décision d'une autorité, une évolution des règles des magasins d'applications, ou une nouvelle fonction du jeu."
+              },
+              {
+                "lead": "L'information.",
+                "text": "Une nouvelle version vous est présentée dans le jeu avant de s'appliquer, avec un résumé de ses changements."
+              },
+              {
+                "lead": "Une nouvelle acceptation.",
+                "text": "Un changement important ne s'applique qu'une fois que vous l'avez accepté, de la même façon qu'au premier lancement. Continuer à jouer ne vaut pas acceptation. Jusque-là, votre campagne reste sur votre appareil, mais le jeu n'est plus utilisable. Une correction mineure, qui ne change ni vos droits ni vos obligations, ne demande pas de nouvelle acceptation."
+              },
+              {
+                "lead": "Les versions précédentes.",
+                "text": "Les versions précédentes de ces conditions restent consultables sur le site de l'éditeur."
+              }
+            ]
+          },
+          "term": {
+            "title": "Durée et fin",
+            "paragraphs": [
+              {
+                "text": "Ces conditions s'appliquent tant que le jeu est installé sur votre appareil. Vous pouvez y mettre fin à tout moment en désinstallant le jeu, ce qui efface toutes ses données de votre appareil."
+              }
+            ]
+          },
+          "law": {
+            "title": "Droit applicable et juridiction",
+            "paragraphs": [
+              {
+                "lead": "Le droit applicable.",
+                "text": "Ces conditions sont régies par le droit suisse. Si vous les acceptez en tant que consommatrice ou consommateur résidant dans un autre pays, ce choix ne vous prive pas de la protection des dispositions impératives de la loi de votre pays de résidence : en France, par exemple, celles du Code de la consommation."
+              },
+              {
+                "lead": "La juridiction.",
+                "text": "Si vous agissez en tant que consommatrice ou consommateur, vous pouvez saisir les tribunaux de Genève (Suisse) ou ceux de votre domicile, et l'éditeur ne peut agir contre vous que devant ces derniers. Dans les autres cas, les tribunaux de Genève sont compétents."
+              },
+              {
+                "lead": "La médiation.",
+                "text": "Aucun médiateur de la consommation n'est désigné à ce jour. Ces conditions ne vous privent d'aucun droit d'agir en justice."
+              }
+            ]
+          },
+          "severability": {
+            "title": "Divisibilité et langue",
+            "paragraphs": [
+              {
+                "text": "Si une clause de ces conditions est déclarée nulle ou inapplicable, les autres restent en vigueur. En cas de différence entre la version française et la version anglaise, la version française fait foi."
+              }
+            ]
+          },
+          "stores": {
+            "title": "Contrat de licence des magasins",
+            "paragraphs": [
+              {
+                "lead": "L'App Store.",
+                "text": "Si vous avez obtenu le jeu sur l'App Store, le contrat de licence standard d'Apple pour les applications (Licensed Application End User License Agreement) s'applique en complément de ces conditions. En cas de contradiction entre les deux, la disposition la plus favorable pour vous prévaut."
+              },
+              {
+                "lead": "Google Play.",
+                "text": "Si vous avez obtenu le jeu sur Google Play, ces conditions s'appliquent seules."
+              }
+            ]
+          }
+        }
       }
     },
     "privacy": {
@@ -279,7 +515,7 @@
           "title": "L'essentiel",
           "paragraphs": [
             {
-              "text": "Le jeu n'envoie aucune donnée à l'éditeur. Tout ce qu'il garde reste sur votre appareil, et supprimer l'application efface tout. L'éditeur ne reçoit que ce que vous lui écrivez."
+              "text": "Le jeu n'envoie aucune donnée à l'éditeur. Tout ce qu'il garde reste sur votre appareil, et supprimer l'application efface tout. L'éditeur ne reçoit que ce que vous lui écrivez. Un achat passe par l'App Store ou Google Play, jamais par l'éditeur."
             }
           ]
         },
@@ -319,7 +555,7 @@
           "title": "Ce qui reste sur votre appareil",
           "paragraphs": [
             {
-              "text": "Le jeu enregistre sur votre appareil, et nulle part ailleurs : le nom que vous choisissez, votre campagne en cours, l'historique de vos campagnes passées, votre progression et vos décorations, vos favoris des Dossiers, vos réglages (langue, thème, titre du jeu, note de l'équipe), les écrans déjà vus et votre acceptation des conditions d'utilisation (sa version et sa date). Le kit de campagne, si vous l'installez, y est enregistré aussi."
+              "text": "Le jeu enregistre sur votre appareil, et nulle part ailleurs : le nom que vous choisissez, votre campagne en cours, l'historique de vos campagnes passées, votre progression et vos décorations, vos favoris des Dossiers, vos réglages (langue, thème, titre du jeu, note de l'équipe), les écrans déjà vus, la liste des contenus que vous avez achetés et votre acceptation des conditions d'utilisation (sa version et sa date). Le kit de campagne, si vous l'installez, y est enregistré aussi."
             }
           ]
         },
@@ -347,6 +583,17 @@
             },
             {
               "text": "Ses fichiers viennent de GitHub, un service de GitHub, Inc. (États-Unis). Comme tout serveur, GitHub reçoit alors l'adresse IP de votre appareil. Le jeu n'envoie ni compte, ni identifiant, ni cookie. GitHub ne publie pas de durée de conservation de ces données : sa déclaration de confidentialité décrit ce qu'il en fait."
+            }
+          ]
+        },
+        "purchases": {
+          "title": "Les achats intégrés",
+          "paragraphs": [
+            {
+              "text": "Un achat se fait par le système d'achat intégré de l'App Store (Apple) ou de Google Play (Google). Le magasin traite le paiement et les données de votre compte selon sa propre politique de confidentialité. L'éditeur n'en reçoit que les relevés de ventes du magasin (le pays, le montant, un numéro de commande), jamais votre moyen de paiement."
+            },
+            {
+              "text": "Le jeu échange avec le magasin, par le système de votre appareil, seulement à votre demande : quand vous ouvrez une offre, pour en lire le prix, quand vous achetez, et quand vous restaurez vos achats. Au lancement, il reçoit seulement ce que le magasin lui transmet de lui-même, comme un achat confirmé plus tard ; sur Android, il confirme aussi à Google Play un achat resté en attente, que Google rembourserait sinon."
             }
           ]
         },

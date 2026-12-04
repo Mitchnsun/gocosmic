@@ -1,5 +1,10 @@
 import type { LegalSection } from '@/components/LegalDocument';
-import { MOI_PRESIDENT_LINKS, type MoiPresidentLinkId } from '@/data/moi-president';
+import {
+  type ArchivedTermsVersion,
+  MOI_PRESIDENT_ARCHIVED_TERMS,
+  MOI_PRESIDENT_LINKS,
+  type MoiPresidentLinkId,
+} from '@/data/moi-president';
 
 import type { MoiPresidentLegalPage, MoiPresidentLegalRoute } from './MoiPresident.types';
 
@@ -15,13 +20,17 @@ export interface Translator {
  */
 export const LEGAL_NOTICE_SECTIONS = ['publisher', 'director', 'hosts', 'distribution', 'reply'] as const;
 
-/** The terms of use: a preamble, then thirteen numbered articles (Mitchnsun/moi-president#512). */
+/**
+ * The terms of use in force: a preamble, then fourteen numbered articles (Mitchnsun/moi-president#512), the in-app
+ * purchases fifth since version 2 (Mitchnsun/moi-president#431).
+ */
 export const TERMS_SECTIONS = [
   'preamble',
   'object',
   'access',
   'licence',
   'usage',
+  'purchases',
   'property',
   'thirdParties',
   'data',
@@ -43,6 +52,7 @@ export const PRIVACY_SECTIONS = [
   'backups',
   'erase',
   'kit',
+  'purchases',
   'links',
   'permissions',
   'website',
@@ -86,10 +96,11 @@ function buildSections(
   t: Translator,
   page: MoiPresidentLegalPage,
   ids: readonly string[],
-  values: Record<string, string | number> = {}
+  values: Record<string, string | number> = {},
+  messages: string = page
 ): LegalSection[] {
   return ids.map((id, index) => {
-    const key = `${page}.sections.${id}`;
+    const key = `${messages}.sections.${id}`;
     const paragraphs = t.raw(`${key}.paragraphs`) as { lead?: string; text: string }[];
     const title = t(`${key}.title`);
     return {
@@ -117,6 +128,18 @@ export function buildLegalNoticeSections(t: Translator): LegalSection[] {
 /** The terms' sections: the preamble states the version in force and its date (`values`). */
 export function buildTermsSections(t: Translator, values: { version: number; date: string }): LegalSection[] {
   return buildSections(t, 'terms', TERMS_SECTIONS, values);
+}
+
+/**
+ * The frozen text of a version no longer in force, numbered and linked as the terms are: its preamble states its
+ * own version and date (`values`).
+ */
+export function buildArchivedTermsSections(
+  t: Translator,
+  version: ArchivedTermsVersion,
+  values: { version: number; date: string }
+): LegalSection[] {
+  return buildSections(t, 'terms', MOI_PRESIDENT_ARCHIVED_TERMS[version].sections, values, `termsArchive.v${version}`);
 }
 
 /** The privacy policy's sections. */

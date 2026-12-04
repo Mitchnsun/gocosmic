@@ -105,8 +105,9 @@ describe('next config legacy redirects', () => {
     }
     expect(find('/de-ch/apps/moi-president/kit-licences')?.destination).toBe('/en-ch/apps/moi-president/kit-licences');
     expect(find('/de/apps/moi-president/terms')?.destination).toBe('/en/apps/moi-president/terms');
-    // 5 pages × 6 locales: es, de, it and their Swiss versions; all of them temporary.
-    expect(redirects.filter((redirect) => !redirect.permanent)).toHaveLength(5 * 6);
+    expect(find('/it/applicazioni/moi-president/terms/v1')?.destination).toBe('/en/apps/moi-president/terms/v1');
+    // 6 pages × 6 locales: es, de, it and their Swiss versions; all of them temporary.
+    expect(redirects.filter((redirect) => !redirect.permanent)).toHaveLength(6 * 6);
   });
 
   it('no longer redirects the pricing slugs, which lead to the pricing page again', async () => {

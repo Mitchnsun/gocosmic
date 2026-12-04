@@ -228,6 +228,16 @@ export const routing = defineRouting({
       it: '/applicazioni/moi-president/terms',
     }),
 
+    // Version 1 of Moi Président's terms of use, no longer in force, its text frozen (art. 10 of the terms), in French
+    // and English (see `ROUTE_FALLBACK_LANGUAGES`); the other languages keep the English last segments
+    '/apps/moi-president/terms/v1': localized({
+      en: '/apps/moi-president/terms/v1',
+      fr: '/applications/moi-president/conditions-utilisation/v1',
+      es: '/aplicaciones/moi-president/terms/v1',
+      de: '/apps/moi-president/terms/v1',
+      it: '/applicazioni/moi-president/terms/v1',
+    }),
+
     // « À propos du jeu », the sections that left Moi Président's legal notice, with the notice of its simulation, in
     // French and English (see `ROUTE_FALLBACK_LANGUAGES`); the other languages keep the English last segment
     '/apps/moi-president/about': localized({
@@ -277,6 +287,7 @@ export const ROUTE_FALLBACK_LANGUAGES: Partial<Record<RouteKey, readonly Languag
   '/apps/moi-president/privacy': ['fr', 'en'],
   '/apps/moi-president/legal-notice': ['fr', 'en'],
   '/apps/moi-president/terms': ['fr', 'en'],
+  '/apps/moi-president/terms/v1': ['fr', 'en'],
   '/apps/moi-president/about': ['fr', 'en'],
   '/apps/moi-president/kit-licences': ['fr', 'en'],
 };

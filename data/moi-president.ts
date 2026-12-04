@@ -60,21 +60,50 @@ export interface TermsVersion {
 }
 
 /**
- * The versions of the game's terms of use, the one in force first, as the app's `TERMS_VERSION`
- * (Mitchnsun/moi-president#512). Never empty. The previous versions stay readable on the site (art. 9 of the
- * terms): when version 2 comes, the text of version 1 is to be kept on a frozen page of its own, which does not
- * exist yet since there is no previous version.
+ * The versions of the game's terms of use, the one in force first, as the app's `TERMS_VERSIONS`
+ * (Mitchnsun/moi-president#512). Never empty. The previous versions stay readable on the site (art. 10 of the
+ * terms): each keeps its text, frozen, on a page of its own (`MOI_PRESIDENT_ARCHIVED_TERMS`). Version 2 brought the
+ * in-app purchases (Mitchnsun/moi-president#431).
  */
 export const MOI_PRESIDENT_TERMS_VERSIONS: readonly [TermsVersion, ...TermsVersion[]] = [
+  { version: 2, effective: '2026-12-04' },
   { version: 1, effective: '2026-11-25' },
 ];
+
+/**
+ * The page of each version no longer in force, its text frozen in `moiPresidentLegal.termsArchive.v<version>`, and
+ * the articles of that text in order: a new version adds its predecessor here, with the sections it had.
+ */
+export const MOI_PRESIDENT_ARCHIVED_TERMS = {
+  1: {
+    route: '/apps/moi-president/terms/v1',
+    sections: [
+      'preamble',
+      'object',
+      'access',
+      'licence',
+      'usage',
+      'property',
+      'thirdParties',
+      'data',
+      'liability',
+      'changes',
+      'term',
+      'law',
+      'severability',
+      'stores',
+    ],
+  },
+} as const satisfies Record<number, { route: string; sections: readonly string[] }>;
+
+export type ArchivedTermsVersion = keyof typeof MOI_PRESIDENT_ARCHIVED_TERMS;
 
 /**
  * The day each of the game's other legal pages last changed: the legal notice and the privacy policy as the app's
  * `LEGAL_NOTICE_UPDATED` and `PRIVACY_UPDATED`; « À propos du jeu », the app's sections copied on that day.
  */
 export const MOI_PRESIDENT_LEGAL_DATES = {
-  legalNotice: '2026-12-02',
-  privacy: '2026-11-26',
+  legalNotice: '2026-12-04',
+  privacy: '2026-12-04',
   about: '2026-12-04',
 } as const;

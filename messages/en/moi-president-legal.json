@@ -52,6 +52,10 @@
           "paragraphs": [
             {
               "text": "App Store (Apple) and Google Play (Google)."
+            },
+            {
+              "lead": "In-app purchases.",
+              "text": "They are sold and paid for through the store you installed the game from. It receives what the payment needs (your store account, the content bought, its price) and processes it under its own privacy policy. The publisher only receives the sales reports."
             }
           ]
         },
@@ -120,7 +124,7 @@
           "title": "Access and age",
           "paragraphs": [
             {
-              "text": "The game is free and is used without an account."
+              "text": "The game is downloaded and played free of charge, in full, and is used without an account. Optional content may be bought in it (article 5)."
             },
             {
               "text": "Its minimum age is that of the app stores’ ratings: PEGI 7 on Google Play and 13+ on the App Store. These ratings may vary from country to country."
@@ -143,6 +147,35 @@
             },
             {
               "text": "Use contrary to these rules ends your right to use the game. It does not trigger any fixed sum to pay. The publisher keeps the remedies the law gives it in case of harm."
+            }
+          ]
+        },
+        "purchases": {
+          "title": "In-app purchases",
+          "paragraphs": [
+            {
+              "lead": "What is sold.",
+              "text": "The game offers optional content for sale. Each offer says what it opens. The free game remains complete. No purchase changes the draws of the simulation: a purchase opens choices or content, never a better draw."
+            },
+            {
+              "lead": "Minors.",
+              "text": "If you are a minor, only make a purchase with the agreement of the person who holds parental authority. The stores offer parental controls for this: “Ask to Buy” on the App Store, Family Link on Google Play."
+            },
+            {
+              "lead": "The seller and the price.",
+              "text": "A purchase goes through the in-app purchase system of the App Store or Google Play. The store sells the content, takes the payment and sends you its confirmation, under its own terms. The publisher grants you the licence and remains responsible for the content and its guarantees. The price, all taxes included, is the one the store shows before you confirm the purchase."
+            },
+            {
+              "lead": "What you get.",
+              "text": "A purchase is one-time: no subscription, no renewal. It extends the licence of article 3 to the content bought, on the devices linked to the same store account. It has no monetary value and can be neither exchanged nor transferred."
+            },
+            {
+              "lead": "Restoring.",
+              "text": "The game has no account: your purchase is linked to your App Store or Google Play account. After a reinstall, or on another device linked to the same account, “Restore purchases” opens it again. A purchase made on the App Store does not carry over to Google Play, nor the other way round."
+            },
+            {
+              "lead": "Withdrawal and refunds.",
+              "text": "The content is supplied as soon as the store confirms the purchase. The right of withdrawal, the cancellation of a purchase and refunds are exercised with the store that sold it to you, under its own terms."
             }
           ]
         },
@@ -175,7 +208,7 @@
           "title": "Personal data",
           "paragraphs": [
             {
-              "text": "The privacy policy describes what the game does with your data: it stays on your device. Your acceptance of these terms is stored on your device only."
+              "text": "The privacy policy describes what the game does with your data: it stays on your device. Your acceptance of these terms is stored on your device only. A purchase goes through the store, which processes the payment under its own privacy policy."
             }
           ]
         },
@@ -183,10 +216,13 @@
           "title": "Availability and liability",
           "paragraphs": [
             {
-              "text": "The game is provided free of charge, for entertainment. The publisher strives to correct it, without being able to guarantee that it is free of errors, that it works without interruption or that it remains available in the app stores."
+              "text": "The game is provided for entertainment. The publisher strives to correct it, without being able to guarantee that it is free of errors, that it works without interruption or that it remains available in the app stores."
             },
             {
               "text": "The publisher is not liable for the consequences of using the game against article 4, nor for the content of the third-party sites the game links to."
+            },
+            {
+              "text": "Content you buy benefits from the legal guarantees of conformity that the law of your country grants you."
             },
             {
               "text": "Nothing in these terms excludes or limits the publisher’s liability for personal injury, gross negligence or fraud, or for a breach of an essential obligation, nor any right that the law grants consumers and that a contract cannot set aside."
@@ -218,7 +254,7 @@
           "title": "Duration and end",
           "paragraphs": [
             {
-              "text": "These terms apply as long as the game is installed on your device. You may end them at any time by uninstalling the game, which erases all its data from your device."
+              "text": "These terms apply as long as the game is installed on your device. You may end them at any time by uninstalling the game, which erases all its data from your device. Your purchases stay linked to your store account, which restores them if you reinstall the game."
             }
           ]
         },
@@ -257,6 +293,10 @@
             {
               "lead": "Google Play.",
               "text": "If you obtained the game from Google Play, these terms apply alone."
+            },
+            {
+              "lead": "Payments.",
+              "text": "The payment of an in-app purchase is governed by the store’s terms: Apple’s Media Services terms, or Google Play’s terms of service."
             }
           ]
         }
@@ -264,7 +304,203 @@
       "versions": {
         "title": "Versions of these terms",
         "item": "Version {version}, in force since {date}",
-        "current": "version in force"
+        "current": "version in force",
+        "read": "Read version {version}"
+      }
+    },
+    "termsArchive": {
+      "meta": {
+        "title": "Moi Président terms of use, version {version} | Cosmic Studio",
+        "description": "Version {version} of the terms of use of the game Moi Président, no longer in force, kept as it was published."
+      },
+      "version": "Version {version}, in force from {from} to {to}",
+      "notice": "This version is no longer in force: version {current} replaced it on {date}. It stays published as it was, so that you can read again the terms you accepted.",
+      "current": "Read the version in force",
+      "v1": {
+        "sections": {
+          "preamble": {
+            "title": "Preamble",
+            "paragraphs": [
+              {
+                "text": "These terms of use (“the terms”) govern the use of the game Moi Président (“the game”). They are published as version {version}, in force since {date}."
+              },
+              {
+                "lead": "The publisher.",
+                "text": "The game is published by Matthieu Compérat, a sole trader (sole proprietorship) trading as Cosmic Studio, based in Chêne-Bougeries (Switzerland) (“the publisher”); email: support@gocosmic.dev."
+              },
+              {
+                "lead": "The parties.",
+                "text": "These terms are a contract between the publisher and you, the person who uses the game. Apple and Google, who distribute the game in their app stores, are not parties to it."
+              },
+              {
+                "lead": "Acceptance.",
+                "text": "To use the game, you accept these terms at the first launch, by ticking the box provided for that purpose. Until you have accepted them, the game cannot be used."
+              },
+              {
+                "lead": "Language.",
+                "text": "These terms are written in French and translated into English. Where the two versions differ, the French version prevails."
+              }
+            ]
+          },
+          "object": {
+            "title": "Purpose and nature of the game",
+            "paragraphs": [
+              {
+                "text": "Moi Président is a satirical simulation game: a humorous and parodic work of fiction, loosely inspired by political news. The opponents, the parties, the events and the dialogues are fictional, and the names of the opponents and the parties are deliberately twisted."
+              },
+              {
+                "text": "The game’s polls, scores and results come from a simulation. They have no predictive value and measure nobody’s opinion. The game gives no voting instruction."
+              },
+              {
+                "text": "The game is not affiliated with any governmental organisation, political party or activist association, and is neither endorsed nor funded by any of them."
+              }
+            ]
+          },
+          "access": {
+            "title": "Access and age",
+            "paragraphs": [
+              {
+                "text": "The game is free and is used without an account."
+              },
+              {
+                "text": "Its minimum age is that of the app stores’ ratings: PEGI 7 on Google Play and 13+ on the App Store. These ratings may vary from country to country."
+              }
+            ]
+          },
+          "licence": {
+            "title": "Licence of use",
+            "paragraphs": [
+              {
+                "text": "The publisher grants you a personal, non-exclusive and non-transferable licence to use the game, on your devices, for non-commercial use. This licence does not allow you to copy, decompile or redistribute the game, subject to the rights the law grants you and to the licences of the third-party components and of the campaign kit."
+              }
+            ]
+          },
+          "usage": {
+            "title": "Rules of use",
+            "paragraphs": [
+              {
+                "text": "Do not use the game or its screenshots to mislead about reality: do not present them as a real poll, a real result or a real statement by a candidate. Do not present the game as an official service or as electoral propaganda."
+              },
+              {
+                "text": "Use contrary to these rules ends your right to use the game. It does not trigger any fixed sum to pay. The publisher keeps the remedies the law gives it in case of harm."
+              }
+            ]
+          },
+          "property": {
+            "title": "Intellectual property and third-party elements",
+            "paragraphs": [
+              {
+                "text": "The game, its texts, its illustrations and its logo are protected. Third-party fonts, icons and libraries are used under their licences, listed in “Credits and licences”."
+              },
+              {
+                "lead": "People parodied.",
+                "text": "Anyone named, referred to or parodied in the game may ask for a content to be corrected or removed by writing to support@gocosmic.dev. The publisher examines each request and, if it grants it, publishes the correction in an update of the game."
+              }
+            ]
+          },
+          "thirdParties": {
+            "title": "Third-party services and links",
+            "paragraphs": [
+              {
+                "lead": "The campaign kit.",
+                "text": "The campaign kit is optional. It is downloaded only at your request, from GitHub, a service of GitHub, Inc."
+              },
+              {
+                "lead": "Links to sources.",
+                "text": "The game’s links to its sources open third-party sites in your browser. These sites have their own terms and their own privacy policy."
+              }
+            ]
+          },
+          "data": {
+            "title": "Personal data",
+            "paragraphs": [
+              {
+                "text": "The privacy policy describes what the game does with your data: it stays on your device. Your acceptance of these terms is stored on your device only."
+              }
+            ]
+          },
+          "liability": {
+            "title": "Availability and liability",
+            "paragraphs": [
+              {
+                "text": "The game is provided free of charge, for entertainment. The publisher strives to correct it, without being able to guarantee that it is free of errors, that it works without interruption or that it remains available in the app stores."
+              },
+              {
+                "text": "The publisher is not liable for the consequences of using the game against article 4, nor for the content of the third-party sites the game links to."
+              },
+              {
+                "text": "Nothing in these terms excludes or limits the publisher’s liability for personal injury, gross negligence or fraud, or for a breach of an essential obligation, nor any right that the law grants consumers and that a contract cannot set aside."
+              }
+            ]
+          },
+          "changes": {
+            "title": "Changes to the terms",
+            "paragraphs": [
+              {
+                "lead": "Reasons.",
+                "text": "The publisher may change these terms for one of these reasons only: a change in the law or in case law, the decision of an authority, a change in the app stores’ rules, or a new feature of the game."
+              },
+              {
+                "lead": "Notice.",
+                "text": "A new version is shown to you in the game before it applies, with a summary of its changes."
+              },
+              {
+                "lead": "A new acceptance.",
+                "text": "A significant change applies only once you have accepted it, in the same way as at the first launch. Continuing to play does not count as acceptance. Until then, your campaign stays on your device, but the game can no longer be used. A minor correction, which changes neither your rights nor your obligations, does not require a new acceptance."
+              },
+              {
+                "lead": "Previous versions.",
+                "text": "The previous versions of these terms can still be read on the publisher’s site."
+              }
+            ]
+          },
+          "term": {
+            "title": "Duration and end",
+            "paragraphs": [
+              {
+                "text": "These terms apply as long as the game is installed on your device. You may end them at any time by uninstalling the game, which erases all its data from your device."
+              }
+            ]
+          },
+          "law": {
+            "title": "Governing law and jurisdiction",
+            "paragraphs": [
+              {
+                "lead": "Governing law.",
+                "text": "These terms are governed by Swiss law. If you accept them as a consumer living in another country, this choice does not deprive you of the protection of the mandatory provisions of the law of your country of residence: in France, for example, those of the Code de la consommation."
+              },
+              {
+                "lead": "Jurisdiction.",
+                "text": "If you act as a consumer, you may bring a case before the courts of Geneva (Switzerland) or those of your place of residence, and the publisher may bring a case against you only before the latter. In other cases, the courts of Geneva have jurisdiction."
+              },
+              {
+                "lead": "Mediation.",
+                "text": "No consumer mediator has been appointed to date. These terms do not deprive you of any right to go to court."
+              }
+            ]
+          },
+          "severability": {
+            "title": "Severability and language",
+            "paragraphs": [
+              {
+                "text": "If a clause of these terms is held void or unenforceable, the others remain in force. Where the French and the English versions differ, the French version prevails."
+              }
+            ]
+          },
+          "stores": {
+            "title": "The stores’ licence agreement",
+            "paragraphs": [
+              {
+                "lead": "The App Store.",
+                "text": "If you obtained the game from the App Store, Apple’s standard licence agreement for apps (Licensed Application End User License Agreement) applies in addition to these terms. Where the two conflict, the provision more favourable to you prevails."
+              },
+              {
+                "lead": "Google Play.",
+                "text": "If you obtained the game from Google Play, these terms apply alone."
+              }
+            ]
+          }
+        }
       }
     },
     "privacy": {
@@ -279,7 +515,7 @@
           "title": "In short",
           "paragraphs": [
             {
-              "text": "The game sends no data to the publisher. Everything it keeps stays on your device, and deleting the app erases it all. The publisher only receives what you write to it."
+              "text": "The game sends no data to the publisher. Everything it keeps stays on your device, and deleting the app erases it all. The publisher only receives what you write to it. A purchase goes through the App Store or Google Play, never through the publisher."
             }
           ]
         },
@@ -319,7 +555,7 @@
           "title": "What stays on your device",
           "paragraphs": [
             {
-              "text": "The game stores on your device, and nowhere else: the name you choose, your campaign in progress, the history of your past campaigns, your progress and your decorations, your favourites in the Dossiers, your settings (language, theme, title of the game, the team’s note), the screens already seen and your acceptance of the terms of use (its version and date). The campaign kit, if you install it, is stored there too."
+              "text": "The game stores on your device, and nowhere else: the name you choose, your campaign in progress, the history of your past campaigns, your progress and your decorations, your favourites in the Dossiers, your settings (language, theme, title of the game, the team’s note), the screens already seen, the list of the content you bought and your acceptance of the terms of use (its version and date). The campaign kit, if you install it, is stored there too."
             }
           ]
         },
@@ -347,6 +583,17 @@
             },
             {
               "text": "Its files come from GitHub, a service of GitHub, Inc. (United States). Like any server, GitHub then receives your device’s IP address. The game sends no account, identifier or cookie. GitHub publishes no retention period for these data: its privacy statement describes what it does with them."
+            }
+          ]
+        },
+        "purchases": {
+          "title": "In-app purchases",
+          "paragraphs": [
+            {
+              "text": "A purchase is made through the in-app purchase system of the App Store (Apple) or Google Play (Google). The store processes the payment and the data of your account under its own privacy policy. The publisher only receives the store’s sales reports (the country, the amount, an order number), never your means of payment."
+            },
+            {
+              "text": "The game exchanges with the store, through your device’s system, only when you ask: when you open an offer, to read its price, when you buy, and when you restore your purchases. At launch, it only receives what the store sends of its own accord, such as a purchase confirmed later; on Android, it also confirms to Google Play a purchase left pending, which Google would otherwise refund."
             }
           ]
         },
