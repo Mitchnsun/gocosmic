@@ -15,41 +15,52 @@ const t = createTranslator({
 const cards = buildProjectCards(t);
 
 describe('buildProjectCards', () => {
-  it('builds one card per case study, in display order', () => {
+  it('builds one card per studio app with its own page, then per case study, in display order', () => {
     expect(cards.map((card) => card.slug)).toEqual([
+      'moi-president',
       'coachnpulse',
       'daily-fortune',
       'psc-supersprint',
       'mcomperat',
       'choeurdespaysdumontblanc',
     ]);
+    // The game links its own page, not a case study.
     expect(cards[0]).toMatchObject({
+      kind: 'mobile',
+      kindLabel: 'Mobile app',
+      client: 'Studio game',
+      href: '/apps/moi-president',
+      year: 2026,
+      cover: { alt: 'Moi Président app icon', fit: 'icon' },
+      illustration: undefined,
+    });
+    expect(cards[1]).toMatchObject({
       kind: 'site',
       kindLabel: 'Website',
       client: 'Sports coach · Grenoble',
       href: '/projects/coachnpulse',
       year: 2026,
     });
-    expect(cards[0]?.cover?.alt).toBe("Coach'n Pulse logo");
-    expect(cards[0]?.illustration).toEqual({
+    expect(cards[1]?.cover?.alt).toBe("Coach'n Pulse logo");
+    expect(cards[1]?.illustration).toEqual({
       src: '/projects/coachnpulse/coachnpulse-illustration.jpg',
       alt: "Luc Nahon, coach at Coach'n Pulse",
     });
-    expect(cards[4]?.cover?.alt).toBe('Chœur des Pays du Mont Blanc logo');
+    expect(cards[5]?.cover?.alt).toBe('Chœur des Pays du Mont Blanc logo');
     // A project without a logo can still show its photo.
-    expect(cards[3]).toMatchObject({ cover: undefined, illustration: { alt: 'Matthieu Compérat' } });
+    expect(cards[4]).toMatchObject({ cover: undefined, illustration: { alt: 'Matthieu Compérat' } });
     // Projects that keep being updated are dated by their latest update, not their creation.
-    expect(cards.map((card) => card.year)).toEqual([2026, 2026, 2026, 2026, 2026]);
-    expect(cards[4]?.illustration).toBeUndefined();
-    expect(cards[2]).toMatchObject({
+    expect(cards.map((card) => card.year)).toEqual([2026, 2026, 2026, 2026, 2026, 2026]);
+    expect(cards[5]?.illustration).toBeUndefined();
+    expect(cards[3]).toMatchObject({
       cover: { alt: 'Paris Sport Club logo' },
       illustration: { alt: 'PSC Supersprint illustration' },
     });
   });
 
   it('filters by kind and parses the query parameter defensively', () => {
-    expect(filterProjects(cards, 'all')).toHaveLength(5);
-    expect(filterProjects(cards, 'mobile').map((card) => card.slug)).toEqual(['daily-fortune']);
+    expect(filterProjects(cards, 'all')).toHaveLength(6);
+    expect(filterProjects(cards, 'mobile').map((card) => card.slug)).toEqual(['moi-president', 'daily-fortune']);
     expect(parseProjectFilter('webapp')).toBe('webapp');
     expect(parseProjectFilter('<script>')).toBe('all');
     expect(parseProjectFilter(null)).toBe('all');
@@ -60,7 +71,8 @@ describe('ProjectGrid', () => {
   it('renders each card with its badge, client line, tags and a link named after the project', () => {
     const { getByRole, getAllByRole, getByText } = render(<ProjectGrid projects={cards} />);
 
-    expect(getAllByRole('article')).toHaveLength(5);
+    expect(getAllByRole('article')).toHaveLength(6);
+    expect(getByRole('link', { name: 'Moi Président' })).toHaveAttribute('href', '/apps/moi-president');
     expect(getByRole('link', { name: 'PSC Supersprint' })).toHaveAttribute('href', '/projects/psc-supersprint');
     expect(getByText('Triathlon club')).toBeInTheDocument();
     expect(getByRole('img', { name: 'Daily Fortune app icon' })).toBeInTheDocument();
@@ -69,7 +81,7 @@ describe('ProjectGrid', () => {
     expect(getByRole('img', { name: "Coach'n Pulse logo" })).toHaveStyle({ background: '#000000' });
     expect(getByRole('img', { name: 'Matthieu Compérat' })).toBeInTheDocument();
     // Without a screenshot, the cover falls back to the project name.
-    expect(getAllByRole('heading', { level: 3 })).toHaveLength(5);
+    expect(getAllByRole('heading', { level: 3 })).toHaveLength(6);
     expect(getAllByRole('listitem').some((item) => item.textContent === 'Multilingual')).toBe(true);
   });
 });
@@ -96,15 +108,15 @@ describe('FilterableProjectGrid', () => {
 
     expect(getByRole('group', { name: 'Filter by project type' })).toBeInTheDocument();
     expect(getByRole('button', { name: 'All' })).toHaveAttribute('aria-pressed', 'true');
-    expect(getByText('5 projects')).toBeInTheDocument();
+    expect(getByText('6 projects')).toBeInTheDocument();
 
     act(() => {
       fireEvent.click(getByRole('button', { name: 'Mobile app' }));
     });
 
     expect(getByRole('button', { name: 'Mobile app' })).toHaveAttribute('aria-pressed', 'true');
-    expect(getAllByRole('article')).toHaveLength(1);
-    expect(getByText('1 project')).toBeInTheDocument();
+    expect(getAllByRole('article')).toHaveLength(2);
+    expect(getByText('2 projects')).toBeInTheDocument();
     expect(window.location.search).toBe('?type=mobile');
 
     act(() => {

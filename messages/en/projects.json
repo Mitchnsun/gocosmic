@@ -7,6 +7,13 @@
     "title": "Websites and apps <em>that get used.</em>",
     "subtitle": "Some were built for clients, others for the studio itself. Each page explains who we worked for, what we did and what changed.",
     "items": {
+      "moiPresident": {
+        "title": "Moi Président",
+        "client": "Studio game",
+        "description": "A satirical simulation of a presidential campaign, with fictional characters and figures. Available on the App Store.",
+        "tags": ["Mobile game", "iOS", "Studio"],
+        "cover_alt": "Moi Président app icon"
+      },
       "choeurDesPaysduMontBlanc": {
         "title": "Chœur des Pays du Mont Blanc",
         "client": "Association · Haute-Savoie",

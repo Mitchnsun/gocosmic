@@ -104,3 +104,28 @@ export const PROJECTS = [
     },
   },
 ] as const satisfies readonly Project[];
+
+/** A game or app of the studio with a page of its own instead of a case study, still listed with the projects. */
+interface StudioApp {
+  slug: string;
+  /** Translation key inside the `projectsList.items` namespace. */
+  i18nKey: string;
+  /** Its own page, as declared in `i18n/routing.ts`. */
+  href: LocalizedHref;
+  kind: ProjectKind;
+  /** Year it was first released. */
+  year: number;
+  cover: ProjectCover;
+}
+
+/** The studio's apps that have their own page, shown first on the projects list (the latest launched first). */
+export const STUDIO_APPS = [
+  {
+    slug: 'moi-president',
+    i18nKey: 'moiPresident',
+    href: '/apps/moi-president',
+    kind: 'mobile',
+    year: 2026,
+    cover: { src: '/apps/moi-president/app-icon.png', width: 1024, height: 1024, fit: 'icon', background: '#13203f' },
+  },
+] as const satisfies readonly StudioApp[];

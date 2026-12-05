@@ -7,6 +7,13 @@
     "title": "Des sites et des applications <em>dont on se sert.</em>",
     "subtitle": "Certains ont été faits pour des clients, d'autres pour le studio lui-même. Chaque fiche explique pour qui nous avons travaillé, ce que nous avons fait et ce que cela a changé.",
     "items": {
+      "moiPresident": {
+        "title": "Moi Président",
+        "client": "Jeu du studio",
+        "description": "Une simulation satirique de campagne présidentielle, avec des personnages et des chiffres fictifs. Disponible sur l'App Store.",
+        "tags": ["Jeu mobile", "iOS", "Studio"],
+        "cover_alt": "Icône de l'application Moi Président"
+      },
       "choeurDesPaysduMontBlanc": {
         "title": "Chœur des Pays du Mont Blanc",
         "client": "Association · Haute-Savoie",

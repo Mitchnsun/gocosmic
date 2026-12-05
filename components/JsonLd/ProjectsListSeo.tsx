@@ -1,11 +1,11 @@
 import { useLocale, useTranslations } from 'next-intl';
 
-import { PROJECTS } from '@/data/projects';
+import { PROJECTS, STUDIO_APPS } from '@/data/projects';
 import { getCanonicalUrl } from '@/i18n/canonical';
 
 import { JsonLd } from './JsonLd';
 
-/** The projects page as an ordered list of the case studies, in display order. */
+/** The projects page as an ordered list of its cards, the studio's apps then the case studies, in display order. */
 export default function ProjectsListSeo() {
   const locale = useLocale();
   const t = useTranslations('projectsList');
@@ -16,7 +16,7 @@ export default function ProjectsListSeo() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        itemListElement: PROJECTS.map((project, index) => ({
+        itemListElement: [...STUDIO_APPS, ...PROJECTS].map((project, index) => ({
           '@type': 'ListItem',
           position: index + 1,
           name: t(`items.${project.i18nKey}.title`),
