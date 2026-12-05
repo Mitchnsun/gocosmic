@@ -281,6 +281,12 @@ Grep `components/CosmicCursor/` for the native selector being replaced (`input[t
 
 **Correct pattern**: For a follow-up PR that only tidies up a change already released, ask the owner before bumping the version and adding a changelog entry, instead of applying the one-bump-per-PR rule automatically.
 
+### A store link to an existing page is a patch, not a minor version
+
+**Mistake**: Linking Moi Président's App Store page from its existing presentation page (#186) was bumped to 2.10.0 as a new feature; the owner asked for 2.9.1.
+
+**Correct pattern**: Adding a link, a button or copy to a page that already exists is a patch, like a new case study. Keep minor bumps for new pages, new sections of the site or new capabilities, and ask when unsure.
+
 ### A new case study is a patch, not a minor version
 
 **Mistake**: Adding the Coach'n Pulse case study page was bumped as a minor version (2.4.1 → 2.5.0). The owner wanted a patch (2.4.2).

@@ -1,5 +1,9 @@
 import type { CaseStudySlug } from '@/components/CaseStudy';
 import type { LocalizedHref } from '@/components/CaseStudy/CaseStudy.types';
+import type { STUDIO_APPS } from '@/data/projects';
+
+/** A studio app listed with the projects, with a page of its own instead of a case study. */
+type StudioAppSlug = (typeof STUDIO_APPS)[number]['slug'];
 
 /** What was built — drives the filter pills and the badge on each card. */
 export type ProjectKind = 'site' | 'webapp' | 'mobile';
@@ -17,7 +21,7 @@ export interface ProjectCover {
 
 /** Everything a card renders, already translated. */
 export interface ProjectCardContent {
-  slug: CaseStudySlug;
+  slug: CaseStudySlug | StudioAppSlug;
   href: LocalizedHref;
   kind: ProjectKind;
   kindLabel: string;

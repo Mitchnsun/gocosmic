@@ -3,7 +3,7 @@ import { ArrowRightIcon } from '@heroicons/react/24/solid';
 import { SectionHeading } from '@/components/SectionHeading';
 import { buttonVariants } from '@/design-system/button.variants';
 import { cn } from '@/design-system/lib/utils';
-import { CONTAINER, primaryPill, SECTION_Y } from '@/design-system/pill';
+import { CONTAINER, ghostPill, SECTION_Y } from '@/design-system/pill';
 import type { Locale } from '@/i18n/locales';
 import { Link } from '@/i18n/navigation';
 
@@ -33,7 +33,7 @@ export function MoiPresidentSupport({ eyebrow, title, lead, email, legalLinks, l
       <div className={cn(CONTAINER, 'flex flex-col gap-8')}>
         <SectionHeading eyebrow={eyebrow} title={title} titleId="moi-president-support" lead={lead} />
         <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8">
-          <a href={email.href} className={primaryPill('w-fit')}>
+          <a href={email.href} className={ghostPill('w-fit')}>
             {email.label}
           </a>
           <ul className="flex flex-wrap gap-x-6 gap-y-2">

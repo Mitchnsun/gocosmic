@@ -55,13 +55,16 @@ afterEach(() => {
 });
 
 describe('Moi Président presentation page', () => {
-  it('presents the game, its genres and its stores to come, then its support', async () => {
+  it('presents the game, its genres, its App Store page and the store to come, then its support', async () => {
     const { getByRole, getByText, queryByRole } = render(await MoiPresidentPage(params('fr')));
 
     expect(getByRole('heading', { level: 1, name: 'Moi Président' })).toBeInTheDocument();
     expect(getByText(/^Jeu de simulation satirique\. Les personnages et les partis sont fictifs/)).toBeInTheDocument();
     expect(getByText('Jeu de rôle')).toBeInTheDocument();
-    expect(getByText("Bientôt sur l'App Store et Google Play")).toBeInTheDocument();
+    expect(
+      getByRole('link', { name: "Télécharger dans l'App Store (ouvre l'App Store dans un nouvel onglet)" })
+    ).toHaveAttribute('href', 'https://apps.apple.com/fr/app/moi-pr%C3%A9sident/id6834089674');
+    expect(getByText('Bientôt sur Google Play')).toBeInTheDocument();
     const support = getByRole('region', { name: 'Une question sur le jeu ?' });
     expect(within(support).getByRole('link', { name: 'Écrire à support@gocosmic.dev' })).toHaveAttribute(
       'href',
@@ -89,6 +92,10 @@ describe('Moi Président presentation page', () => {
     expect(getByRole('heading', { level: 1, name: 'Moi Président' })).toBeInTheDocument();
     expect(getByRole('link', { name: 'Note legali (in inglese)' })).toHaveAttribute('hreflang', 'en-CH');
     expect(getByRole('link', { name: 'Informativa sulla privacy (in inglese)' })).toHaveAttribute('locale', 'en-CH');
+    expect(getByRole('link', { name: /^Scarica su App Store/ })).toHaveAttribute(
+      'href',
+      'https://apps.apple.com/ch/app/moi-pr%C3%A9sident/id6834089674?l=it'
+    );
   });
 
   it('is indexed, with its own canonical URL in every language', async () => {

@@ -7,6 +7,13 @@
     "title": "Siti e app <em>che la gente usa.</em>",
     "subtitle": "Alcuni sono stati fatti per dei clienti, altri per lo studio stesso. Ogni scheda racconta per chi abbiamo lavorato, cosa abbiamo fatto e cosa è cambiato.",
     "items": {
+      "moiPresident": {
+        "title": "Moi Président",
+        "client": "Gioco dello studio",
+        "description": "Una simulazione satirica di una campagna presidenziale, con personaggi e cifre di fantasia. Disponibile su App Store.",
+        "tags": ["Gioco per smartphone", "iOS", "Studio"],
+        "cover_alt": "Icona dell'app Moi Président"
+      },
       "dailyFortune": {
         "title": "Daily Fortune",
         "description": "Un breve messaggio ogni mattina per iniziare bene la giornata. È la nostra prima app, disponibile sull'App Store.",

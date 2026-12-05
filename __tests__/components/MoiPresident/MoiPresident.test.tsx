@@ -53,7 +53,12 @@ describe('MoiPresidentHero', () => {
         title="Moi Président"
         lead="A satirical simulation game."
         categories={['Games', 'Role-playing', 'Strategy']}
-        storesSoon="Coming soon to the App Store and Google Play"
+        appStore={{
+          label: 'Download on the App Store',
+          href: 'https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674',
+          newTab: 'opens the App Store in a new tab',
+        }}
+        playSoon="Coming soon to Google Play"
         icon={{ src: '/apps/moi-president/app-icon.png', alt: 'Moi Président icon' }}
       />
     );
@@ -65,7 +70,11 @@ describe('MoiPresidentHero', () => {
         .getAllByRole('listitem')
         .map((item) => item.textContent)
     ).toEqual(['Games', 'Role-playing', 'Strategy']);
-    expect(getByText('Coming soon to the App Store and Google Play')).toBeInTheDocument();
+    const appStore = getByRole('link', { name: 'Download on the App Store (opens the App Store in a new tab)' });
+    expect(appStore).toHaveAttribute('href', 'https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674');
+    expect(appStore).toHaveAttribute('target', '_blank');
+    expect(appStore).toHaveAttribute('rel', 'noopener noreferrer');
+    expect(getByText('Coming soon to Google Play')).toBeInTheDocument();
   });
 });
 
