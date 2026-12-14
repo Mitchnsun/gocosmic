@@ -51,6 +51,24 @@ export const MOI_PRESIDENT_LINKS = {
   email: 'mailto:support@gocosmic.dev',
   appleEula: 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/',
   githubPrivacy: 'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
+  // The sources of « Les partis pris du modèle » (Mitchnsun/moi-president#692)
+  senateMedia: 'https://www.senat.fr/rap/r21-593-1/r21-593-1.html',
+  mediaAirtime: 'https://www.wiwi.uni-bonn.de/bgsepapers/boncrc/CRCTR224_2024_537.pdf',
+  conseilEtatCnews:
+    'https://conseil-etat.fr/actualites/pluralisme-et-independance-de-l-information-l-arcom-devra-se-prononcer-a-nouveau-sur-le-respect-par-cnews-de-ses-obligations',
+  arcomCnews:
+    'https://rsf.org/fr/contr%C3%B4le-du-pluralisme-en-france-une-d%C3%A9cision-sans-pr%C3%A9c%C3%A9dent-de-l-arcom-%C3%A0-l-encontre-de-cnews',
+  ecologistsStatutes: 'https://lesecologistes.fr/document/2TLrNhG1CUsDXa42e7GfPw/statuts-les-ecologistes-1.pdf',
+  confidenceLaw:
+    'https://www.vie-publique.fr/loi/20774-moralisation-de-la-vie-publique-loi-retablissant-la-confiance-dans-lac',
+  socialistEthics: 'https://parti-socialiste.fr/wp-content/uploads/2026/06/charte-ethique_2025.pdf',
+  fillon2017:
+    'https://www.publicsenat.fr/actualites/politique/francois-fillon-mis-en-examen-les-reactions-politiques-57242',
+  transfers2022: 'https://www.ipsos.com/fr-fr/presidentielle-2022/node/890046',
+  constitution:
+    'https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur',
+  overseasVote2022:
+    'https://www.publicsenat.fr/actualites/politique/presidentielle-battue-en-metropole-marine-le-pen-s-implante-en-outre-mer-203626',
 } as const;
 
 export type MoiPresidentLinkId = keyof typeof MOI_PRESIDENT_LINKS;
@@ -123,5 +141,5 @@ export type ArchivedTermsVersion = keyof typeof MOI_PRESIDENT_ARCHIVED_TERMS;
 export const MOI_PRESIDENT_LEGAL_DATES = {
   legalNotice: '2026-12-04',
   privacy: '2026-12-14',
-  about: '2026-12-14',
+  about: '2026-12-15',
 } as const;

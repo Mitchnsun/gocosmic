@@ -63,9 +63,9 @@ export const PRIVACY_SECTIONS = [
 
 /**
  * « À propos du jeu », the sections that left the legal notice, in the app's order: its costings stay in the app
- * (owner, 11/11/2026).
+ * (owner, 11/11/2026); « Les partis pris du modèle » follows the notice (Mitchnsun/moi-president#692).
  */
-export const ABOUT_SECTIONS = ['game', 'figures', 'notice', 'sources', 'credits'] as const;
+export const ABOUT_SECTIONS = ['game', 'figures', 'notice', 'model', 'sources', 'credits'] as const;
 
 /** The game's legal pages, in the app's order, and their routes. */
 export const LEGAL_PAGES: readonly { page: MoiPresidentLegalPage; route: MoiPresidentLegalRoute }[] = [
@@ -85,7 +85,23 @@ const SECTION_LINKS: Record<MoiPresidentLegalPage, Partial<Record<string, readon
     rights: ['email'],
     contact: ['email', 'pfpdt', 'cnil'],
   },
-  about: { notice: ['commission'], sources: ['commission'] },
+  about: {
+    notice: ['commission'],
+    model: [
+      'senateMedia',
+      'mediaAirtime',
+      'conseilEtatCnews',
+      'arcomCnews',
+      'ecologistsStatutes',
+      'confidenceLaw',
+      'socialistEthics',
+      'fillon2017',
+      'transfers2022',
+      'constitution',
+      'overseasVote2022',
+    ],
+    sources: ['commission'],
+  },
 };
 
 /**
