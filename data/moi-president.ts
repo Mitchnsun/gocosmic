@@ -64,7 +64,8 @@ export const MOI_PRESIDENT_LINKS = {
   socialistEthics: 'https://parti-socialiste.fr/wp-content/uploads/2026/06/charte-ethique_2025.pdf',
   fillon2017:
     'https://www.publicsenat.fr/actualites/politique/francois-fillon-mis-en-examen-les-reactions-politiques-57242',
-  transfers2022: 'https://www.ipsos.com/fr-fr/presidentielle-2022/node/890046',
+  instructions2022:
+    'https://www.publicsenat.fr/actualites/politique/second-tour-de-la-presidentielle-qui-appelle-a-voter-pour-qui-201854',
   constitution:
     'https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur',
   overseasVote2022:

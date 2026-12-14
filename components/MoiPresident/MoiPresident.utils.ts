@@ -96,7 +96,7 @@ const SECTION_LINKS: Record<MoiPresidentLegalPage, Partial<Record<string, readon
       'confidenceLaw',
       'socialistEthics',
       'fillon2017',
-      'transfers2022',
+      'instructions2022',
       'constitution',
       'overseasVote2022',
     ],
