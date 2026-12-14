@@ -16,7 +16,8 @@ import MoiPresidentTermsPage, { generateMetadata as termsMetadata } from '@/app/
 import MoiPresidentTermsV1Page, {
   generateMetadata as termsV1Metadata,
 } from '@/app/[locale]/apps/moi-president/terms/v1/page';
-import type { AppRelease } from '@/data/moi-president';
+import { formatReleaseDate } from '@/components/CaseStudy/CaseStudy.utils';
+import { type AppRelease, MOI_PRESIDENT_LEGAL_DATES } from '@/data/moi-president';
 import { redirect } from '@/i18n/navigation';
 
 import { RELEASES } from '../moi-president-fixtures';
@@ -113,7 +114,8 @@ describe('Moi Président privacy policy', () => {
     const { getByRole, getAllByRole, getByText } = render(await MoiPresidentPrivacyPage(params('en')));
 
     expect(getByRole('heading', { level: 1, name: 'Privacy policy' })).toBeInTheDocument();
-    expect(getByText('Updated on 4 December 2026')).toBeInTheDocument();
+    // The date of the copy, read from its constant: it changes with every change of the policy
+    expect(getByText(`Updated on ${formatReleaseDate(MOI_PRESIDENT_LEGAL_DATES.privacy, 'en')}`)).toBeInTheDocument();
     const headings = getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent);
     expect(headings).toHaveLength(15);
     expect(headings).toContain('In-app purchases');
