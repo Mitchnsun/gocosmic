@@ -7,7 +7,18 @@
       "pfpdt": "The FDPIC (edoeb.admin.ch)",
       "email": "Write to support@gocosmic.dev",
       "appleEula": "Apple’s standard licence agreement",
-      "githubPrivacy": "GitHub’s privacy statement"
+      "githubPrivacy": "GitHub’s privacy statement",
+      "senateMedia": "French Senate, report on the concentration of the media (2022)",
+      "mediaAirtime": "Cagé, Hengel, Hervé and Urvoy, “Hosting Media Bias” (2024)",
+      "conseilEtatCnews": "Conseil d’État, decision on CNews (13 February 2024)",
+      "arcomCnews": "RSF, Arcom’s formal notice to CNews (15 June 2026)",
+      "ecologistsStatutes": "The ecologists’ party statutes (2024)",
+      "confidenceLaw": "The law of 15 September 2017 on confidence in political life",
+      "socialistEthics": "The socialists’ ethics charter (2025)",
+      "fillon2017": "Public Sénat, François Fillon placed under investigation (14 March 2017)",
+      "instructions2022": "Public Sénat, the second-round voting instructions (11 April 2022)",
+      "constitution": "The Constitution of 4 October 1958",
+      "overseasVote2022": "Public Sénat, the overseas vote in 2022 (25 April 2022)"
     },
     "documents": "The other documents of Moi Président:",
     "legalNotice": {
@@ -661,7 +672,7 @@
           "paragraphs": [
             {
               "lead": "A satirical simulation game.",
-              "text": "Moi Président is a humorous and parodic work of fiction, loosely inspired by political news. The opponents, the parties, the events, the dialogues and the slogans are the publisher’s creations; the names of the opponents and the parties are deliberately twisted. The game attributes no real fact, statement or position to any of its characters. Only the “Measures” pages (word-for-word quotes from published programmes) and the “Briefings” (public statistics, past election results, opinion surveys and legal texts) name real people or parties, each time with their source. The game expresses no opinion of the publisher on a person, a party or a vote."
+              "text": "Moi Président is a humorous and parodic work of fiction, loosely inspired by political news. The opponents, the parties, the events, the dialogues and the slogans are the publisher’s creations; the names of the opponents and the parties are deliberately twisted. The game attributes no real fact, statement or position to any of its characters. Only the “Measures” pages (word-for-word quotes from published programmes), the “Briefings” (public statistics, past election results, opinion surveys and legal texts), the history of the front républicain, at the choice of the family, and “The model’s assumptions”, below, name real people or parties, each time with their source. The game expresses no opinion of the publisher on a person, a party or a vote."
             },
             {
               "text": "The game gives no voting instruction. It is not affiliated with any governmental organisation, political party or activist association. It has no link with any candidate, movement, media outlet or polling institute, and is neither endorsed nor funded by any of them."
@@ -711,6 +722,10 @@
               "text": "The game’s figures depend on your choices and on the chance of each game. They predict neither the voting intentions nor the result of the real election. The margins of error shown are a game rule, not those of a poll. Never present a figure of the game as a poll."
             },
             {
+              "lead": "Modelling choices.",
+              "text": "The model treats some political families differently. The section “The model’s assumptions” gives, for each of these asymmetries, the reason, the sources, and what the game does with it."
+            },
+            {
               "text": "Data frozen in version 0.3.0 of the game."
             }
           ],
@@ -727,6 +742,31 @@
             "notice": "The poll's notice"
           },
           "fieldwork": "from {from} to {to}"
+        },
+        "model": {
+          "title": "The model’s assumptions",
+          "paragraphs": [
+            {
+              "lead": "Deliberate asymmetries.",
+              "text": "The game does not treat every political family the same way. These differences rest on facts of French political life, which the game simplifies into rules. Here they are, each with its reason, its sources and what the game does with it."
+            },
+            {
+              "lead": "The media.",
+              "text": "A large part of private broadcast media belongs to a few groups, a concentration studied by a Senate commission of inquiry in 2022. On the channels of one of these groups, the speaking time of the radical right rose by about 70% after its takeover (Cagé, Hengel, Hervé and Urvoy, 2024). In February 2024 the Conseil d’État asked the regulator, Arcom, to review CNews’s pluralism, and Arcom put the channel on formal notice on 15 June 2026: three quarters of the sequences studied expressed the same point of view. The game draws a simple rule from this: a candidacy gains a little more notoriety in the media the further right its positions go, and a left-wing candidacy pays a little more for the same mistake. It is a rule of the game, which simplifies these findings."
+            },
+            {
+              "lead": "Probity.",
+              "text": "A candidacy that wants to rally to another is judged on its affairs, and each family tolerates them more or less. The game rests on what the parties have written or done. The strictest are the ecologists, whose statutes set a “principle of exemplarity” and whose group in the National Assembly defended in June 2025 the immediate ineligibility of officials convicted of breaches of probity, and the far left, whose NPA caps its elected officials’ pay in its statutes. Next come the radical left, whose charter for La France insoumise’s candidates requires “exemplary behaviour”, and the centre, behind the law of 15 September 2017 on confidence in political life. The Parti socialiste’s ethics charter provides for a suspension only after a conviction. The Rassemblement national kept Marine Le Pen as its candidate after her first-instance conviction of 31 March 2025, and Les Républicains kept François Fillon after he was placed under investigation on 14 March 2017. With no source showing it more tolerant, the sovereigntist right is placed with the social democrats: in 2017 its candidate accused François Fillon of a “monstrous conflict of interest”. A family refuses the rally when the affairs exceed its tolerance, and a candidacy high in the polls, which brings votes, is accepted more easily. The game reads the affairs for this rally only."
+            },
+            {
+              "lead": "The front républicain.",
+              "text": "Since 2002, facing the far right in a second round, most parties of the left, the centre and the right have called to vote against it, and their candidates stood down to defeat it in the legislative elections of 2024. Its history is told at the choice of the family, when a campaign is created. The game blocks a far-right candidacy, or one whose positions lie in its zone on all five axes, whatever its family, and a candidacy the press places “Outside the republican field” or says is on an “authoritarian drift”. In the game, this barrage is strong on the left and in the centre, weak on the right. In 2022, Valérie Pécresse, Yannick Jadot, Anne Hidalgo and Fabien Roussel call to vote for Emmanuel Macron; Jean-Luc Mélenchon asks for “not a single vote” for Marine Le Pen, and Éric Zemmour calls to vote for her. It can give way on some nights. It is the main reason a far-right candidacy rarely wins."
+            },
+            {
+              "lead": "The gaze of Paris.",
+              "text": "Two real remarks about the overseas territories, made by leaders coming from Paris, caused outrage: in Guadeloupe in December 2026, and in Mayotte after the cyclone of December 2024. The game names nobody. Two cards take up these scenes: denouncing the “thought police” or telling a crowd they are lucky to be French earns the label “the gaze of Paris”, wins a little with the far right and the right, and loses with the left. In the second round, only left-wing voters penalise a finalist who carries this label, because the overseas territories vote left in the first round. It is a choice of the game that the results do not confirm: in 2022, Guadeloupe, Martinique, French Guiana and La Réunion put Jean-Luc Mélenchon first in the first round, then Marine Le Pen first in the second, with 59.6% to 69.6% of the vote; and the outrage at these remarks came from every side. This rule will be reviewed."
+            }
+          ]
         },
         "sources": {
           "title": "The sources and their dates",

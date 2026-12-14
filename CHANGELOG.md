@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [2.9.2] - 2026-12-14
 
+### Added
+
+- Moi Président's « About the game » page explains the game's modelling choices, each with its reason and its sources: how the media, the parties' tolerance of affairs, the front républicain and remarks on the overseas territories weigh in the game
+
 ### Changed
 
 - Moi Président's privacy policy no longer mentions agreeing to download the campaign kit when a campaign starts, since the game now offers the kit only from its own page

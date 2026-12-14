@@ -7,7 +7,18 @@
       "pfpdt": "Le PFPDT (edoeb.admin.ch)",
       "email": "Écrire à support@gocosmic.dev",
       "appleEula": "Le contrat de licence standard d'Apple",
-      "githubPrivacy": "La déclaration de confidentialité de GitHub"
+      "githubPrivacy": "La déclaration de confidentialité de GitHub",
+      "senateMedia": "Sénat, « La concentration des médias en question ? » (2022)",
+      "mediaAirtime": "Cagé, Hengel, Hervé et Urvoy, « Hosting Media Bias » (2024)",
+      "conseilEtatCnews": "Conseil d'État, décision sur CNews (13 février 2024)",
+      "arcomCnews": "RSF, la mise en demeure de CNews par l'Arcom (15 juin 2026)",
+      "ecologistsStatutes": "Les statuts du parti des écologistes (2024)",
+      "confidenceLaw": "La loi du 15 septembre 2017 pour la confiance dans la vie politique",
+      "socialistEthics": "La charte éthique des socialistes (2025)",
+      "fillon2017": "Public Sénat, la mise en examen de François Fillon (14 mars 2017)",
+      "instructions2022": "Public Sénat, les consignes de vote du second tour (11 avril 2022)",
+      "constitution": "La Constitution du 4 octobre 1958",
+      "overseasVote2022": "Public Sénat, le vote de l'outre-mer en 2022 (25 avril 2022)"
     },
     "documents": "Les autres documents de Moi Président :",
     "legalNotice": {
@@ -661,7 +672,7 @@
           "paragraphs": [
             {
               "lead": "Jeu de simulation satirique.",
-              "text": "Moi Président est une œuvre de fiction humoristique et parodique, librement inspirée de l'actualité politique. Les adversaires, les partis, les événements, les dialogues et les slogans ont été créés par l'éditeur, et les noms des adversaires et des partis sont volontairement détournés. Le jeu n'attribue aucun fait, aucun propos ni aucune position réels à un personnage du jeu. Seules les pages « Mesures » (citations mot pour mot de programmes publiés) et « Dossiers » (statistiques publiques, résultats d'élections passées, enquêtes d'opinion et textes de loi) nomment des personnes ou des partis réels, chaque fois avec leur source. Le jeu n'exprime pas l'opinion de l'éditeur sur une personne, un parti ou un vote."
+              "text": "Moi Président est une œuvre de fiction humoristique et parodique, librement inspirée de l'actualité politique. Les adversaires, les partis, les événements, les dialogues et les slogans ont été créés par l'éditeur, et les noms des adversaires et des partis sont volontairement détournés. Le jeu n'attribue aucun fait, aucun propos ni aucune position réels à un personnage du jeu. Seules les pages « Mesures » (citations mot pour mot de programmes publiés) et « Dossiers » (statistiques publiques, résultats d'élections passées, enquêtes d'opinion et textes de loi), l'histoire du front républicain, au choix de la famille, et « Les partis pris du modèle », ci-dessous, nomment des personnes ou des partis réels, chaque fois avec leur source. Le jeu n'exprime pas l'opinion de l'éditeur sur une personne, un parti ou un vote."
             },
             {
               "text": "Le jeu ne donne aucune consigne de vote. Il n'est affilié à aucune organisation gouvernementale, à aucun parti politique ni à aucune association militante. Il n'a de lien avec aucune candidate, aucun candidat, mouvement, média ou institut de sondage, et n'est ni approuvé ni financé par l'un d'eux."
@@ -711,6 +722,10 @@
               "text": "Les chiffres du jeu dépendent de vos choix et du hasard de chaque partie. Ils ne prévoient ni les intentions de vote ni le résultat de l'élection réelle. Les marges d'erreur affichées sont une règle du jeu, et non celles d'un sondage. Ne présentez jamais un chiffre du jeu comme un sondage."
             },
             {
+              "lead": "Des choix de modélisation.",
+              "text": "Le modèle traite certaines familles politiques différemment. La section « Les partis pris du modèle » dit, pour chacune de ces asymétries, pourquoi, sur quelles sources, et ce que le jeu en fait."
+            },
+            {
               "text": "Les données sont figées dans la version 0.3.0 du jeu."
             }
           ],
@@ -727,6 +742,31 @@
             "notice": "Notice du sondage"
           },
           "fieldwork": "du {from} au {to}"
+        },
+        "model": {
+          "title": "Les partis pris du modèle",
+          "paragraphs": [
+            {
+              "lead": "Des asymétries assumées.",
+              "text": "Le jeu ne traite pas toutes les familles politiques de la même façon. Ces différences s'appuient sur des faits de la vie politique française, que le jeu simplifie en règles. Les voici, chacune avec sa raison, ses sources et ce que le jeu en fait."
+            },
+            {
+              "lead": "Les médias.",
+              "text": "Une grande partie des médias audiovisuels privés appartient à quelques groupes, une concentration étudiée par une commission d'enquête du Sénat en 2022. Sur les chaînes d'un de ces groupes, le temps de parole de la droite radicale a augmenté d'environ 70 % après son rachat (Cagé, Hengel, Hervé et Urvoy, 2024). En février 2024, le Conseil d'État a demandé à l'Arcom de réexaminer le pluralisme de CNews, et l'Arcom a mis la chaîne en demeure le 15 juin 2026 : trois quarts des séquences étudiées y exprimaient le même point de vue. Le jeu en tire une règle simple : une candidature gagne un peu plus de notoriété dans les médias à mesure que ses positions vont à droite, et une candidature de gauche paie un peu plus cher la même maladresse. C'est une règle du jeu, qui simplifie ces constats."
+            },
+            {
+              "lead": "La probité.",
+              "text": "Une candidature qui veut se rallier à une autre est jugée sur ses affaires, et chaque famille les tolère plus ou moins. Le jeu s'appuie sur ce que les partis ont écrit ou fait. Les plus stricts sont les écologistes, dont les statuts posent un « principe d'exemplarité » et dont le groupe à l'Assemblée nationale a défendu en juin 2025 l'inéligibilité immédiate des élus condamnés pour atteinte à la probité, et l'extrême gauche, dont le NPA plafonne dans ses statuts la rémunération de ses élus. Viennent ensuite la gauche radicale, dont la charte des candidates et candidats de La France insoumise exige un « comportement exemplaire », et le centre, à l'origine de la loi du 15 septembre 2017 pour la confiance dans la vie politique. La charte éthique du Parti socialiste ne prévoit une suspension qu'après une condamnation. Le Rassemblement national a gardé Marine Le Pen comme candidate après sa condamnation en première instance du 31 mars 2025, et Les Républicains ont maintenu François Fillon après sa mise en examen du 14 mars 2017. Faute de source qui la montre plus tolérante, la droite souverainiste est placée avec la social-démocratie : en 2017, son candidat reprochait à François Fillon un « conflit d'intérêts monstrueux ». Une famille refuse le ralliement quand les affaires dépassent sa tolérance, et une candidature haute dans les sondages, qui apporte des voix, est mieux acceptée. Le jeu ne lit les affaires que pour ce ralliement."
+            },
+            {
+              "lead": "Le front républicain.",
+              "text": "Depuis 2002, face à l'extrême droite au second tour, la plupart des partis de gauche, du centre et de la droite ont appelé à voter contre elle, et leurs candidates et candidats se sont retirés pour la battre aux législatives de 2024. Son histoire est racontée au choix de la famille, à la création d'une campagne. Le jeu fait barrage à une candidature d'extrême droite, ou dont les positions sont dans sa zone sur les cinq axes, quelle que soit sa famille, et à une candidature que la presse juge « Hors du champ républicain » ou en « Dérive autoritaire ». Dans le jeu, ce barrage est fort à gauche et au centre, faible à droite. En 2022, Valérie Pécresse, Yannick Jadot, Anne Hidalgo et Fabien Roussel appellent à voter pour Emmanuel Macron ; Jean-Luc Mélenchon demande de ne donner « pas une seule voix » à Marine Le Pen, et Éric Zemmour appelle à voter pour elle. Il peut céder, certains soirs. C'est la principale raison pour laquelle une candidature d'extrême droite gagne rarement."
+            },
+            {
+              "lead": "Le regard de Paris.",
+              "text": "Deux phrases réelles sur l'outre-mer, prononcées par des responsables venus de Paris, ont suscité l'indignation : à la Guadeloupe en décembre 2026, et à Mayotte après le cyclone de décembre 2024. Le jeu ne nomme personne. Deux cartes reprennent ces scènes : dénoncer la « police de la pensée » ou dire à une foule qu'elle a de la chance d'être française vaut l'étiquette « le regard de Paris », fait gagner un peu l'extrême droite et la droite, et perdre la gauche. Au second tour, seul l'électorat de gauche pénalise un finaliste qui porte cette étiquette, parce que l'outre-mer vote à gauche au premier tour. C'est un choix du jeu, que les résultats ne confirment pas : en 2022, la Guadeloupe, la Martinique, la Guyane et La Réunion ont placé Jean-Luc Mélenchon en tête au premier tour, puis Marine Le Pen en tête au second, avec 59,6 à 69,6 % des voix ; et l'indignation contre ces phrases est venue de tous les bords. Cette règle sera revue."
+            }
+          ]
         },
         "sources": {
           "title": "Les sources et leurs dates",

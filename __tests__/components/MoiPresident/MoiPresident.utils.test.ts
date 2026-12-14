@@ -43,6 +43,7 @@ describe('about sections', () => {
       'Le jeu',
       'Les chiffres',
       'Notice de la simulation',
+      'Les partis pris du modèle',
       'Les sources et leurs dates',
       'Crédits et licences',
     ]);
@@ -55,13 +56,30 @@ describe('about sections', () => {
   it("copies the app's notice of the simulation, with the figures the app shows", () => {
     const notice = buildAboutSections(legal('fr')).find(({ id }) => id === 'notice');
 
-    expect(notice?.body).toHaveLength(5);
+    expect(notice?.body).toHaveLength(6);
     expect(textOf(notice?.body[1])).toMatch(/à partir de 8 sondages d'intentions de vote/);
     expect(textOf(notice?.body[2])).toMatch(/n'entre pas dans le champ de cette loi/);
-    expect(textOf(notice?.body[4])).toBe('Les données sont figées dans la version 0.3.0 du jeu.');
+    expect(textOf(notice?.body[4])).toMatch(/«\u00a0Les partis pris du modèle\u00a0»/);
+    expect(textOf(notice?.body[5])).toBe('Les données sont figées dans la version 0.3.0 du jeu.');
     expect(notice?.links).toEqual([
       { label: 'commission-des-sondages.fr', href: 'https://www.commission-des-sondages.fr' },
     ]);
+  });
+
+  it("copies the app's « Les partis pris du modèle », each asymmetry with its sources (Mitchnsun/moi-president#692)", () => {
+    const model = buildAboutSections(legal('fr')).find(({ id }) => id === 'model');
+
+    const leadOf = (paragraph: LegalParagraph) =>
+      typeof paragraph !== 'string' && 'lead' in paragraph ? paragraph.lead : undefined;
+    expect(model?.body.map(leadOf)).toEqual([
+      'Des asymétries assumées.',
+      'Les médias.',
+      'La probité.',
+      'Le front républicain.',
+      'Le regard de Paris.',
+    ]);
+    expect(model?.links).toHaveLength(11);
+    expect(model?.links?.every(({ href }) => href.startsWith('https://'))).toBe(true);
   });
 
   it("points to the app's own page for the full list of licences", () => {

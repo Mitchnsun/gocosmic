@@ -225,6 +225,7 @@ describe('Moi Président, about the game', () => {
       'Le jeu',
       'Les chiffres',
       'Notice de la simulation',
+      'Les partis pris du modèle',
       'Les sources et leurs dates',
       'Crédits et licences',
     ]);
