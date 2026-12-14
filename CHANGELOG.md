@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - Moi Président's privacy policy no longer mentions agreeing to download the campaign kit when a campaign starts, since the game now offers the kit only from its own page
+- Moi Président's "About the game" page is now dated 14 December 2026, the day the game updated its own version of the page
 
 ## [2.9.1] - 2026-12-05
 
