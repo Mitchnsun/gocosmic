@@ -64,7 +64,7 @@ describe('Moi Président presentation page', () => {
 
     expect(getByRole('heading', { level: 1, name: 'Moi Président' })).toBeInTheDocument();
     expect(getByText(/^Jeu de simulation politique\. Les personnages et les partis sont fictifs/)).toBeInTheDocument();
-    expect(getByText('Jeu de rôle')).toBeInTheDocument();
+    expect(getByText('Simulation')).toBeInTheDocument();
     expect(
       getByRole('link', { name: "Télécharger dans l'App Store (ouvre l'App Store dans un nouvel onglet)" })
     ).toHaveAttribute('href', 'https://apps.apple.com/fr/app/moi-pr%C3%A9sident/id6834089674');
