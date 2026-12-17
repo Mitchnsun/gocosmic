@@ -48,7 +48,7 @@ describe('about sections', () => {
       'Crédits et licences',
     ]);
     expect(sections[0]?.body[0]).toEqual({
-      lead: 'Jeu de simulation satirique.',
+      lead: 'Jeu de simulation politique.',
       text: expect.stringMatching(/^Moi Président est une œuvre de fiction/),
     });
   });

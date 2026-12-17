@@ -51,7 +51,7 @@ describe('MoiPresidentHero', () => {
       <MoiPresidentHero
         eyebrow="Mobile game · iOS and Android"
         title="Moi Président"
-        lead="A satirical simulation game."
+        lead="A political simulation game."
         categories={['Games', 'Role-playing', 'Strategy']}
         appStore={{
           label: 'Download on the App Store',

@@ -60,7 +60,7 @@ describe('Moi Président presentation page', () => {
     const { getByRole, getByText, queryByRole } = render(await MoiPresidentPage(params('fr')));
 
     expect(getByRole('heading', { level: 1, name: 'Moi Président' })).toBeInTheDocument();
-    expect(getByText(/^Jeu de simulation satirique\. Les personnages et les partis sont fictifs/)).toBeInTheDocument();
+    expect(getByText(/^Jeu de simulation politique\. Les personnages et les partis sont fictifs/)).toBeInTheDocument();
     expect(getByText('Jeu de rôle')).toBeInTheDocument();
     expect(
       getByRole('link', { name: "Télécharger dans l'App Store (ouvre l'App Store dans un nouvel onglet)" })
@@ -102,7 +102,7 @@ describe('Moi Président presentation page', () => {
   it('is indexed, with its own canonical URL in every language', async () => {
     const metadata = await presentationMetadata(params('fr'));
 
-    expect(metadata.title).toBe('Moi Président, jeu de simulation satirique | Cosmic Studio');
+    expect(metadata.title).toBe('Moi Président, jeu de simulation politique | Cosmic Studio');
     expect(metadata.robots).toBeUndefined();
     expect(metadata.alternates?.canonical).toBe('https://www.gocosmic.dev/fr/applications/moi-president');
     expect(Object.keys(metadata.alternates?.languages ?? {})).toHaveLength(11);

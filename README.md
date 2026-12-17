@@ -187,7 +187,7 @@ Locale-specific landing page targeting local searches for website creation (e.g.
 
 ### Moi Président Pages
 
-The pages of the studio's mobile game, a satirical simulation of a French presidential campaign ([#176](https://github.com/Mitchnsun/gocosmic/issues/176)). The app and its store listings link to them; nothing on the site does yet.
+The pages of the studio's mobile game, a political simulation of a French presidential campaign ([#176](https://github.com/Mitchnsun/gocosmic/issues/176)). The app and its store listings link to them; nothing on the site does yet.
 
 - **Presentation and support** (`/apps/moi-president`, `/fr/applications/moi-president`), in every language: the app icon, what the game is (the opening of its store listing), its genres, its stores to come, and the support address with links to its legal pages. It is the App Store's support URL, and listed in the sitemap
 - **Legal notice** (`/apps/moi-president/legal-notice`, `/fr/applications/moi-president/mentions-legales`): the app's legal notice (Mitchnsun/moi-president#514), art. 1-1 of the LCEN: the publisher, the publication director, the hosts, the distribution and the right of reply
