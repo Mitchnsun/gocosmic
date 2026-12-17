@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - Moi Président is now presented as a political simulation rather than a satirical game: it follows how a presidential campaign unfolds, while its results stay fictional and its opponents keep their parody names; its « About the game » page is now dated 17 December 2026
+- Moi Président's terms of use move to version 3, in force from 17 December 2026, which describes the game the same way; version 2 stays readable, unchanged, on a page of its own
 
 ## [2.9.3] - 2026-12-15
 

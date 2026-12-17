@@ -100,9 +100,11 @@ export interface TermsVersion {
  * The versions of the game's terms of use, the one in force first, as the app's `TERMS_VERSIONS`
  * (Mitchnsun/moi-president#512). Never empty. The previous versions stay readable on the site (art. 10 of the
  * terms): each keeps its text, frozen, on a page of its own (`MOI_PRESIDENT_ARCHIVED_TERMS`). Version 2 brought the
- * in-app purchases (Mitchnsun/moi-president#431).
+ * in-app purchases (Mitchnsun/moi-president#431); version 3, a minor correction, calls the game a political simulation
+ * rather than a satire.
  */
 export const MOI_PRESIDENT_TERMS_VERSIONS: readonly [TermsVersion, ...TermsVersion[]] = [
+  { version: 3, effective: '2026-12-17' },
   { version: 2, effective: '2026-12-04' },
   { version: 1, effective: '2026-11-25' },
 ];
@@ -120,6 +122,26 @@ export const MOI_PRESIDENT_ARCHIVED_TERMS = {
       'access',
       'licence',
       'usage',
+      'property',
+      'thirdParties',
+      'data',
+      'liability',
+      'changes',
+      'term',
+      'law',
+      'severability',
+      'stores',
+    ],
+  },
+  2: {
+    route: '/apps/moi-president/terms/v2',
+    sections: [
+      'preamble',
+      'object',
+      'access',
+      'licence',
+      'usage',
+      'purchases',
       'property',
       'thirdParties',
       'data',
