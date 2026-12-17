@@ -41,8 +41,9 @@ export interface AppRelease {
  * The polls of 0.3.0, unchanged in 0.3.1 and 0.3.2: the 8 of the app's `STARTING_POLLS` (`engine/startingPolls.ts`),
  * in its order, each mention read in the poll's notice on 17/12/2026. The sample is the registered voters asked the
  * voting intentions, then the whole sample. The margins are the notice's own sentence where it gives one (Elabe,
- * YouGov, and Toluna Harris Interactive on the page of the hypothesis the game keeps), otherwise the range of its table
- * for the registered sample, or for the closest size it lists (Ifop-Fiducial: 1 500).
+ * YouGov, and Toluna Harris Interactive on the page of the hypothesis the game keeps); otherwise the range of its table
+ * for the base the kept intentions are computed on: the registered voters certain to vote (OpinionWay: 728, 660 and 632), the 1 078 of
+ * them who gave an intention (Ifop-Fiducial, its 1 100 row) or the effective base of hypothesis 1 (Cluster17, 1 092).
  */
 const POLLS_0_3: readonly SourcePoll[] = [
   {
@@ -52,7 +53,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
     sample: '982 inscrits, sur 1 017 personnes',
     question:
       'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
-    marginOfError: 'Entre 1,4 et 3,1 points',
+    marginOfError: 'Entre 1,6 et 3,6 points',
     noticeUrl:
       'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf',
   },
@@ -63,7 +64,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
     sample: '964 inscrits, sur 1 001 personnes',
     question:
       'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
-    marginOfError: 'Entre 1,4 et 3,2 points',
+    marginOfError: 'Entre 1,7 et 3,8 points',
     noticeUrl:
       'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf',
   },
@@ -84,7 +85,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
     sample: '1 690 inscrits, sur 1 823 personnes',
     question:
       'Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?',
-    marginOfError: 'Entre 1,1 et 2,5 points',
+    marginOfError: 'Entre 1,3 et 3,0 points',
     noticeUrl: 'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf',
   },
   {
@@ -116,7 +117,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
     sample: '912 inscrits, sur 1 020 personnes',
     question:
       'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
-    marginOfError: 'Entre 1,4 et 3,2 points',
+    marginOfError: 'Entre 1,7 et 3,9 points',
     noticeUrl:
       'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf',
   },
@@ -127,7 +128,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
     sample: '1 534 inscrits, sur 1 640 personnes',
     question:
       "Si le 1er tour de l'élection présidentielle avait lieu dimanche prochain, pour quelle candidature voteriez-vous ?",
-    marginOfError: 'Entre 1,1 et 2,5 points',
+    marginOfError: 'Entre 1,3 et 3,0 points',
     noticeUrl:
       'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf',
   },
