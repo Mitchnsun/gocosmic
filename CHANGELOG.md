@@ -5,13 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
-## [2.9.5] - 2026-12-17
+## [2.9.4] - 2026-12-17
 
 ### Added
 
 - Moi Président's “About the game” page lists the versions published on the App Store (0.3.0, 0.3.1 and 0.3.2) with the eight real polls their starting figures come from: institute, sponsors, dates, sample, question asked, margins of error and a link to each poll's notice
-
-## [2.9.4] - 2026-12-17
 
 ### Changed
 
