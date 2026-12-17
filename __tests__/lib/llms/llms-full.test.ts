@@ -279,10 +279,10 @@ describe('buildLlmsFull', () => {
     const game = text.slice(text.indexOf('## [Moi Président]'), text.indexOf('## [Création de site vitrine]'));
 
     expect(game).toContain(
-      'Mobile game · iOS and Android. A satirical simulation game. The characters and the parties are fictional and parodic;'
+      'Mobile game · iOS and Android. A political simulation game. The characters and the parties are fictional and parodic;'
     );
     expect(game).toContain(
-      'Games · Role-playing · Strategy. [Download on the App Store](https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674). Coming soon to Google Play.'
+      'Games · Simulation · Strategy. [Download on the App Store](https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674). Coming soon to Google Play.'
     );
     expect(game).toContain(
       'For a question, a problem or a remark about the game, write to us. [Write to support@gocosmic.dev](mailto:support@gocosmic.dev)'

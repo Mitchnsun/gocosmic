@@ -48,7 +48,7 @@ describe('about sections', () => {
       'Crédits et licences',
     ]);
     expect(sections[0]?.body[0]).toEqual({
-      lead: 'Jeu de simulation satirique.',
+      lead: 'Jeu de simulation politique.',
       text: expect.stringMatching(/^Moi Président est une œuvre de fiction/),
     });
   });
@@ -166,8 +166,11 @@ describe('legal pointer and dates', () => {
       'Version 2, in force since 4 December 2026',
       'Version 1, in force since 25 November 2026',
     ]);
-    // Version 2 has no frozen page in this list: only version 1 is linked
-    expect(archived).toEqual([{ label: 'Read version 1', href: '/apps/moi-president/terms/v1' }]);
+    // Every version but the one in force links its frozen page
+    expect(archived).toEqual([
+      { label: 'Read version 2', href: '/apps/moi-president/terms/v2' },
+      { label: 'Read version 1', href: '/apps/moi-president/terms/v1' },
+    ]);
   });
 
   it('frames a frozen version between the day it applied and the day the next one replaced it', () => {
@@ -178,8 +181,15 @@ describe('legal pointer and dates', () => {
       replacedBy: 2,
     });
     expect(() => buildArchivedTermsDates(1, 'fr', [{ version: 1, effective: '2026-11-25' }])).toThrow();
+    expect(buildArchivedTermsDates(2, 'fr')).toEqual({
+      version: 2,
+      date: '4 décembre 2026',
+      replacedOn: '17 décembre 2026',
+      replacedBy: 3,
+    });
     expect(isArchivedTermsVersion(1)).toBe(true);
-    expect(isArchivedTermsVersion(2)).toBe(false);
+    expect(isArchivedTermsVersion(2)).toBe(true);
+    expect(isArchivedTermsVersion(3)).toBe(false);
   });
 
   it('keeps the text of version 1 word for word, its thirteen articles numbered as they were', () => {

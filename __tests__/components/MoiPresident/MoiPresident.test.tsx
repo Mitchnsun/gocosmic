@@ -51,8 +51,8 @@ describe('MoiPresidentHero', () => {
       <MoiPresidentHero
         eyebrow="Mobile game · iOS and Android"
         title="Moi Président"
-        lead="A satirical simulation game."
-        categories={['Games', 'Role-playing', 'Strategy']}
+        lead="A political simulation game."
+        categories={['Games', 'Simulation', 'Strategy']}
         appStore={{
           label: 'Download on the App Store',
           href: 'https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674',
@@ -69,7 +69,7 @@ describe('MoiPresidentHero', () => {
       within(getByRole('list'))
         .getAllByRole('listitem')
         .map((item) => item.textContent)
-    ).toEqual(['Games', 'Role-playing', 'Strategy']);
+    ).toEqual(['Games', 'Simulation', 'Strategy']);
     const appStore = getByRole('link', { name: 'Download on the App Store (opens the App Store in a new tab)' });
     expect(appStore).toHaveAttribute('href', 'https://apps.apple.com/us/app/moi-pr%C3%A9sident/id6834089674');
     expect(appStore).toHaveAttribute('target', '_blank');
