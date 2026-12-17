@@ -28,8 +28,13 @@ function expectValidReleases(releases: readonly AppRelease[]) {
 }
 
 describe("Moi Président's data", () => {
-  it('lists no version before the first store release', () => {
-    expect(MOI_PRESIDENT_RELEASES).toEqual([]);
+  it('lists the versions published on the App Store, each with the 8 polls of its data', () => {
+    expect(MOI_PRESIDENT_RELEASES.map(({ version, publishedOn }) => [version, publishedOn])).toEqual([
+      ['0.3.2', '2026-12-11'],
+      ['0.3.1', '2026-12-05'],
+      ['0.3.0', '2026-12-04'],
+    ]);
+    for (const { polls } of MOI_PRESIDENT_RELEASES) expect(polls).toHaveLength(8);
   });
 
   it('keeps every published version complete, the latest first', () => {

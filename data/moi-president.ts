@@ -38,10 +38,111 @@ export interface AppRelease {
 }
 
 /**
- * The published versions, the latest first. None before the first store release (owner, 11/11/2026): the polls
- * of a version are listed with it, once their list has been checked against the engine's data.
+ * The polls of 0.3.0, unchanged in 0.3.1 and 0.3.2: the 8 of the app's `STARTING_POLLS` (`engine/startingPolls.ts`),
+ * in its order, each mention read in the poll's notice on 17/12/2026. The sample is the registered voters asked the
+ * voting intentions, then the whole sample. The margins are the notice's own sentence where it gives one (Elabe,
+ * YouGov, and Toluna Harris Interactive on the page of the hypothesis the game keeps); otherwise the range of its table
+ * for the base the kept intentions are computed on: the registered voters certain to vote (OpinionWay: 728, 660 and 632), the 1 078 of
+ * them who gave an intention (Ifop-Fiducial, its 1 100 row) or the effective base of hypothesis 1 (Cluster17, 1 092).
  */
-export const MOI_PRESIDENT_RELEASES: readonly AppRelease[] = [];
+const POLLS_0_3: readonly SourcePoll[] = [
+  {
+    institute: 'OpinionWay',
+    sponsors: ['Les Echos', 'Radio Classique'],
+    fieldwork: { from: '2026-11-09', to: '2026-11-10' },
+    sample: '982 inscrits, sur 1 017 personnes',
+    question:
+      'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
+    marginOfError: 'Entre 1,6 et 3,6 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf',
+  },
+  {
+    institute: 'OpinionWay',
+    sponsors: ['CNews'],
+    fieldwork: { from: '2026-11-10', to: '2026-11-12' },
+    sample: '964 inscrits, sur 1 001 personnes',
+    question:
+      'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
+    marginOfError: 'Entre 1,7 et 3,8 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf',
+  },
+  {
+    institute: 'Elabe',
+    sponsors: ['BFMTV', 'La Tribune Dimanche'],
+    fieldwork: { from: '2026-11-12', to: '2026-11-13' },
+    sample: '1 391 inscrits, sur 1 500 personnes',
+    question:
+      'Si le 1er tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants voteriez-vous ?',
+    marginOfError: 'Entre 1,1 et 3,5 points',
+    noticeUrl: 'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf',
+  },
+  {
+    institute: 'Ifop-Fiducial',
+    sponsors: ['TF1-LCI', 'Le Figaro', 'Sud Radio'],
+    fieldwork: { from: '2026-11-13', to: '2026-11-16' },
+    sample: '1 690 inscrits, sur 1 823 personnes',
+    question:
+      'Si dimanche prochain se déroulait le premier tour de l’élection présidentielle, pour lequel des candidats suivants y aurait-il le plus de chances que vous votiez ?',
+    marginOfError: 'Entre 1,3 et 3,0 points',
+    noticeUrl: 'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf',
+  },
+  {
+    institute: 'YouGov',
+    sponsors: ['Le HuffPost'],
+    fieldwork: { from: '2026-11-12', to: '2026-11-17' },
+    sample: '952 inscrits, sur 1 030 personnes',
+    question:
+      'Veuillez imaginer que le 18 avril 2027, le premier tour de l’élection présidentielle en France oppose les candidats suivants à la présidence de la République. Pour quel candidat voteriez-vous ?',
+    marginOfError: 'Entre 1,4 et 3,1 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf',
+  },
+  {
+    institute: 'Toluna Harris Interactive',
+    sponsors: ['M6', 'RTL', 'L’Express'],
+    fieldwork: { from: '2026-11-18', to: '2026-11-19' },
+    sample: '2 088 inscrits, sur 2 378 personnes',
+    question:
+      'Parmi les candidats suivants, pour lequel y aurait-il le plus de chances que vous votiez si le premier tour de l’élection présidentielle avait lieu dimanche prochain ?',
+    marginOfError: 'Entre 1,4 et 2,9 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf',
+  },
+  {
+    institute: 'OpinionWay',
+    sponsors: ['CNews'],
+    fieldwork: { from: '2026-11-25', to: '2026-11-26' },
+    sample: '912 inscrits, sur 1 020 personnes',
+    question:
+      'Si le premier tour de l’élection présidentielle avait lieu dimanche prochain, pour lequel des candidats suivants y aurait-il le plus de chance que vous votiez ?',
+    marginOfError: 'Entre 1,7 et 3,9 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf',
+  },
+  {
+    institute: 'Cluster17',
+    sponsors: ['Politico'],
+    fieldwork: { from: '2026-11-24', to: '2026-11-26' },
+    sample: '1 534 inscrits, sur 1 640 personnes',
+    question:
+      "Si le 1er tour de l'élection présidentielle avait lieu dimanche prochain, pour quelle candidature voteriez-vous ?",
+    marginOfError: 'Entre 1,3 et 3,0 points',
+    noticeUrl:
+      'https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf',
+  },
+];
+
+/**
+ * The published versions, the latest first, each on the day the App Store first served it (its version history). Google
+ * Play has none in production yet.
+ */
+export const MOI_PRESIDENT_RELEASES: readonly AppRelease[] = [
+  { version: '0.3.2', publishedOn: '2026-12-11', polls: POLLS_0_3 },
+  { version: '0.3.1', publishedOn: '2026-12-05', polls: POLLS_0_3 },
+  { version: '0.3.0', publishedOn: '2026-12-04', polls: POLLS_0_3 },
+];
 
 /** The sites the legal pages link to, as the app's legal notice does (`LEGAL_LINKS` in the app's `utils/legal.ts`). */
 export const MOI_PRESIDENT_LINKS = {

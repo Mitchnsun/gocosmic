@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [2.9.4] - 2026-12-17
 
+### Added
+
+- Moi Président's “About the game” page lists the versions published on the App Store (0.3.0, 0.3.1 and 0.3.2) with the eight real polls their starting figures come from: institute, sponsors, dates, sample, question asked, margins of error and a link to each poll's notice
+
 ### Changed
 
 - Moi Président is now presented as a political simulation rather than a satirical game: it follows how a presidential campaign unfolds, while its results stay fictional and its opponents keep their parody names; its “About the game” page is now dated 17 December 2026, and its page lists it among simulation games rather than role-playing games

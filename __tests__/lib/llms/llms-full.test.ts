@@ -275,7 +275,7 @@ describe('buildLlmsFull', () => {
     expect(text).not.toMatch(/<\/?(em|link)>|\{\w+\}/);
   });
 
-  it("presents the studio's game and its support, with no version before the first store release", () => {
+  it("presents the studio's game, its support and its published versions", () => {
     const game = text.slice(text.indexOf('## [Moi Président]'), text.indexOf('## [Création de site vitrine]'));
 
     expect(game).toContain(
@@ -287,7 +287,9 @@ describe('buildLlmsFull', () => {
     expect(game).toContain(
       'For a question, a problem or a remark about the game, write to us. [Write to support@gocosmic.dev](mailto:support@gocosmic.dev)'
     );
-    expect(game).not.toContain('### ');
+    expect(game).toContain('### Version 0.3.2, published on 11 December 2026');
+    expect(game).toContain('### Version 0.3.0, published on 4 December 2026');
+    expect(game).toContain('- **Cluster17, Politico**: Fieldwork: from 24 November 2026 to 26 November 2026.');
   });
 
   it('gives each published version of the game the mentions of the polls it starts from', () => {

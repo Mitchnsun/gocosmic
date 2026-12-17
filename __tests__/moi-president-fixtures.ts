@@ -1,8 +1,7 @@
 import type { AppRelease } from '@/data/moi-president';
 
 /**
- * Made-up versions of Moi Président for the tests of its notice: no version is published yet, and these polls
- * are not real ones.
+ * Made-up versions of Moi Président for the tests of its notice: these versions and their polls are not real ones.
  */
 export const RELEASES: AppRelease[] = [
   {
