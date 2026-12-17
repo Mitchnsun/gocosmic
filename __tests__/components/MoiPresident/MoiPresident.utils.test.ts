@@ -230,7 +230,11 @@ describe('release notices', () => {
     expect(first).toMatchObject({ heading: 'Version 1.0.0, publiée le 10 février 2027', polls: [] });
   });
 
-  it('shows nothing before the first store release', () => {
-    expect(buildReleaseNotices(legal('en'), 'en')).toEqual([]);
+  it('shows the versions published on the App Store, the latest first', () => {
+    const notices = buildReleaseNotices(legal('en'), 'en');
+
+    expect(notices.map(({ id }) => id)).toEqual(['version-0.3.2', 'version-0.3.1', 'version-0.3.0']);
+    expect(notices[0]?.heading).toBe('Version 0.3.2, published on 11 December 2026');
+    expect(notices[0]?.polls).toHaveLength(8);
   });
 });
