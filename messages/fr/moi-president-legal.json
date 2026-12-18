@@ -889,7 +889,7 @@
     "about": {
       "meta": {
         "title": "À propos du jeu Moi Président | Cosmic Studio",
-        "description": "Ce que le jeu Moi Président est et n'est pas, ses chiffres fictifs, la notice de sa simulation, ses sources et ses crédits."
+        "description": "Ce que le jeu Moi Président est et n'est pas, ses scores fictifs, la notice de sa simulation, ses sources et ses crédits."
       },
       "title": "À propos du jeu",
       "version": "Mise à jour le {date}",
@@ -919,7 +919,7 @@
           "title": "Les chiffres",
           "paragraphs": [
             {
-              "lead": "Des chiffres fictifs, issus d'une simulation.",
+              "lead": "Des scores fictifs, issus d'une simulation.",
               "text": "Les scores, classements, « sondages », tendances et résultats affichés dans le jeu sont produits par une simulation. Elle part de sondages réels (voir « Notice de la simulation ») et les transforme à chaque partie. Ses chiffres ne mesurent l'opinion de personne et ne prédisent ni les intentions de vote ni le résultat de l'élection réelle. Ce ne sont pas des sondages au sens de la loi n° 77-808 du 19 juillet 1977 : interprétez-les avec prudence."
             },
             {
