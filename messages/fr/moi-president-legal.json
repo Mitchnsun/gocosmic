@@ -838,6 +838,9 @@
             },
             {
               "text": "« Noter le jeu », dans le Profil et à la fin d'une campagne, ouvre la page du jeu dans l'App Store ou Google Play : seul le magasin reçoit et traite votre avis, selon sa propre politique de confidentialité."
+            },
+            {
+              "text": "« Partager le jeu », dans le Profil, ouvre le menu de partage de votre appareil avec un court texte et l'adresse de la page du jeu. Le jeu n'envoie rien lui-même et ne sait ni à qui ni par quelle application vous le partagez : l'application choisie traite le message selon sa propre politique de confidentialité."
             }
           ]
         },

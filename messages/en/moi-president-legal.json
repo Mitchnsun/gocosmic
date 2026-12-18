@@ -838,6 +838,9 @@
             },
             {
               "text": "“Rate the game”, in the Profile and at the end of a campaign, opens the game’s page in the App Store or Google Play: only the store receives and processes your review, under its own privacy policy."
+            },
+            {
+              "text": "“Share the game”, in the Profile, opens your device’s share menu with a short text and the address of the game’s page. The game sends nothing itself and knows neither to whom nor through which app you share it: the app you choose processes the message under its own privacy policy."
             }
           ]
         },

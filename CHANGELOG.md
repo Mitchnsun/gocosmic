@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- Moi Président's privacy policy now says what happens when a player shares the game: the game sends nothing itself, the app they choose handles the message
 - Moi Président's “About the game” page now carries the date of its latest update in the app, 18 December 2026
 
 ## [2.9.4] - 2026-12-17
