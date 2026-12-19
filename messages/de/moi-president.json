@@ -2,12 +2,12 @@
   "moiPresident": {
     "meta": {
       "title": "Moi Président, ein politisches Simulationsspiel | Cosmic Studio",
-      "description": "Moi Président, das Handyspiel von Cosmic Studio: eine politische Simulation eines Präsidentschaftswahlkampfs, mit fiktiven Figuren und Zahlen. Support und rechtliche Hinweise."
+      "description": "Moi Président, das Handyspiel von Cosmic Studio: eine politische Simulation eines Präsidentschaftswahlkampfs, mit fiktiven Figuren, Umfragen und Ergebnissen. Support und rechtliche Hinweise."
     },
     "eyebrow": "Handyspiel · iOS und Android",
     "title": "Moi Président",
     "icon_alt": "Symbol von Moi Président",
-    "lead": "Politisches Simulationsspiel. Die Figuren und die Parteien sind fiktiv und parodistisch; die Werte stammen aus einer Simulation: Es sind fiktive Zahlen. Die „Umfragen“ des Spiels sind keine Umfragen im Sinne des französischen Gesetzes vom 19. Juli 1977: Sie sind mit Vorsicht zu lesen. Das Spiel ist keiner staatlichen Organisation, keiner Partei und keiner aktivistischen Vereinigung angeschlossen und steht in keiner Verbindung zu einer Kandidatur oder einem Meinungsforschungsinstitut. Keine Wahlempfehlung.",
+    "lead": "Politisches Simulationsspiel. Die Figuren und die Parteien sind fiktiv und parodistisch; die Punktzahlen stammen aus einer Simulation: Es sind fiktive Punktzahlen. Die „Umfragen“ des Spiels sind keine Umfragen im Sinne des französischen Gesetzes vom 19. Juli 1977: Sie sind mit Vorsicht zu lesen. Das Spiel ist keiner staatlichen Organisation, keiner Partei und keiner aktivistischen Vereinigung angeschlossen und steht in keiner Verbindung zu einer Kandidatur oder einem Meinungsforschungsinstitut. Keine Wahlempfehlung.",
     "categories": [
       "Spiele",
       "Simulation",

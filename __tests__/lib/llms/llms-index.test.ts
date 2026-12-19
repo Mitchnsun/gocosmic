@@ -51,7 +51,7 @@ describe('buildLlmsIndex', () => {
 
   it("describes the studio's game, and leaves its legal pages out like the site's own", () => {
     expect(text).toContain(
-      "- [Moi Président](https://www.gocosmic.dev/en/apps/moi-president): Moi Président, Cosmic Studio's mobile game: a political simulation of a presidential campaign, with fictional characters and figures. Support and legal information."
+      "- [Moi Président](https://www.gocosmic.dev/en/apps/moi-president): Moi Président, Cosmic Studio's mobile game: a political simulation of a presidential campaign, with fictional characters, polls and results. Support and legal information."
     );
     expect(text).not.toContain('moi-president/');
   });

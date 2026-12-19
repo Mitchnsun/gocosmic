@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.9.6] - 2026-12-19
+
+### Changed
+
+- Moi Président's pages no longer call the game's figures fictional as a whole: they now say its characters, polls, results and scores are fictional, since the game also shows real, sourced figures
+- Moi Président's “About the game” page words its first paragraph on the figures the way the app now does: “fictional scores, from a simulation”
+
 ## [2.9.5] - 2026-12-18
 
 ### Changed
