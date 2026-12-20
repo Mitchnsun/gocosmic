@@ -15,17 +15,17 @@ const t = createTranslator({
 const cards = buildProjectCards(t);
 
 describe('buildProjectCards', () => {
-  it('builds one card per studio app with its own page, then per case study, in display order', () => {
+  it('builds one card per case study and studio app with its own page, the game second, in display order', () => {
     expect(cards.map((card) => card.slug)).toEqual([
-      'moi-president',
       'coachnpulse',
-      'daily-fortune',
+      'moi-president',
       'psc-supersprint',
-      'mcomperat',
       'choeurdespaysdumontblanc',
+      'daily-fortune',
+      'mcomperat',
     ]);
     // The game links its own page, not a case study.
-    expect(cards[0]).toMatchObject({
+    expect(cards[1]).toMatchObject({
       kind: 'mobile',
       kindLabel: 'Mobile app',
       client: 'Studio game',
@@ -34,25 +34,25 @@ describe('buildProjectCards', () => {
       cover: { alt: 'Moi Président app icon', fit: 'icon' },
       illustration: undefined,
     });
-    expect(cards[1]).toMatchObject({
+    expect(cards[0]).toMatchObject({
       kind: 'site',
       kindLabel: 'Website',
       client: 'Sports coach · Grenoble',
       href: '/projects/coachnpulse',
       year: 2026,
     });
-    expect(cards[1]?.cover?.alt).toBe("Coach'n Pulse logo");
-    expect(cards[1]?.illustration).toEqual({
+    expect(cards[0]?.cover?.alt).toBe("Coach'n Pulse logo");
+    expect(cards[0]?.illustration).toEqual({
       src: '/projects/coachnpulse/coachnpulse-illustration.jpg',
       alt: "Luc Nahon, coach at Coach'n Pulse",
     });
-    expect(cards[5]?.cover?.alt).toBe('Chœur des Pays du Mont Blanc logo');
+    expect(cards[3]?.cover?.alt).toBe('Chœur des Pays du Mont Blanc logo');
     // A project without a logo can still show its photo.
-    expect(cards[4]).toMatchObject({ cover: undefined, illustration: { alt: 'Matthieu Compérat' } });
+    expect(cards[5]).toMatchObject({ cover: undefined, illustration: { alt: 'Matthieu Compérat' } });
     // Projects that keep being updated are dated by their latest update, not their creation.
     expect(cards.map((card) => card.year)).toEqual([2026, 2026, 2026, 2026, 2026, 2026]);
-    expect(cards[5]?.illustration).toBeUndefined();
-    expect(cards[3]).toMatchObject({
+    expect(cards[3]?.illustration).toBeUndefined();
+    expect(cards[2]).toMatchObject({
       cover: { alt: 'Paris Sport Club logo' },
       illustration: { alt: 'PSC Supersprint illustration' },
     });

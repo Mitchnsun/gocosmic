@@ -13,7 +13,7 @@ vi.mock('@/components/JsonLd/JsonLd', () => ({
 }));
 
 describe('ProjectsListSeo', () => {
-  it("lists the studio's apps, then every case study, in display order", () => {
+  it('lists every case study and studio app, the game second, in display order', () => {
     const { getByTestId } = render(<ProjectsListSeo />);
 
     expect(getByTestId('projects-list-json-ld')).toBeInTheDocument();
@@ -26,38 +26,38 @@ describe('ProjectsListSeo', () => {
           {
             '@type': 'ListItem',
             position: 1,
-            name: 'Moi Président',
-            url: 'https://www.gocosmic.dev/en/apps/moi-president',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
             name: "Coach'n Pulse",
             url: 'https://www.gocosmic.dev/en/projects/coachnpulse',
           },
           {
             '@type': 'ListItem',
-            position: 3,
-            name: 'Daily Fortune',
-            url: 'https://www.gocosmic.dev/en/projects/daily-fortune',
+            position: 2,
+            name: 'Moi Président',
+            url: 'https://www.gocosmic.dev/en/apps/moi-president',
           },
           {
             '@type': 'ListItem',
-            position: 4,
+            position: 3,
             name: 'PSC Supersprint',
             url: 'https://www.gocosmic.dev/en/projects/psc-supersprint',
           },
           {
             '@type': 'ListItem',
+            position: 4,
+            name: 'Chœur des Pays du Mont Blanc',
+            url: 'https://www.gocosmic.dev/en/projects/choeurdespaysdumontblanc',
+          },
+          {
+            '@type': 'ListItem',
             position: 5,
-            name: 'mcomper.at',
-            url: 'https://www.gocosmic.dev/en/projects/mcomperat',
+            name: 'Daily Fortune',
+            url: 'https://www.gocosmic.dev/en/projects/daily-fortune',
           },
           {
             '@type': 'ListItem',
             position: 6,
-            name: 'Chœur des Pays du Mont Blanc',
-            url: 'https://www.gocosmic.dev/en/projects/choeurdespaysdumontblanc',
+            name: 'mcomper.at',
+            url: 'https://www.gocosmic.dev/en/projects/mcomperat',
           },
         ],
       },

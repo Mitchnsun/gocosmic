@@ -2,7 +2,7 @@
   "projectsList": {
     "meta": {
       "title": "Réalisations · Sites et applications | Cosmic Studio",
-      "description": "Sites et applications réalisés par Cosmic Studio : la maquette du site d'une chorale, les résultats en direct d'un club de triathlon et les projets du studio."
+      "description": "Les sites et applications de Cosmic Studio, à Annecy et Genève : le site d'un coach suivi depuis 2016, les résultats en direct d'un club de triathlon, une maquette pour un chœur et nos apps."
     },
     "title": "Des sites et des applications <em>dont on se sert.</em>",
     "subtitle": "Certains ont été faits pour des clients, d'autres pour le studio lui-même. Chaque fiche explique pour qui nous avons travaillé, ce que nous avons fait et ce que cela a changé.",
@@ -53,9 +53,9 @@
       }
     },
     "cta": {
-      "title": "Racontez-nous le vôtre.",
-      "description": "Décrivez votre activité en quelques lignes, et donnez l'adresse de votre site si vous en avez déjà un.",
-      "button": "Parler de mon projet"
+      "title": "Et si on commençait par le vôtre ?",
+      "description": "Demandez la maquette de votre page d'accueil : vous la recevez gratuitement par e-mail sous 48 heures, en jours ouvrés, puis vous décidez.",
+      "button": "Demander ma maquette gratuite"
     },
     "eyebrow": "[ Réalisations · {count} ]",
     "kinds": {

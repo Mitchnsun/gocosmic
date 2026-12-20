@@ -1,4 +1,4 @@
-import { PROJECTS, STUDIO_APPS } from '@/data/projects';
+import { PROJECT_LIST } from '@/data/projects';
 
 import { PROJECT_FILTERS } from './ProjectGrid.constants';
 import type { ProjectCardContent, ProjectKind } from './ProjectGrid.types';
@@ -10,11 +10,11 @@ interface ProjectsTranslator {
 }
 
 /**
- * Translated cards for the studio's apps that have their own page, then every registered case study, in the order of
- * `data/projects.ts`.
+ * Translated cards for every registered case study and the studio's apps that have their own page, in the order of
+ * `PROJECT_LIST` (`data/projects.ts`).
  */
 export function buildProjectCards(t: ProjectsTranslator): ProjectCardContent[] {
-  return [...STUDIO_APPS, ...PROJECTS].map(({ slug, href, kind, year, cover, i18nKey, ...project }) => ({
+  return PROJECT_LIST.map(({ slug, href, kind, year, cover, i18nKey, ...project }) => ({
     slug,
     href,
     kind,

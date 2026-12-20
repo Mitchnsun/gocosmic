@@ -24,7 +24,7 @@ interface Project {
   illustration?: string;
 }
 
-/** Registered case studies, in display and navigation order. */
+/** Registered case studies, in display and navigation order: client work first, the studio's own projects last. */
 export const PROJECTS = [
   {
     slug: 'coachnpulse',
@@ -45,22 +45,6 @@ export const PROJECTS = [
     illustration: '/projects/coachnpulse/coachnpulse-illustration.jpg',
   },
   {
-    slug: 'daily-fortune',
-    i18nKey: 'dailyFortune',
-    href: '/projects/daily-fortune',
-    kind: 'mobile',
-    year: 2025,
-    latestRelease: { version: '1.4.0', date: '2026-02-28' },
-    accent: 'royal',
-    cover: {
-      src: '/projects/daily-fortune/app-icon.png',
-      width: 1024,
-      height: 1024,
-      fit: 'icon',
-      background: '#0d0420',
-    },
-  },
-  {
     slug: 'psc-supersprint',
     i18nKey: 'pscSupersprint',
     href: '/projects/psc-supersprint',
@@ -78,17 +62,6 @@ export const PROJECTS = [
     illustration: '/projects/psc-supersprint/psc-supersprint-illustration.png',
   },
   {
-    slug: 'mcomperat',
-    i18nKey: 'mcomperat',
-    href: '/projects/mcomperat',
-    kind: 'site',
-    year: 2014,
-    latestRelease: { version: '7.0', date: '2026-05' },
-    accent: 'royal',
-    cover: undefined,
-    illustration: '/projects/mcomperat/mcomperat-illustration.jpg',
-  },
-  {
     slug: 'choeurdespaysdumontblanc',
     i18nKey: 'choeurDesPaysduMontBlanc',
     href: '/projects/choeurdespaysdumontblanc',
@@ -102,6 +75,34 @@ export const PROJECTS = [
       fit: 'logo',
       background: '#1E2952',
     },
+  },
+
+  {
+    slug: 'daily-fortune',
+    i18nKey: 'dailyFortune',
+    href: '/projects/daily-fortune',
+    kind: 'mobile',
+    year: 2025,
+    latestRelease: { version: '1.4.0', date: '2026-02-28' },
+    accent: 'royal',
+    cover: {
+      src: '/projects/daily-fortune/app-icon.png',
+      width: 1024,
+      height: 1024,
+      fit: 'icon',
+      background: '#0d0420',
+    },
+  },
+  {
+    slug: 'mcomperat',
+    i18nKey: 'mcomperat',
+    href: '/projects/mcomperat',
+    kind: 'site',
+    year: 2014,
+    latestRelease: { version: '7.0', date: '2026-05' },
+    accent: 'royal',
+    cover: undefined,
+    illustration: '/projects/mcomperat/mcomperat-illustration.jpg',
   },
 ] as const satisfies readonly Project[];
 
@@ -129,3 +130,9 @@ export const STUDIO_APPS = [
     cover: { src: '/apps/moi-president/app-icon.png', width: 1024, height: 1024, fit: 'icon', background: '#13203f' },
   },
 ] as const satisfies readonly StudioApp[];
+
+/**
+ * Every card of the projects list, in display order: the studio's game comes second, after the client followed the
+ * longest, then the other case studies.
+ */
+export const PROJECT_LIST = [...PROJECTS.slice(0, 1), ...STUDIO_APPS, ...PROJECTS.slice(1)];

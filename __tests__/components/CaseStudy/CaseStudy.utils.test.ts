@@ -11,8 +11,11 @@ describe('buildCaseStudyNavigation', () => {
     expect(navigation.previousLabel).toBe('Previous project');
     expect(navigation.nextLabel).toBe('Next project');
     expect(navigation.ariaLabel).toBe('Case study navigation');
-    expect(navigation.previous).toEqual({ href: '/projects/daily-fortune', title: 'title:dailyFortune' });
-    expect(navigation.next).toEqual({ href: '/projects/mcomperat', title: 'title:mcomperat' });
+    expect(navigation.previous).toEqual({ href: '/projects/coachnpulse', title: 'title:coachNPulse' });
+    expect(navigation.next).toEqual({
+      href: '/projects/choeurdespaysdumontblanc',
+      title: 'title:choeurDesPaysduMontBlanc',
+    });
   });
 
   it('leaves both links out for an unknown slug', () => {

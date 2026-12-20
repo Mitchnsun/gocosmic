@@ -2,7 +2,7 @@
   "projectsList": {
     "meta": {
       "title": "Work · Websites and apps | Cosmic Studio",
-      "description": "Websites and apps built by Cosmic Studio: a website mockup for a choir, live results for a triathlon club and the studio's own projects."
+      "description": "Websites and apps by Cosmic Studio, in Annecy and Geneva: a coach's website we have kept running since 2016, live results for a triathlon club, a mockup for a choir and our own apps."
     },
     "title": "Websites and apps <em>that get used.</em>",
     "subtitle": "Some were built for clients, others for the studio itself. Each page explains who we worked for, what we did and what changed.",
@@ -53,9 +53,9 @@
       }
     },
     "cta": {
-      "title": "Tell us about yours.",
-      "description": "Describe your business in a few lines, and give us your site's address if you already have one.",
-      "button": "Talk about my project"
+      "title": "How about yours next?",
+      "description": "Ask for a mockup of your home page: it arrives free by email within 48 hours, on working days, then you decide.",
+      "button": "Get my free mockup"
     },
     "eyebrow": "[ Work · {count} ]",
     "kinds": {

@@ -2,7 +2,7 @@
   "projectsList": {
     "meta": {
       "title": "Proyectos · Sitios web y aplicaciones | Cosmic Studio",
-      "description": "Sitios web y aplicaciones creados por Cosmic Studio: la maqueta del sitio de un coro, los resultados en directo de un club de triatlón y los proyectos del estudio."
+      "description": "Los sitios web y aplicaciones de Cosmic Studio, en Annecy y Ginebra: el sitio de un entrenador que cuidamos desde 2016, los resultados en directo de un club de triatlón, una maqueta para un coro y nuestras apps."
     },
     "title": "Sitios web y aplicaciones <em>que se usan.</em>",
     "subtitle": "Algunos se hicieron para clientes, otros para el propio estudio. Cada ficha explica para quién trabajamos, qué hicimos y qué cambió.",
@@ -53,9 +53,9 @@
       }
     },
     "cta": {
-      "title": "Cuéntanos el tuyo.",
-      "description": "Describe tu negocio en unas pocas líneas e indica la dirección de tu sitio si ya tienes uno.",
-      "button": "Hablar de mi proyecto"
+      "title": "¿Y si seguimos con el tuyo?",
+      "description": "Pide la maqueta de tu página de inicio: la recibes gratis por correo en un plazo de 48 horas, en días laborables, y luego decides.",
+      "button": "Pedir mi maqueta gratis"
     },
     "eyebrow": "[ Trabajos · {count} ]",
     "kinds": {
