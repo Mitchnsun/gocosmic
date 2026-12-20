@@ -889,7 +889,7 @@
     "about": {
       "meta": {
         "title": "About the game Moi Président | Cosmic Studio",
-        "description": "What the game Moi Président is and is not, its fictional figures, the notice of its simulation, its sources and its credits."
+        "description": "What the game Moi Président is and is not, its fictional scores, the notice of its simulation, its sources and its credits."
       },
       "title": "About the game",
       "version": "Updated on {date}",
@@ -919,7 +919,7 @@
           "title": "The figures",
           "paragraphs": [
             {
-              "lead": "Fictional figures, from a simulation.",
+              "lead": "Fictional scores, from a simulation.",
               "text": "The scores, rankings, “polls”, trends and results shown in the game come from a simulation. It starts from real polls (see “Notice of the simulation”) and transforms them in every game: its figures measure nobody’s opinion and predict neither the voting intentions nor the result of the real election. They are not polls within the meaning of French law no. 77-808 of 19 July 1977: read them with caution."
             },
             {
