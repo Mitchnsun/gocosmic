@@ -2,7 +2,7 @@
   "projectsList": {
     "meta": {
       "title": "Realizzazioni · Siti e app | Cosmic Studio",
-      "description": "Siti e app realizzati da Cosmic Studio: il mockup del sito di un coro, i risultati in diretta di un club di triathlon e i progetti dello studio."
+      "description": "I siti e le app di Cosmic Studio, ad Annecy e Ginevra: il sito di un coach che seguiamo dal 2016, i risultati in diretta di un club di triathlon, un mockup per un coro e le nostre app."
     },
     "title": "Siti e app <em>che la gente usa.</em>",
     "subtitle": "Alcuni sono stati fatti per dei clienti, altri per lo studio stesso. Ogni scheda racconta per chi abbiamo lavorato, cosa abbiamo fatto e cosa è cambiato.",
@@ -53,9 +53,9 @@
       }
     },
     "cta": {
-      "title": "Raccontaci il tuo.",
-      "description": "Descrivi la tua attività in poche righe, e indica l'indirizzo del tuo sito se ne hai già uno.",
-      "button": "Parliamo del tuo progetto"
+      "title": "E se il prossimo fosse il tuo?",
+      "description": "Chiedi il mockup della tua home page: lo ricevi gratis via e-mail entro 48 ore, nei giorni lavorativi, poi decidi tu.",
+      "button": "Chiedi il mio mockup gratuito"
     },
     "eyebrow": "[ Realizzazioni · {count} ]",
     "kinds": {

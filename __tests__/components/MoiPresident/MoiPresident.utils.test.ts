@@ -233,8 +233,8 @@ describe('release notices', () => {
   it('shows the versions published on the App Store, the latest first', () => {
     const notices = buildReleaseNotices(legal('en'), 'en');
 
-    expect(notices.map(({ id }) => id)).toEqual(['version-0.3.2', 'version-0.3.1', 'version-0.3.0']);
-    expect(notices[0]?.heading).toBe('Version 0.3.2, published on 11 December 2026');
+    expect(notices.map(({ id }) => id)).toEqual(['version-0.4.0', 'version-0.3.2', 'version-0.3.1', 'version-0.3.0']);
+    expect(notices[0]?.heading).toBe('Version 0.4.0, published on 19 December 2026');
     expect(notices[0]?.polls).toHaveLength(8);
   });
 });

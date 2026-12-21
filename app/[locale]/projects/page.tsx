@@ -56,7 +56,7 @@ export default async function Projects({ params }: { params: Promise<{ locale: s
         headline={t('cta.title')}
         description={t('cta.description')}
         ctaText={t('cta.button')}
-        ctaHref="/contact"
+        ctaHref="/free-mockup"
         tone="sober"
       />
       <ProjectsListSeo />

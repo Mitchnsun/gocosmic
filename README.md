@@ -133,20 +133,20 @@ Prices are shown in euros, or in Swiss francs on the Swiss version of the site, 
 
 ### Projects Page (`/projects`)
 
-- **Project grid**: one card per project with its visual, type, year, client, summary, tags and a link to its case study
+- **Project grid**: one card per project with its visual, type, year, client, summary, tags and a link to its case study (or to its own page for the studio's game), client work first, Moi Président second and mcomper.at last
 - **Filters**: "All", "Website", "Web app" and "Mobile app" buttons; the number of matching projects is announced to screen readers
 - **Shareable filter**: the active filter is kept in the `?type=` URL parameter (`site`, `webapp` or `mobile`), so a filtered list can be shared
-- **Closing call-to-action**: link to the contact page
+- **Closing call-to-action**: link to the free mockup page
 
 #### Case Studies
 
 All five case studies share one template: a header with the dates (creation year, and the latest update for projects that keep being updated), client and project type, three numbered sections ("For whom", "What we did", "Result"), a link to the live project (or to the mockup) with a "Discuss a similar project" link to the contact page, and previous / next navigation between case studies.
 
 - **Coach'n Pulse** (`/projects/coachnpulse`): the website of a triathlon and endurance sports coach in Grenoble, looked after since 2016
-- **Daily Fortune** (`/projects/daily-fortune`): the studio's own mobile app, published on the App Store
 - **PSC Supersprint** (`/projects/psc-supersprint`): live race results for a triathlon club, on the web and on mobile, with its own translation namespace
-- **mcomper.at** (`/projects/mcomperat`): a multilingual online résumé
 - **Chœur des Pays du Mont Blanc** (`/projects/choeurdespaysdumontblanc`): a website mockup proposed to the choir, with upcoming concerts, repertoire and how to join; it is not the choir's official site
+- **Daily Fortune** (`/projects/daily-fortune`): the studio's own mobile app, published on the App Store
+- **mcomper.at** (`/projects/mcomperat`): a multilingual online résumé
 
 ### About Page (`/about`)
 

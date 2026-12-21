@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.9.7] - 2026-12-21
+
+### Added
+
+- Moi Président's “About the game” page lists version 0.4.0, published on the App Store on 19 December 2026, with the same eight starting polls as the earlier versions
+
+### Changed
+
+- The projects are listed in a new order: Coach'n Pulse first, then Moi Président, PSC Supersprint, the Chœur des Pays du Mont Blanc mockup, Daily Fortune, and mcomper.at last; the home page now opens on Coach'n Pulse
+- The projects page now invites visitors to ask for their free mockup instead of a general contact, and its description says where the studio works and what each project is
+
 ## [2.9.6] - 2026-12-20
 
 ### Changed

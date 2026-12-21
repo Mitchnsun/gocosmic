@@ -2,7 +2,7 @@
   "projectsList": {
     "meta": {
       "title": "Referenzen · Websites und Apps | Cosmic Studio",
-      "description": "Websites und Apps von Cosmic Studio: das Website-Mockup für einen Chor, die Live-Ergebnisse eines Triathlonvereins und die eigenen Projekte des Studios."
+      "description": "Websites und Apps von Cosmic Studio, in Annecy und Genf: die Website eines Coaches, die wir seit 2016 betreuen, Live-Ergebnisse eines Triathlonvereins, ein Mockup für einen Chor und unsere eigenen Apps."
     },
     "title": "Websites und Apps, <em>die benutzt werden.</em>",
     "subtitle": "Einige sind für Kundschaft entstanden, andere für das Studio selbst. Jede Seite erklärt, für wen wir gearbeitet haben, was wir gemacht haben und was sich dadurch verändert hat.",
@@ -53,9 +53,9 @@
       }
     },
     "cta": {
-      "title": "Erzählen Sie uns von Ihrem Projekt.",
-      "description": "Beschreiben Sie in ein paar Zeilen, was Sie machen, und nennen Sie die Adresse Ihrer Website, falls Sie schon eine haben.",
-      "button": "Mein Projekt besprechen"
+      "title": "Und als Nächstes Ihre Website?",
+      "description": "Fordern Sie ein Mockup Ihrer Startseite an: Sie erhalten es kostenlos innerhalb von 48 Stunden (an Werktagen) per E-Mail und entscheiden dann.",
+      "button": "Kostenloses Mockup anfordern"
     },
     "eyebrow": "[ Referenzen · {count} ]",
     "kinds": {

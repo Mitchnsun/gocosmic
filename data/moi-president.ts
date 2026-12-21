@@ -38,7 +38,7 @@ export interface AppRelease {
 }
 
 /**
- * The polls of 0.3.0, unchanged in 0.3.1 and 0.3.2: the 8 of the app's `STARTING_POLLS` (`engine/startingPolls.ts`),
+ * The polls of 0.3.0, unchanged in 0.3.1, 0.3.2 and 0.4.0: the 8 of the app's `STARTING_POLLS` (`engine/startingPolls.ts`),
  * in its order, each mention read in the poll's notice on 17/12/2026. The sample is the registered voters asked the
  * voting intentions, then the whole sample. The margins are the notice's own sentence where it gives one (Elabe,
  * YouGov, and Toluna Harris Interactive on the page of the hypothesis the game keeps); otherwise the range of its table
@@ -139,6 +139,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
  * Play has none in production yet.
  */
 export const MOI_PRESIDENT_RELEASES: readonly AppRelease[] = [
+  { version: '0.4.0', publishedOn: '2026-12-19', polls: POLLS_0_3 },
   { version: '0.3.2', publishedOn: '2026-12-11', polls: POLLS_0_3 },
   { version: '0.3.1', publishedOn: '2026-12-05', polls: POLLS_0_3 },
   { version: '0.3.0', publishedOn: '2026-12-04', polls: POLLS_0_3 },
