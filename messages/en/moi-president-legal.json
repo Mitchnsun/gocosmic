@@ -939,7 +939,7 @@
               "text": "In the campaign’s game space, the app provides fictional data: any figure that cites no source is a game figure, and it is fictional."
             },
             {
-              "text": "Simulation made by Matthieu Compérat (Cosmic Studio) on their own account, from 8 polls of first-round voting intentions for the 2027 presidential election, carried out by OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive and Cluster17, whose fieldwork ended between 10 and 30 November 2026. The page “The polls of the simulation” lists them, with their sponsors, dates and samples. The game transforms them in every game, and its figures are fictional."
+              "text": "Simulation made by Matthieu Compérat (Cosmic Studio) on their own account, from 23 polls of first-round voting intentions for the 2027 presidential election, carried out by YouGov, Ifop-Fiducial, OpinionWay, Ifop, Elabe, Toluna Harris Interactive, Cluster17 and Ipsos bva, whose fieldwork ended between 15 October and 21 December 2026. The page “The polls of the simulation” lists them, with their sponsors, dates and samples. The game transforms them in every game, and its figures are fictional."
             },
             {
               "lead": "Not polls.",
@@ -954,7 +954,7 @@
               "text": "The model treats some political families differently. The section “The model’s assumptions” gives, for each of these asymmetries, the reason, the sources, and what the game does with it."
             },
             {
-              "text": "Data frozen in version 0.3.0 of the game."
+              "text": "Data frozen in version 1.0.0 of the game."
             }
           ],
           "frozen": "Data frozen in version {version} of the game.",
@@ -1001,7 +1001,7 @@
           "paragraphs": [
             {
               "lead": "Dated figures.",
-              "text": "The starting voting intentions come from polls published in November 2026, then the simulation transforms them. They are not updated during the game and may have changed a lot since. For up-to-date figures, see the notices published by the Commission des sondages: each one names the institute that carried out the poll."
+              "text": "The starting voting intentions come from polls carried out from October to December 2026, depending on the length of the campaign, then the simulation transforms them. They are not updated during the game and may have changed a lot since. For up-to-date figures, see the notices published by the Commission des sondages: each one names the institute that carried out the poll."
             }
           ]
         },

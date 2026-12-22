@@ -939,7 +939,7 @@
               "text": "Dans l'espace de jeu de la campagne, l'application fournit des données fictives. Toute donnée qui ne cite pas sa source vient du jeu et est fictive."
             },
             {
-              "text": "Simulation réalisée par Matthieu Compérat (Cosmic Studio), pour son propre compte, à partir de 8 sondages d'intentions de vote au premier tour de l'élection présidentielle de 2027, réalisés par OpinionWay, Elabe, Ifop-Fiducial, YouGov, Toluna Harris Interactive et Cluster17, dont le terrain s'est achevé entre le 10 et le 30 novembre 2026. La page « Les sondages de la simulation » les liste, avec leurs commanditaires, leurs dates et leurs échantillons. Le jeu les transforme à chaque partie, et ses chiffres sont fictifs."
+              "text": "Simulation réalisée par Matthieu Compérat (Cosmic Studio), pour son propre compte, à partir de 23 sondages d'intentions de vote au premier tour de l'élection présidentielle de 2027, réalisés par YouGov, Ifop-Fiducial, OpinionWay, Ifop, Elabe, Toluna Harris Interactive, Cluster17 et Ipsos bva, dont le terrain s'est achevé entre le 15 octobre et le 21 décembre 2026. La page « Les sondages de la simulation » les liste, avec leurs commanditaires, leurs dates et leurs échantillons. Le jeu les transforme à chaque partie, et ses chiffres sont fictifs."
             },
             {
               "lead": "Pas des sondages.",
@@ -954,7 +954,7 @@
               "text": "Le modèle traite certaines familles politiques différemment. La section « Les partis pris du modèle » dit, pour chacune de ces asymétries, pourquoi, sur quelles sources, et ce que le jeu en fait."
             },
             {
-              "text": "Les données sont figées dans la version 0.3.0 du jeu."
+              "text": "Les données sont figées dans la version 1.0.0 du jeu."
             }
           ],
           "frozen": "Données figées dans la version {version} du jeu.",
@@ -1001,7 +1001,7 @@
           "paragraphs": [
             {
               "lead": "Des chiffres datés.",
-              "text": "Les intentions de vote de départ viennent de sondages publiés en novembre 2026, que la simulation transforme ensuite. Elles ne sont pas mises à jour pendant la partie et ont pu beaucoup changer depuis. Pour des chiffres à jour, consultez les notices publiées par la Commission des sondages ; chacune indique l'institut qui a réalisé le sondage."
+              "text": "Les intentions de vote de départ viennent de sondages réalisés d'octobre à décembre 2026, selon la durée de la campagne, que la simulation transforme ensuite. Elles ne sont pas mises à jour pendant la partie et ont pu beaucoup changer depuis. Pour des chiffres à jour, consultez les notices publiées par la Commission des sondages ; chacune indique l'institut qui a réalisé le sondage."
             }
           ]
         },
