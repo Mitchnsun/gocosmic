@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.9.8] - 2026-12-22
+
+### Changed
+
+- Moi Président's “About the game” page gives the figures of version 1.0.0 of the game: its 23 starting polls, whose fieldwork ended between 15 October and 21 December 2026, and the institutes that carried them out
+
 ## [2.9.7] - 2026-12-21
 
 ### Added
