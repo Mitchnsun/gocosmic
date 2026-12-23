@@ -265,6 +265,6 @@ export type ArchivedTermsVersion = keyof typeof MOI_PRESIDENT_ARCHIVED_TERMS;
  */
 export const MOI_PRESIDENT_LEGAL_DATES = {
   legalNotice: '2026-12-04',
-  privacy: '2026-12-18',
+  privacy: '2026-12-23',
   about: '2026-12-22',
 } as const;

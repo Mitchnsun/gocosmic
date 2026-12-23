@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.9.9] - 2026-12-23
+
+### Changed
+
+- Moi Président's privacy policy says that the game's optional images can also be downloaded from the page of an event
+
 ## [2.9.8] - 2026-12-22
 
 ### Changed
