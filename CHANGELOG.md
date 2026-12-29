@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Changed
 
 - Moi Président's privacy policy says that the game's optional images can also be downloaded from the page of an event
+- Moi Président's “About the game” page follows version 1.1.0 of the game: it says which starting shares are the game's own choice when players pick their opponents, and explains the new rule on remarks about the overseas territories, with its sources
 
 ## [2.9.8] - 2026-12-22
 
