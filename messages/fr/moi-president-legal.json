@@ -18,7 +18,8 @@
       "fillon2017": "Public Sénat, la mise en examen de François Fillon (14 mars 2017)",
       "instructions2022": "Public Sénat, les consignes de vote du second tour (11 avril 2022)",
       "constitution": "La Constitution du 4 octobre 1958",
-      "overseasVote2022": "Public Sénat, le vote de l'outre-mer en 2022 (25 avril 2022)"
+      "hexagonAfp": "France 24 (AFP), le mot « métropole » en Guadeloupe (3 décembre 2026)",
+      "mayotteAfp": "RCI (AFP), les réactions après la visite à Mayotte (20 décembre 2024)"
     },
     "documents": "Les autres documents de Moi Président :",
     "legalNotice": {
@@ -954,7 +955,11 @@
               "text": "Le modèle traite certaines familles politiques différemment. La section « Les partis pris du modèle » dit, pour chacune de ces asymétries, pourquoi, sur quelles sources, et ce que le jeu en fait."
             },
             {
-              "text": "Les données sont figées dans la version 1.0.0 du jeu."
+              "lead": "Des parts choisies par le jeu.",
+              "text": "Dans le hors-série « Liste officielle », plusieurs adversaires au choix ne sont testés par aucun sondage retenu : leur part de départ est un choix du jeu. La page « Les sondages de la simulation » dit comment il la fixe."
+            },
+            {
+              "text": "Les données sont figées dans la version 1.1.0 du jeu."
             }
           ],
           "frozen": "Données figées dans la version {version} du jeu.",
@@ -992,7 +997,7 @@
             },
             {
               "lead": "Le regard de Paris.",
-              "text": "Deux phrases réelles sur l'outre-mer, prononcées par des responsables venus de Paris, ont suscité l'indignation : à la Guadeloupe en décembre 2026, et à Mayotte après le cyclone de décembre 2024. Le jeu ne nomme personne. Deux cartes reprennent ces scènes : dénoncer la « police de la pensée » ou dire à une foule qu'elle a de la chance d'être française vaut l'étiquette « le regard de Paris », fait gagner un peu l'extrême droite et la droite, et perdre la gauche. Au second tour, seul l'électorat de gauche pénalise un finaliste qui porte cette étiquette, parce que l'outre-mer vote à gauche au premier tour. C'est un choix du jeu, que les résultats ne confirment pas : en 2022, la Guadeloupe, la Martinique, la Guyane et La Réunion ont placé Jean-Luc Mélenchon en tête au premier tour, puis Marine Le Pen en tête au second, avec 59,6 à 69,6 % des voix ; et l'indignation contre ces phrases est venue de tous les bords. Cette règle sera revue."
+              "text": "Deux phrases réelles sur l'outre-mer, prononcées par des responsables venus de Paris, ont suscité l'indignation : à la Guadeloupe en décembre 2026, et à Mayotte après le cyclone de décembre 2024. Le jeu ne nomme personne. Deux cartes reprennent ces scènes : dénoncer la « police de la pensée » ou dire à une foule qu'elle a de la chance d'être française vaut l'étiquette « le regard de Paris », fait gagner un peu l'extrême droite et la droite, et perdre la gauche. Au second tour, une candidature qui porte cette étiquette reçoit un peu moins de voix de la gauche, du centre, de la droite et de la droite souverainiste : la gauche radicale la pénalise le plus, la droite souverainiste le moins. La demi-étiquette, pour qui a balayé la question d'un « ne cherchez pas malice », coûte moitié moins. L'électorat d'extrême droite et les sans étiquette ne la pénalisent pas. C'est un choix du jeu, qui ne vient ni d'un sondage ni d'un résultat électoral. Il suppose que ces phrases coûtent des voix au-delà de la gauche, et moins là où une partie de l'électorat les applaudit."
             }
           ]
         },

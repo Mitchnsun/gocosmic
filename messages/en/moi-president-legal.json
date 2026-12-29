@@ -18,7 +18,8 @@
       "fillon2017": "Public Sénat, François Fillon placed under investigation (14 March 2017)",
       "instructions2022": "Public Sénat, the second-round voting instructions (11 April 2022)",
       "constitution": "The Constitution of 4 October 1958",
-      "overseasVote2022": "Public Sénat, the overseas vote in 2022 (25 April 2022)"
+      "hexagonAfp": "France 24 (AFP), the word “métropole” in Guadeloupe (3 December 2026)",
+      "mayotteAfp": "RCI (AFP), the reactions after the visit to Mayotte (20 December 2024)"
     },
     "documents": "The other documents of Moi Président:",
     "legalNotice": {
@@ -954,7 +955,11 @@
               "text": "The model treats some political families differently. The section “The model’s assumptions” gives, for each of these asymmetries, the reason, the sources, and what the game does with it."
             },
             {
-              "text": "Data frozen in version 1.0.0 of the game."
+              "lead": "Shares chosen by the game.",
+              "text": "In the special edition “Official list”, no poll kept tests several of the opponents on offer: their starting share is a choice of the game. The page “The polls of the simulation” says how it sets them."
+            },
+            {
+              "text": "Data frozen in version 1.1.0 of the game."
             }
           ],
           "frozen": "Data frozen in version {version} of the game.",
@@ -992,7 +997,7 @@
             },
             {
               "lead": "The gaze of Paris.",
-              "text": "Two real remarks about the overseas territories, made by leaders coming from Paris, caused outrage: in Guadeloupe in December 2026, and in Mayotte after the cyclone of December 2024. The game names nobody. Two cards take up these scenes: denouncing the “thought police” or telling a crowd they are lucky to be French earns the label “the gaze of Paris”, wins a little with the far right and the right, and loses with the left. In the second round, only left-wing voters penalise a finalist who carries this label, because the overseas territories vote left in the first round. It is a choice of the game that the results do not confirm: in 2022, Guadeloupe, Martinique, French Guiana and La Réunion put Jean-Luc Mélenchon first in the first round, then Marine Le Pen first in the second, with 59.6% to 69.6% of the vote; and the outrage at these remarks came from every side. This rule will be reviewed."
+              "text": "Two real remarks about the overseas territories, made by leaders coming from Paris, caused outrage: in Guadeloupe in December 2026, and in Mayotte after the cyclone of December 2024. The game names nobody. Two cards take up these scenes: denouncing the “thought police” or telling a crowd they are lucky to be French earns the label “the gaze of Paris”, wins a little with the far right and the right, and loses with the left. In the second round, a candidacy that carries this label receives slightly fewer votes from the left, the centre, the right and the sovereigntist right: the radical left penalises it the most, the sovereigntist right the least. The half label, for those who brushed the question aside with a “don’t look for malice”, costs half as much. Far-right and unaligned voters do not penalise it. It is a choice of the game, which comes from no poll and no election result. It assumes that these remarks cost votes beyond the left, and fewer where some voters applaud them."
             }
           ]
         },

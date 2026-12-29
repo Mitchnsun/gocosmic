@@ -136,7 +136,7 @@ const POLLS_0_3: readonly SourcePoll[] = [
 
 /**
  * The published versions, the latest first, each on the day the App Store first served it (its version history). Google
- * Play has none in production yet.
+ * Play first served the game on 29/12/2026, in version 1.0.0.
  */
 export const MOI_PRESIDENT_RELEASES: readonly AppRelease[] = [
   { version: '0.4.0', publishedOn: '2026-12-19', polls: POLLS_0_3 },
@@ -170,8 +170,10 @@ export const MOI_PRESIDENT_LINKS = {
     'https://www.publicsenat.fr/actualites/politique/second-tour-de-la-presidentielle-qui-appelle-a-voter-pour-qui-201854',
   constitution:
     'https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur',
-  overseasVote2022:
-    'https://www.publicsenat.fr/actualites/politique/presidentielle-battue-en-metropole-marine-le-pen-s-implante-en-outre-mer-203626',
+  hexagonAfp:
+    'https://www.france24.com/fr/info-en-continu/20261203-bardella-en-guadeloupe-le-rn-fait-campagne-sur-l-eau-la-vie-ch%C3%A8re-et-l-ins%C3%A9curit%C3%A9',
+  mayotteAfp:
+    'https://rci.fm/deuxiles/infos/Politique/Si-cetait-pas-la-France-indignations-apres-les-propos-de-Macron-Mayotte',
 } as const;
 
 export type MoiPresidentLinkId = keyof typeof MOI_PRESIDENT_LINKS;
@@ -266,5 +268,5 @@ export type ArchivedTermsVersion = keyof typeof MOI_PRESIDENT_ARCHIVED_TERMS;
 export const MOI_PRESIDENT_LEGAL_DATES = {
   legalNotice: '2026-12-04',
   privacy: '2026-12-29',
-  about: '2026-12-22',
+  about: '2026-12-23',
 } as const;
